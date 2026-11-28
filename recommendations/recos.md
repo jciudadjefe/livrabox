@@ -414,20 +414,6 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - durée épisode : 56
 - pourquoi : Ta série notée 19, que tu revois régulièrement. Dernière position connue : 1x06 vu.
 
-### 1899
-- id : s-1899
-- par : Netflix, 1 saison
-- genre : Mystère, science-fiction
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 1
-- plateformes : Netflix
-- statut : annulée après 1 saison
-- nombre de saisons : 1
-- épisodes : 8
-- durée épisode : 53
-- pourquoi : Par les créateurs de Dark (19). Une seule saison, aucun risque d'annulation en cours de route.
-
 ### Counterpart
 - id : s-counterpart
 - par : 2 saisons, terminée
@@ -455,20 +441,6 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - épisodes : 7
 - durée épisode : 64
 - pourquoi : Après Hill House (17) et Bly Manor (16).
-
-### The Fall of the House of Usher
-- id : s-house-of-usher
-- par : Mike Flanagan, minisérie
-- genre : Horreur
-- source : Nouveau
-- lot : 2026-11-28
-- ordre : 4
-- plateformes : Netflix
-- statut : minisérie terminée
-- nombre de saisons : 1
-- épisodes : 8
-- durée épisode : 62
-- pourquoi : L'autre minisérie de Flanagan.
 
 ### Happy Valley
 - id : s-happy-valley
@@ -540,19 +512,74 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - durée épisode : 25
 - pourquoi : Pour qui a aimé Boku dake ga Inai Machi (17) et Dark.
 
-### Conversations with a Killer: The Ted Bundy Tapes
-- id : s-ted-bundy-tapes
-- par : True crime, minisérie
-- genre : True crime documentaire
+### Les Revenants
+- id : s-les-revenants
+- par : Fabrice Gobert, Canal+
+- genre : Mystère, fantastique
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 10
-- plateformes : Netflix
-- statut : minisérie terminée
-- nombre de saisons : 1
-- épisodes : 4
-- durée épisode : 59
-- pourquoi : Comme Making a Murderer (19), Grégory et Don't F**k with Cats (17).
+- ordre : 11
+- plateformes : Canal+
+- statut : terminée
+- nombre de saisons : 2
+- épisodes : 16
+- durée épisode : 52
+- pourquoi : Dans ta liste d'envies, terminée en 2 saisons. Pour qui a aimé The Leftovers (18) et Dark (19).
+
+### The Devil's Hour
+- id : s-the-devils-hour
+- par : Tom Moran
+- genre : Thriller, mystère
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 12
+- plateformes : Prime Video
+- statut : terminée
+- nombre de saisons : 3
+- épisodes : 16
+- durée épisode : 60
+- pourquoi : Dans ta liste d'envies, saisons courtes (5 ou 6 épisodes). Pour qui a aimé Dark (19) et Broadchurch (17).
+
+### The Missing
+- id : s-the-missing
+- par : Harry et Jack Williams
+- genre : Polar, drame
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 13
+- plateformes : Prime Video
+- statut : terminée
+- nombre de saisons : 2
+- épisodes : 16
+- durée épisode : 58
+- pourquoi : Dans ta liste d'envies. Chaque saison se regarde seule. Pour qui a aimé Broadchurch (17) et The Killing (17).
+
+### Outer Range
+- id : s-outer-range
+- par : Brian Watkins
+- genre : Western, mystère, science-fiction
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 14
+- plateformes : Prime Video
+- statut : arrêtée après 2 saisons
+- nombre de saisons : 2
+- épisodes : 15
+- durée épisode : 51
+- pourquoi : Pour qui a aimé Lost (17) et The Leftovers (18). Courte : 15 épisodes en tout.
+
+### Hippocrate
+- id : s-hippocrate
+- par : Thomas Lilti, Canal+
+- genre : Drame médical
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 15
+- plateformes : Canal+
+- nombre de saisons : 3
+- épisodes : 22
+- durée épisode : 52
+- pourquoi : Dans ta liste d'envies. Une création Canal+, comme Le Bureau des légendes (17).
 
 ## Films
 
@@ -644,17 +671,6 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - plateformes : Prime Video, HBO Max, Paramount+
 - pourquoi : Pour qui a aimé Mr. Nobody.
 
-### Nocturnal Animals
-- id : f-nocturnal-animals
-- par : Tom Ford, 2016
-- genre : Thriller psychologique
-- source : Nouveau
-- lot : 2026-11-28
-- ordre : 9
-- durée : 116
-- plateformes : Netflix, HBO Max
-- pourquoi : Pour qui a aimé Gone Girl (18).
-
 ### Mademoiselle
 - id : f-mademoiselle
 - par : Park Chan-wook, 2016
@@ -664,3 +680,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - ordre : 10
 - durée : 145
 - pourquoi : Par le réalisateur d'Old Boy.
+
+### Comancheria (Hell or High Water)
+- id : f-comancheria
+- par : David Mackenzie, 2016
+- genre : Polar, western
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 10
+- durée : 102
+- plateformes : Prime Video
+- pourquoi : Un polar sec et court. Pour qui a aimé No Country for Old Men (15).
