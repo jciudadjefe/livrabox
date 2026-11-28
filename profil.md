@@ -53,7 +53,7 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 - **Lecture** : surtout en ebook et en français, avec des relectures en anglais (*Harry Potter*). Je lis les séries policières dans l'ordre.
 - **Alterner** : je change généralement de style d'un livre à l'autre (un thriller, puis une SF, puis une romance…).
 - **Choix à l'aveugle** : je lance un livre ou une série sans savoir de quoi ça parle. Je me base surtout sur les notes. **Je déteste les spoils.**
-- **Book club** : je participe à un book club avec un thème par mois. En novembre 2026, le thème était « USA », d'où *Le Sang des innocents*. Les recos peuvent coller au thème du mois quand je le donne.
+- **Book club** : je participe à un book club avec un thème par mois. En novembre 2026, le thème était « USA », d'où *Le Sang des innocents*. Les recos peuvent coller au thème du mois quand je le donne. Les séances ont lieu en général un jeudi par mois à 18h30 (prochaine le jeudi 10 décembre 2026, où le thème suivant sera choisi).
 - **Kindle** : j'achète la plupart de mes ebooks sur Kindle et j'ai une bonne pile à lire (53 livres achetés et pas encore lus fin novembre 2026, voir `data/kindle/`). J'ai aussi eu l'abonnement Kindle Unlimited.
 - **Revisionnages** : je revois souvent mes favoris. *Dark* 4 ou 5 fois, *Lastman* et *The Office* plusieurs fois.
 - **Visionnage** : je donne leur chance à beaucoup de séries mais j'abandonne vite (162 abandons). Un format court ou une fin écrite d'avance m'aide à aller au bout.
