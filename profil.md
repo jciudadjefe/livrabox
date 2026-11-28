@@ -46,6 +46,12 @@ Ce qui en ressort :
 - **La vulgarisation et la psychologie** : Fouloscopie, Fabien Olicard, Revues du Monde pour l'histoire.
 - **L'humour et le rétro** : Joueur du Grenier, Bazar du Grenier.
 
+Chaînes suggérées et testées (carnet, 28/11/2026) :
+- **Adoptées** : Micode (enquêtes tech et hacking), Le Ciné-Club de M. Bobine (analyses de films).
+- **Bof** : Mamytwink, Poisson Fécond, ScienceEtonnante, Hygiène Mentale, Le Fossoyeur de Films.
+- **Pas pour moi** : Nota Bene (l'histoire racontée façon Nota Bene ne prend pas, contrairement aux Revues du Monde).
+- À retenir : avoir déjà une chaîne proche dans mes abonnements ne suffit pas, je suis sélectif. Les analyses de films et la tech accrochent mieux que les chaînes histoire ou science « classiques ».
+
 ## Ce que je n'aime pas
 
 - **La SF classique, lente ou contemplative** : *1984* 10, *Fondation* 14, *Histoires de moine et de robot* 12, *Des milliards de tapis de cheveux* 12. Mes notes de SF chutent dès qu'il n'y a pas de tension.
