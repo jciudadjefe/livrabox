@@ -83,4 +83,5 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 
 ## En cours
 
+- *Dark* : énième revisionnage, épisode 1x06 vu fin novembre 2026.
 - *Le Sang des innocents* (lecture en cours fin novembre 2026, choisi pour le thème « USA » du book club, note pressentie 16).
