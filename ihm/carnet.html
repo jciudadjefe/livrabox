@@ -96,6 +96,11 @@ form.add h3{margin:0;font-family:var(--display);font-size:1rem;grid-column:1/-1}
 .ep strong{font-family:var(--mono);font-weight:500}
 .tracker .row input[type=url]{flex:1 1 220px}
 .btn.small{padding:5px 10px;font-size:.8rem}
+.facts{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:.85rem}
+.facts-txt{font-weight:600;margin-right:4px}
+.tag.muted{background:var(--line);color:var(--muted)}
+.subs{font-size:.78rem;color:var(--muted)}
+.subs.yes{color:var(--ok);font-weight:600}
 .filters{display:flex;flex-direction:column;gap:8px}
 .filters .chip{min-height:30px;font-size:.8rem}
 .empty{color:var(--muted);text-align:center;padding:28px 12px;border:1px dashed var(--line);border-radius:12px}
@@ -145,10 +150,11 @@ let db = null, files = null, mdRecos = null, mdState = "wait", dbRecos = [], tri
 const open = new Set(); // fiches dont le détail est ouvert
 const MD_PATH = "livrabox/recommendations/recos.md";
 // clé du .md -> champ. Même liste que scripts/recos_md.py.
-const MD_KEYS = {"id":"id","par":"by","genre":"genre","possédé":"owned","source":"source","lot":"batch","ordre":"order","moyenne":"avg","votes":"votes","lecteurs":"readers","stats":"statsSource","saisons":"seasons","livraddict":"livraddict","seriebox":"seriebox","kindle":"shop","prix":"price","prix relevé le":"priceDate","pourquoi":"why"};
-const MD_NUM = new Set(["order","avg","votes","readers","price"]);
+const MD_KEYS = {"id":"id","par":"by","genre":"genre","possédé":"owned","source":"source","lot":"batch","ordre":"order","moyenne":"avg","votes":"votes","lecteurs":"readers","stats":"statsSource","saisons":"seasons","livraddict":"livraddict","seriebox":"seriebox","kindle":"shop","prix":"price","prix relevé le":"priceDate","pages":"pages","durée":"runtime","plateformes":"platforms","statut":"showStatus","nombre de saisons":"nSeasons","épisodes":"episodes","durée épisode":"epRuntime","pourquoi":"why"};
+const MY_SUBS = /canal\+|prime video/i; // ses abonnements actuels (profil.md)
+const MD_NUM = new Set(["order","avg","votes","readers","price","pages","runtime","nSeasons","episodes","epRuntime"]);
 const MD_SECTIONS = {"livres":"livre","séries":"serie","series":"serie","films":"film"};
-let filt = {own:null, genre:null};
+let filt = {own:null, genre:null, dispo:false};
 try { filt = Object.assign(filt, JSON.parse(localStorage.getItem("suivi-filtres") || "{}")); } catch(e){}
 const queues = new Map();
 const view = document.getElementById("view");
@@ -354,6 +360,31 @@ function statsLine(r){
       r.avg != null ? el("span",{class:"src"}, "Moyenne " + (r.statsSource || "") + (bits.length ? " · " + bits.join(" · ") : "")) : null));
 }
 
+function fmtMin(m){ return m >= 60 ? Math.floor(m/60) + " h " + String(m%60).padStart(2,"0") : m + " min"; }
+function platformsOf(r){ return (r.platforms || "").split(",").map(x => x.trim()).filter(Boolean); }
+function onMySubs(r){ return platformsOf(r).some(x => MY_SUBS.test(x)); }
+function factsLine(r){
+  const bits = [];
+  if (r.kind === "livre"){ if (r.pages) bits.push(fmtN(r.pages) + " pages"); }
+  else if (r.kind === "film"){ if (r.runtime) bits.push(fmtMin(r.runtime)); }
+  else {
+    if (r.showStatus) bits.push(r.showStatus[0].toUpperCase() + r.showStatus.slice(1));
+    if (r.nSeasons) bits.push(r.nSeasons + (r.nSeasons > 1 ? " saisons" : " saison"));
+    if (r.episodes) bits.push(r.episodes + " épisodes");
+    if (r.epRuntime) bits.push(fmtMin(r.epRuntime) + " par épisode");
+  }
+  const pf = platformsOf(r);
+  if (!bits.length && !pf.length && r.kind === "livre") return null;
+  const kids = [];
+  if (bits.length) kids.push(el("span",{class:"facts-txt"}, bits.join(" · ")));
+  if (r.kind !== "livre"){
+    if (pf.length) for (const x of pf) kids.push(el("span",{class:"tag"+(MY_SUBS.test(x)?" ok":" muted")}, x));
+    else if ("platforms" in r) kids.push(el("span",{class:"tag muted"},"Pas en streaming en France"));
+    if (pf.length || "platforms" in r) kids.push(onMySubs(r) ? el("span",{class:"subs yes"},"✓ Dans tes abonnements") : el("span",{class:"subs"},"Pas sur Canal+ ni Prime"));
+  }
+  return kids.length ? el("div",{class:"facts"}, kids) : null;
+}
+
 function recoCard(r){
   const done = DONE_RECO.has(r.status);
   const showDetail = NEEDS_NOTE.has(r.status) || open.has("r"+r.id);
@@ -363,6 +394,7 @@ function recoCard(r){
       r.note != null ? el("span",{class:"score"}, String(r.note).replace(".",",")+" / 20") : null),
     r.by ? el("div",{class:"by"}, r.by) : null,
     statsLine(r),
+    factsLine(r),
     r.why ? el("p",{class:"why"}, r.why) : null,
     el("div",{class:"meta"},
       r.source ? el("span",{class:"tag"+(isOwned(r)?" kindle":"")}, r.source) : null,
@@ -528,6 +560,14 @@ function render(){
       if (kind === "livre"){
         kids.push(filterBar(items.filter(r => !DONE_RECO.has(r.status))));
         shown = items.filter(r => (!filt.own || (filt.own === "oui") === isOwned(r)) && (!filt.genre || genresOf(r).includes(filt.genre)));
+      } else {
+        const act = items.filter(r => !DONE_RECO.has(r.status));
+        const nSub = act.filter(onMySubs).length;
+        kids.push(el("div",{class:"chips",role:"group","aria-label":"Disponibilité"},
+          el("button",{type:"button",class:"chip","aria-pressed":String(!filt.dispo),onclick:()=>setFilt("dispo", false)},"Tous ("+act.length+")"),
+          el("button",{type:"button",class:"chip","aria-pressed":String(!!filt.dispo),onclick:()=>setFilt("dispo", !filt.dispo)},"Sur Canal+ ou Prime ("+nSub+")")));
+        if (filt.dispo) shown = items.filter(onMySubs);
+        shown = [...shown].sort((a,b) => (a.status === "en_cours" ? 0 : 1) - (b.status === "en_cours" ? 0 : 1) || (onMySubs(b)?1:0) - (onMySubs(a)?1:0));
       }
       kids.push(...section(shown, recoCard, r => DONE_RECO.has(r.status),
         shown.length < items.length ? "Aucune reco active avec ces filtres." : "Pas de reco ici pour l'instant. Demande à Claude dans le projet Livrabox.", "Historique"));

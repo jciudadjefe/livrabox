@@ -80,6 +80,8 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Revisionnages** : je revois souvent mes favoris. *Dark* 4 ou 5 fois, *Lastman* et *The Office* plusieurs fois.
 - **Visionnage** : je donne leur chance à beaucoup de séries mais j'abandonne vite (162 abandons). Un format court ou une fin écrite d'avance m'aide à aller au bout.
 - **YouTube** : je regarde pas mal de vidéos YouTube sur mon temps perso. Je note celles à voir dans le carnet (vu, skippé, pas fini, avis), qui sert à cerner mes goûts YouTube. Mes chaînes préférées sont listées dans « Ce que j'aime ».
+- **Plateformes** : fin novembre 2026, je n'ai que **Canal+** et **Amazon Prime Video**. Privilégier les films et séries dispo sur ces deux plateformes et indiquer clairement la dispo (sinon dire où c'est).
+- **Infos pratiques sur les recos** : je veux voir le nombre de pages d'un livre, la durée d'un film, et pour une série son statut (en cours ou terminée), le nombre de saisons, le nombre total d'épisodes et la durée d'un épisode.
 - **Croisements** : j'aime lire le livre et voir l'adaptation (*Harry Potter*, *Le Prestige*, *Misery*, *Fight Club*, *Seul sur Mars*, *Projet Dernière Chance*, *La Ligne verte*).
 
 ## Pour les recommandations

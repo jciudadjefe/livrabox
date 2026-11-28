@@ -22,9 +22,11 @@ KEYS = [
     ("id", "id"), ("par", "by"), ("genre", "genre"), ("possédé", "owned"), ("source", "source"),
     ("lot", "batch"), ("ordre", "order"), ("moyenne", "avg"), ("votes", "votes"), ("lecteurs", "readers"),
     ("stats", "statsSource"), ("saisons", "seasons"), ("livraddict", "livraddict"), ("seriebox", "seriebox"),
-    ("kindle", "shop"), ("prix", "price"), ("prix relevé le", "priceDate"), ("pourquoi", "why"),
+    ("kindle", "shop"), ("prix", "price"), ("prix relevé le", "priceDate"), ("pages", "pages"), ("durée", "runtime"),
+    ("plateformes", "platforms"), ("statut", "showStatus"), ("nombre de saisons", "nSeasons"), ("épisodes", "episodes"),
+    ("durée épisode", "epRuntime"), ("pourquoi", "why"),
 ]
-NUM = {"order", "avg", "votes", "readers", "price"}
+NUM = {"order", "avg", "votes", "readers", "price", "pages", "runtime", "nSeasons", "episodes", "epRuntime"}
 CONTENT = [f for _, f in KEYS if f != "id"] + ["title", "kind"]
 
 

@@ -14,11 +14,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : En cours
 - lot : 2026-11-28
 - ordre : 0
+- livraddict : https://www.livraddict.com/biblio/book.php?id=464468
 - moyenne : 17,1
 - votes : 208
 - lecteurs : 275
 - stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/book.php?id=464468
+- pages : 397
 - pourquoi : Ta lecture en cours, choisie pour le thème « USA » du book club.
 
 ### Atomka
@@ -29,12 +30,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 1
+- livraddict : https://www.livraddict.com/biblio/livre/franck-sharko-et-lucie-henebelle-tome-3-atomka.html
+- kindle : https://www.amazon.fr/s?k=Atomka+Franck+Thilliez&i=digital-text
 - moyenne : 16,6
 - votes : 687
 - lecteurs : 1241
 - stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/livre/franck-sharko-et-lucie-henebelle-tome-3-atomka.html
-- kindle : https://www.amazon.fr/s?k=Atomka+Franck+Thilliez&i=digital-text
+- pages : 596
 - pourquoi : Tome 3 de Sharko et Henebelle, la suite logique après Gataca. Tu as donné 18 à La faille (tome 8).
 
 ### Les Secrets de la femme de ménage
@@ -56,10 +58,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 3
-- moyenne : 16,1
-- stats : Livraddict (ta liste d'envies)
 - livraddict : https://www.livraddict.com/biblio/livre/le-tribunal-des-ames.html
 - kindle : https://www.amazon.fr/s?k=Le+Tribunal+des+%C3%A2mes+Donato+Carrisi&i=digital-text
+- moyenne : 16,1
+- votes : 333
+- lecteurs : 558
+- stats : Livraddict
+- pages : 453
 - pourquoi : Tu as lu toute la série Mila Vasquez (16 à 17). C'est son autre série.
 
 ### Toutes les nuances de la nuit
@@ -70,12 +75,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 4
+- livraddict : https://www.livraddict.com/biblio/livre/toutes-les-nuances-de-la-nuit.html
+- kindle : https://www.amazon.fr/s?k=Toutes+les+nuances+de+la+nuit+Chris+Whitaker&i=digital-text
 - moyenne : 17,6
 - votes : 251
 - lecteurs : 319
 - stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/livre/toutes-les-nuances-de-la-nuit.html
-- kindle : https://www.amazon.fr/s?k=Toutes+les+nuances+de+la+nuit+Chris+Whitaker&i=digital-text
+- pages : 816
 - pourquoi : Moyenne de 17,6. Pour qui a aimé La Ligne verte (18).
 
 ### Dans son silence
@@ -86,12 +92,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 5
-- moyenne : 16
+- livraddict : https://www.livraddict.com/biblio/livre/dans-son-silence.html
+- kindle : https://www.amazon.fr/s?k=Dans+son+silence+Alex+Michaelides&i=digital-text
+- moyenne : 16,0
 - votes : 646
 - lecteurs : 843
 - stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/livre/dans-son-silence.html
-- kindle : https://www.amazon.fr/s?k=Dans+son+silence+Alex+Michaelides&i=digital-text
+- pages : 374
 - pourquoi : Pour qui a aimé Verity (17) et La psy (16).
 
 ### Upgrade
@@ -102,12 +109,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 6
+- livraddict : https://www.livraddict.com/biblio/livre/upgrade.html
+- kindle : https://www.amazon.fr/s?k=Upgrade+Blake+Crouch&i=digital-text
 - moyenne : 15,8
 - votes : 40
 - lecteurs : 54
 - stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/livre/upgrade.html
-- kindle : https://www.amazon.fr/s?k=Upgrade+Blake+Crouch&i=digital-text
+- pages : 440
 - pourquoi : Même auteur que Dark Matter (17) et Récursion (15).
 
 ### Replay
@@ -118,10 +126,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 7
-- moyenne : 15,9
-- stats : Livraddict (ta liste d'envies)
 - livraddict : https://www.livraddict.com/biblio/livre/replay.html
 - kindle : https://www.amazon.fr/s?k=Replay+Ken+Grimwood&i=digital-text
+- moyenne : 15,9
+- votes : 256
+- lecteurs : 390
+- stats : Livraddict
+- pages : 345
 - pourquoi : Moyenne de 15,9. Pour qui a aimé Des fleurs pour Algernon (17).
 
 ### Silo
@@ -155,12 +166,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 10
+- livraddict : https://www.livraddict.com/biblio/livre/la-verite-sur-l-affaire-harry-quebert.html
+- kindle : https://www.amazon.fr/s?k=La+V%C3%A9rit%C3%A9+sur+l%27affaire+Harry+Quebert+Jo%C3%ABl+Dicker&i=digital-text
 - moyenne : 17,2
 - votes : 3838
 - lecteurs : 5758
 - stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/livre/la-verite-sur-l-affaire-harry-quebert.html
-- kindle : https://www.amazon.fr/s?k=La+V%C3%A9rit%C3%A9+sur+l%27affaire+Harry+Quebert+Jo%C3%ABl+Dicker&i=digital-text
+- pages : 665
 - pourquoi : Moyenne de 17,2, pour un fan de Thilliez.
 
 ### Le Tueur de l'ombre
@@ -171,12 +183,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 11
+- livraddict : https://www.livraddict.com/biblio/livre/le-tueur-de-l-ombre.html
+- kindle : https://www.amazon.fr/s?k=Le+Tueur+de+l%27ombre+Claire+Favan&i=digital-text
 - moyenne : 16,2
 - votes : 258
 - lecteurs : 390
 - stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/livre/le-tueur-de-l-ombre.html
-- kindle : https://www.amazon.fr/s?k=Le+Tueur+de+l%27ombre+Claire+Favan&i=digital-text
+- pages : 535
 - pourquoi : La suite du Tueur intime, que tu as noté 18. Moyenne de 16,2.
 
 ### Nous sommes Légion (Nous sommes Bob, tome 1)
@@ -187,11 +200,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 12
+- livraddict : https://www.livraddict.com/biblio/livre/nous-sommes-bob-tome-1-nous-sommes-legion.html
 - moyenne : 15,3
 - votes : 39
 - lecteurs : 63
 - stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/livre/nous-sommes-bob-tome-1-nous-sommes-legion.html
+- pages : 384
 - pourquoi : Pour qui a aimé Projet Dernière Chance (19) et Seul sur Mars.
 
 ### Les Sept Maris d'Evelyn Hugo
@@ -202,10 +216,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 13
-- moyenne : 17,4
-- stats : Livraddict (ta liste d'envies)
 - livraddict : https://www.livraddict.com/biblio/livre/les-sept-maris-d-evelyn-hugo.html
 - kindle : https://www.amazon.fr/s?k=Les+Sept+Maris+d%27Evelyn+Hugo+Taylor+Jenkins+Reid&i=digital-text
+- moyenne : 17,4
+- votes : 2112
+- lecteurs : 2882
+- stats : Livraddict
+- pages : 500
 - pourquoi : Moyenne de 17,4. Pour qui a aimé Verity (17) et Chère Ella (17).
 
 ### Surtensions
@@ -216,12 +233,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 14
+- livraddict : https://www.livraddict.com/biblio/livre/surtensions.html
+- kindle : https://www.amazon.fr/s?k=Surtensions+Olivier+Norek&i=digital-text
 - moyenne : 17,5
 - votes : 750
 - lecteurs : 1097
 - stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/livre/surtensions.html
-- kindle : https://www.amazon.fr/s?k=Surtensions+Olivier+Norek&i=digital-text
+- pages : 501
 - pourquoi : Tome 3 de la série Coste, après Code 93 (16) et Territoires (14). Moyenne de 17,5, la meilleure de la série.
 
 ### Dungeon Crawler Carl, tome 1
@@ -232,12 +250,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 15
+- livraddict : https://www.livraddict.com/biblio/livre/dungeon-crawler-carl-tome-1.html
+- kindle : https://www.amazon.fr/s?k=Dungeon+Crawler+Carl%2C+tome+1+Matt+Dinniman&i=digital-text
 - moyenne : 17,3
 - votes : 525
 - lecteurs : 784
 - stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/livre/dungeon-crawler-carl-tome-1.html
-- kindle : https://www.amazon.fr/s?k=Dungeon+Crawler+Carl%2C+tome+1+Matt+Dinniman&i=digital-text
+- pages : 508
 - pourquoi : Moyenne de 17,3. De la SF qui se dévore, pour alterner après un polar.
 
 ### Ma vie sans gravité
@@ -248,12 +267,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 17
+- livraddict : https://www.livraddict.com/biblio/livre/ma-vie-sans-gravite.html
+- kindle : https://www.amazon.fr/s?k=Ma+vie+sans+gravit%C3%A9+Thomas+Pesquet&i=digital-text
 - moyenne : 17,5
 - votes : 103
 - lecteurs : 157
 - stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/livre/ma-vie-sans-gravite.html
-- kindle : https://www.amazon.fr/s?k=Ma+vie+sans+gravit%C3%A9+Thomas+Pesquet&i=digital-text
+- pages : 402
 - pourquoi : Moyenne de 17,5. Une histoire vraie pour qui a aimé Seul sur Mars et Projet Dernière Chance (19).
 
 ### J'irai tuer pour vous
@@ -382,65 +402,100 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Dark
 - id : s-dark-revisionnage
 - par : Revisionnage
-- genre : Mystère, science-fiction · 3 saisons
+- genre : Mystère, science-fiction
 - source : En cours
 - lot : 2026-11-28
 - ordre : 0
 - saisons : 10, 8, 8
+- plateformes : Netflix
+- statut : terminée
+- nombre de saisons : 3
+- épisodes : 26
+- durée épisode : 56
 - pourquoi : Ta série notée 19, que tu revois régulièrement. Dernière position connue : 1x06 vu.
 
 ### 1899
 - id : s-1899
 - par : Netflix, 1 saison
-- genre : Mystère, science-fiction · minisérie
+- genre : Mystère, science-fiction
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 1
+- plateformes : Netflix
+- statut : annulée après 1 saison
+- nombre de saisons : 1
+- épisodes : 8
+- durée épisode : 53
 - pourquoi : Par les créateurs de Dark (19). Une seule saison, aucun risque d'annulation en cours de route.
 
 ### Counterpart
 - id : s-counterpart
 - par : 2 saisons, terminée
-- genre : Espionnage, science-fiction · 2 saisons
+- genre : Espionnage, science-fiction
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 2
+- plateformes : 
+- statut : terminée
+- nombre de saisons : 2
+- épisodes : 20
+- durée épisode : 57
 - pourquoi : Pour qui a aimé Fringe (18) et Le Bureau des Légendes (17).
 
 ### Midnight Mass
 - id : s-midnight-mass
 - par : Mike Flanagan, minisérie
-- genre : Horreur · minisérie
+- genre : Horreur
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 3
+- plateformes : Netflix
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 7
+- durée épisode : 64
 - pourquoi : Après Hill House (17) et Bly Manor (16).
 
 ### The Fall of the House of Usher
 - id : s-house-of-usher
 - par : Mike Flanagan, minisérie
-- genre : Horreur · minisérie
+- genre : Horreur
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 4
+- plateformes : Netflix
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 8
+- durée épisode : 62
 - pourquoi : L'autre minisérie de Flanagan.
 
 ### Happy Valley
 - id : s-happy-valley
 - par : Polar britannique
-- genre : Polar britannique · 3 saisons
+- genre : Polar britannique
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 5
+- plateformes : TF1+, Arte (gratuit)
+- statut : terminée
+- nombre de saisons : 3
+- épisodes : 18
+- durée épisode : 59
 - pourquoi : Pour qui a aimé Broadchurch (17).
 
 ### Mare of Easttown
 - id : s-mare-of-easttown
 - par : Minisérie
-- genre : Polar · minisérie
+- genre : Polar
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 6
+- plateformes : HBO Max
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 7
+- durée épisode : 60
 - pourquoi : Pour qui a aimé The Killing (17) et Broadchurch.
 
 ### Slow Horses
@@ -450,15 +505,25 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 7
+- plateformes : Apple TV+
+- statut : en cours
+- nombre de saisons : 6
+- épisodes : 36
+- durée épisode : 46
 - pourquoi : Pour l'amateur du Bureau des Légendes.
 
 ### From
 - id : s-from
 - par : Série en cours
-- genre : Horreur, mystère · en cours
+- genre : Horreur, mystère
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 8
+- plateformes : Canal+ (saison 1), Netflix, Paramount+
+- statut : en cours
+- nombre de saisons : 4
+- épisodes : 40
+- durée épisode : 51
 - pourquoi : Pour qui a aimé Lost (17).
 
 ### Steins;Gate
@@ -468,15 +533,25 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 9
+- plateformes : Prime Video
+- statut : terminée
+- nombre de saisons : 1
+- épisodes : 24
+- durée épisode : 25
 - pourquoi : Pour qui a aimé Boku dake ga Inai Machi (17) et Dark.
 
 ### Conversations with a Killer: The Ted Bundy Tapes
 - id : s-ted-bundy-tapes
 - par : True crime, minisérie
-- genre : True crime documentaire · minisérie
+- genre : True crime documentaire
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 10
+- plateformes : Netflix
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 4
+- durée épisode : 59
 - pourquoi : Comme Making a Murderer (19), Grégory et Don't F**k with Cats (17).
 
 ## Films
@@ -488,6 +563,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 1
+- durée : 131
+- plateformes : Paramount+
 - pourquoi : Avant Prisoners et Premier contact (18 tous les deux).
 
 ### Memories of Murder
@@ -497,6 +574,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 2
+- durée : 131
+- plateformes : OCS, Molotov, SFR Play
 - pourquoi : Okja 18, Parasite 17. Pour qui a aimé Zodiac.
 
 ### Gone Baby Gone
@@ -506,6 +585,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 3
+- durée : 114
+- plateformes : Paramount+
 - pourquoi : Pour qui a aimé Mystic River et Prisoners.
 
 ### L'Accusé (Contratiempo)
@@ -515,6 +596,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 4
+- durée : 106
+- plateformes : 
 - pourquoi : Thriller espagnol, pour qui a aimé Usual Suspects et Slevin.
 
 ### Triangle
@@ -524,6 +607,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 5
+- durée : 99
+- plateformes : 
 - pourquoi : Pour qui a aimé Predestination (18) et Coherence.
 
 ### Annihilation
@@ -533,6 +618,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 6
+- durée : 115
+- plateformes : Prime Video, Molotov
 - pourquoi : Par le réalisateur d'Ex Machina. Pour qui a aimé Premier contact.
 
 ### Blade Runner 2049
@@ -542,6 +629,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 7
+- durée : 164
+- plateformes : Prime Video, HBO Max
 - pourquoi : Villeneuve encore. Tu as vu le premier Blade Runner, mais pas la suite.
 
 ### Everything Everywhere All at Once
@@ -551,6 +640,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 8
+- durée : 139
+- plateformes : Prime Video, HBO Max, Paramount+
 - pourquoi : Pour qui a aimé Mr. Nobody.
 
 ### Nocturnal Animals
@@ -560,6 +651,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 9
+- durée : 116
+- plateformes : Netflix, HBO Max
 - pourquoi : Pour qui a aimé Gone Girl (18).
 
 ### Mademoiselle
@@ -569,4 +662,5 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-11-28
 - ordre : 10
+- durée : 145
 - pourquoi : Par le réalisateur d'Old Boy.
