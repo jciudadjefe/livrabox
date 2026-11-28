@@ -14,6 +14,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 1
+- livraddict : https://www.livraddict.com/biblio/livre/le-manuscrit-inacheve.html
+- moyenne : 16,8
+- stats : Livraddict
+- votes : 1222
+- lecteurs : 1891
+- pages : 526
 - pourquoi : Le tome 1 de la série Caleb Traskman, à lire avant Il était deux fois (tome 2, déjà sur ton Kindle aussi). Thilliez est ton auteur le plus lu : 18 pour 1991, 17 pour Rêver.
 
 ### Le Boyfriend
@@ -24,6 +30,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 2
+- livraddict : https://www.livraddict.com/biblio/livre/le-boyfriend.html
+- moyenne : 16,1
+- stats : Livraddict
+- votes : 697
+- lecteurs : 1040
+- pages : 400
 - pourquoi : Déjà sur ton Kindle. McFadden, c'est 18 pour La Femme de ménage et 16 pour La psy. Un livre seul, sans série.
 
 ### Toutes les nuances de la nuit
@@ -52,6 +64,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 4
+- livraddict : https://www.livraddict.com/biblio/livre/l-espion-francais.html
+- moyenne : 16,5
+- stats : Livraddict
+- votes : 34
+- lecteurs : 36
+- pages : 528
 - pourquoi : Déjà sur ton Kindle. La suite de L'Homme sans nom, que tu as lu et noté 16. Pour qui a aimé Le Bureau des légendes (17).
 
 ### Surtensions
@@ -80,6 +98,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 6
+- livraddict : https://www.livraddict.com/biblio/livre/vindicta.html
+- moyenne : 17,4
+- stats : Livraddict
+- votes : 482
+- lecteurs : 655
+- pages : 577
 - pourquoi : Un thriller français indépendant, sans série à suivre. Pour qui a aimé Le Chuchoteur (17) et Les Refuges (16).
 
 ### Les Sept Maris d'Evelyn Hugo
@@ -108,6 +132,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 8
+- livraddict : https://www.livraddict.com/biblio/livre/l-ame-du-mal.html
+- moyenne : 16,8
+- stats : Livraddict
+- votes : 1126
+- lecteurs : 1985
+- pages : 515
 - pourquoi : Le tome 1 de sa Trilogie du mal, son livre le plus suivi. Plus proche du thriller d'enquête que Le Signal (13), dans la veine de Thilliez.
 
 ### Dungeon Crawler Carl, tome 1
@@ -136,6 +166,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 10
+- livraddict : https://www.livraddict.com/biblio/livre/les-lendemains.html
+- moyenne : 17,1
+- stats : Livraddict
+- votes : 855
+- lecteurs : 1290
+- pages : 348
 - pourquoi : Déjà sur ton Kindle. Pour changer des thrillers : un roman d'émotion, si tu as aimé Avant toi et Chère Ella (17). Tout le bleu du ciel, de la même autrice, est noté 17,7.
 
 ### J'irai tuer pour vous
@@ -208,6 +244,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle (en anglais, la trilogie entière)
 - lot : 2026-11-28
 - ordre : 15
+- livraddict : https://www.livraddict.com/biblio/livre/l-assassin-royal-tome-01-l-apprenti-assassin.html
+- moyenne : 17,2
+- stats : Livraddict
+- votes : 1905
+- lecteurs : 3561
+- pages : 412
 - pourquoi : Une fantasy racontée par un seul narrateur, donc facile à suivre. Pour alterner après les thrillers, si tu as aimé Harry Potter (17) et Le puits des mémoires (15).
 
 ### Ma vie sans gravité
@@ -333,9 +375,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 23
+- kindle : https://www.amazon.fr/s?k=Juste+une+ombre+Karine+Giebel&i=digital-text
+- livraddict : https://www.livraddict.com/biblio/livre/juste-une-ombre.html
 - moyenne : 17,1
 - stats : Livraddict
-- kindle : https://www.amazon.fr/s?k=Juste+une+ombre+Karine+Giebel&i=digital-text
+- votes : 1174
+- lecteurs : 1657
+- pages : 501
 - pourquoi : Dans tes envies Livraddict. Giebel : 15 pour Toutes blessent, la dernière tue. Plus resserré que Glen Affric (14).
 
 ### November 9
@@ -412,6 +458,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 28
+- livraddict : https://www.livraddict.com/biblio/livre/une-belle-vie.html
+- moyenne : 17,2
+- stats : Livraddict
+- votes : 1019
+- lecteurs : 1503
+- pages : 377
 - pourquoi : Déjà sur ton Kindle. Grimaldi, dont tu as lu Il nous restera ça (15). Une lecture douce entre deux polars.
 
 ### Il est grand temps de rallumer les étoiles
@@ -422,6 +474,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 29
+- livraddict : https://www.livraddict.com/biblio/livre/il-est-grand-temps-de-rallumer-les-etoiles.html
+- moyenne : 17,2
+- stats : Livraddict
+- votes : 2600
+- lecteurs : 3805
+- pages : 387
 - pourquoi : Déjà sur ton Kindle. Grimaldi en version road trip, pour alterner avec les thrillers.
 
 ### Le Meurtre de Roger Ackroyd (The Murder of Roger Ackroyd)
@@ -432,6 +490,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle (en anglais)
 - lot : 2026-11-28
 - ordre : 30
+- livraddict : https://www.livraddict.com/biblio/livre/le-meurtre-de-roger-ackroyd.html
+- moyenne : 16,9
+- stats : Livraddict
+- votes : 955
+- lecteurs : 1892
+- pages : 252
 - pourquoi : Un des Christie les mieux notés, court, avec un seul enquêteur et peu de suspects. Tu as mis 14 à Ils étaient dix ; celui-ci est souvent préféré par ceux qui aiment les fins à retournement de Thilliez.
 
 ### Les Apparences (Gone Girl)
@@ -675,6 +739,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 46
+- livraddict : https://www.livraddict.com/biblio/livre/mon-coeur-a-demenage.html
+- moyenne : 15,9
+- stats : Livraddict
+- votes : 213
+- lecteurs : 310
+- pages : 390
 - pourquoi : Déjà sur ton Kindle. Bussi, auteur de Nymphéas noirs (14). Plus court et plus direct.
 
 ### The Night Circus (Le Cirque des rêves)
@@ -685,6 +755,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 47
+- livraddict : https://www.livraddict.com/biblio/livre/le-cirque-des-reves.html
+- moyenne : 16,5
+- stats : Livraddict
+- votes : 634
+- lecteurs : 967
+- pages : 496
 - pourquoi : Déjà sur ton Kindle, en anglais. Une fantasy pour adultes, pour qui a aimé Le Prestige (17).
 
 ### L'Institut
@@ -815,6 +891,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 56
+- livraddict : https://www.livraddict.com/biblio/livre/le-prix-des-etoiles-tome-2-olympus.html
 - pourquoi : Déjà sur ton Kindle. La suite d'Uluru, que tu as lu (14).
 
 ### Le Guide du voyageur galactique
@@ -825,6 +902,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 57
+- livraddict : https://www.livraddict.com/biblio/livre/le-guide-galactique-h2g2-tome-1-guide-du-routard-galactique-le-guide-galactique-le-routard-galactique-le-guide-du-voyageur-galactique.html
+- moyenne : 16,0
+- stats : Livraddict
+- votes : 426
+- lecteurs : 869
+- pages : 216
 - pourquoi : Déjà sur ton Kindle. Une SF qui fait rire, très courte. Pour souffler entre deux thrillers.
 
 ### Les Démoniaques
@@ -894,6 +977,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - lot : 2026-11-28
 - ordre : 63
 - livraddict : https://www.livraddict.com/biblio/livre/la-femme-de-menage-tome-2-les-secrets-de-la-femme-de-menage.html
+- moyenne : 16,2
+- stats : Livraddict
 - pourquoi : Tome 2, après le tome 1 noté 18.
 
 ### Le Sang des innocents
@@ -919,6 +1004,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 65
+- livraddict : https://www.livraddict.com/biblio/livre/silo-tome-1.html
+- moyenne : 16,3
+- stats : Livraddict
+- votes : 850
+- lecteurs : 1259
+- pages : 558
 - pourquoi : Pour qui a aimé Weir et Crouch. La série Silo, dans tes envies, en est l'adaptation.
 
 ## Séries
