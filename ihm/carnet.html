@@ -80,6 +80,12 @@ form.add{background:var(--surface);border:1px solid var(--line);border-radius:12
 form.add .full{grid-column:1/-1}
 form.add h3{margin:0;font-family:var(--display);font-size:1rem;grid-column:1/-1}
 @media (max-width:520px){form.add{grid-template-columns:1fr}}
+.stats{display:flex;gap:12px;align-items:center}
+.avg{font-family:var(--mono);font-size:1.35rem;font-weight:500;line-height:1;padding:8px 10px;border-radius:10px;background:var(--ok-soft);color:var(--ok);white-space:nowrap}
+.avg small{font-size:.7rem;margin-left:2px;opacity:.8}
+.stats-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.genre{font-weight:600;font-size:.88rem}
+.src{font-size:.78rem;color:var(--muted)}
 .site-links{display:flex;gap:6px;flex-wrap:wrap}
 .site-link{font-size:.8rem;font-weight:600;text-decoration:none;color:var(--accent);border:1px solid var(--line);border-radius:8px;padding:5px 10px}
 .site-link:hover{border-color:var(--accent)}
@@ -272,6 +278,20 @@ function siteLinks(r){
   return el("div",{class:"site-links"}, L);
 }
 
+function fmtN(n){ return Number(n).toLocaleString("fr-FR"); }
+function statsLine(r){
+  if (r.avg == null && !r.genre) return null;
+  const who = r.kind === "livre" ? "lecteurs" : "spectateurs";
+  const bits = [];
+  if (r.votes != null) bits.push(fmtN(r.votes) + " votes");
+  if (r.readers != null) bits.push(fmtN(r.readers) + " " + who);
+  return el("div",{class:"stats"},
+    r.avg != null ? el("span",{class:"avg"}, String(r.avg).replace(".",","), el("small",null,"/20")) : null,
+    el("div",{class:"stats-txt"},
+      r.genre ? el("span",{class:"genre"}, r.genre) : null,
+      r.avg != null ? el("span",{class:"src"}, "Moyenne " + (r.statsSource || "") + (bits.length ? " · " + bits.join(" · ") : "")) : null));
+}
+
 function recoCard(r){
   const done = DONE_RECO.has(r.status);
   const showDetail = NEEDS_NOTE.has(r.status) || open.has("r"+r.id);
@@ -280,6 +300,7 @@ function recoCard(r){
       el("h3",{class:"title"}, r.title),
       r.note != null ? el("span",{class:"score"}, String(r.note).replace(".",",")+" / 20") : null),
     r.by ? el("div",{class:"by"}, r.by) : null,
+    statsLine(r),
     r.why ? el("p",{class:"why"}, r.why) : null,
     el("div",{class:"meta"},
       r.source ? el("span",{class:"tag"+(/kindle/i.test(r.source)?" kindle":"")}, r.source) : null,
