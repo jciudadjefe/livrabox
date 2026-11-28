@@ -80,6 +80,10 @@ form.add{background:var(--surface);border:1px solid var(--line);border-radius:12
 form.add .full{grid-column:1/-1}
 form.add h3{margin:0;font-family:var(--display);font-size:1rem;grid-column:1/-1}
 @media (max-width:520px){form.add{grid-template-columns:1fr}}
+.site-links{display:flex;gap:6px;flex-wrap:wrap}
+.site-link{font-size:.8rem;font-weight:600;text-decoration:none;color:var(--accent);border:1px solid var(--line);border-radius:8px;padding:5px 10px}
+.site-link:hover{border-color:var(--accent)}
+.site-link:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .tracker{display:flex;flex-direction:column;gap:8px;background:var(--accent-soft);border-radius:10px;padding:10px 12px}
 .ep{display:flex;gap:10px;align-items:center;font-size:1rem;cursor:pointer;color:var(--fg);font-weight:500}
 .ep input{width:22px;height:22px;accent-color:var(--accent);flex:none}
@@ -247,6 +251,27 @@ function trackerBlock(r){
   return kids.length ? el("div",{class:"tracker"}, kids) : null;
 }
 
+function gsite(site, q){ return "https://www.google.com/search?q=" + encodeURIComponent("site:" + site + " " + q); }
+function siteLinks(r){
+  const q = r.title + (r.by && r.kind === "livre" ? " " + r.by : "");
+  const L = [];
+  const lnk = (href, txt) => el("a",{class:"site-link",href,target:"_blank",rel:"noopener"}, txt + " ↗");
+  if (r.kind === "livre"){
+    const shop = safeHref(r.shop) || ("https://www.amazon.fr/s?k=" + encodeURIComponent(q) + "&i=digital-text");
+    const owned = /kindle/i.test(r.source || "");
+    let txt = owned ? "Kindle (déjà acheté)" : "Kindle";
+    if (!owned && r.price != null) txt += " · " + String(r.price).replace(".",",") + " €" + (r.priceDate ? " le " + new Date(r.priceDate).toLocaleDateString("fr-FR",{day:"numeric",month:"short"}) : "");
+    else if (!owned && !DONE_RECO.has(r.status)) txt += " · voir le prix";
+    L.push(lnk(shop, txt));
+    const la = safeHref(r.livraddict) || (/livraddict/i.test(r.link||"") ? safeHref(r.link) : null) || gsite("livraddict.com", q);
+    L.push(lnk(la, "Livraddict"));
+  } else {
+    const sb = safeHref(r.seriebox) || (/seriebox\.com\/./i.test(r.link||"") && !/seriebox\.com\/?$/i.test(r.link) ? safeHref(r.link) : null) || gsite("seriebox.com", r.title);
+    L.push(lnk(sb, "Seriebox"));
+  }
+  return el("div",{class:"site-links"}, L);
+}
+
 function recoCard(r){
   const done = DONE_RECO.has(r.status);
   const showDetail = NEEDS_NOTE.has(r.status) || open.has("r"+r.id);
@@ -258,8 +283,8 @@ function recoCard(r){
     r.why ? el("p",{class:"why"}, r.why) : null,
     el("div",{class:"meta"},
       r.source ? el("span",{class:"tag"+(/kindle/i.test(r.source)?" kindle":"")}, r.source) : null,
-      (safeHref(r.shop) && !DONE_RECO.has(r.status)) ? el("a",{class:"yt-link",href:safeHref(r.shop),target:"_blank",rel:"noopener"}, "Kindle" + (r.price != null ? " : " + String(r.price).replace(".",",") + " €" + (r.priceDate ? " (relevé le " + new Date(r.priceDate).toLocaleDateString("fr-FR",{day:"numeric",month:"short"}) + ")" : "") : " : voir le prix") + " ↗") : null,
       r.integre ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null),
+    siteLinks(r),
     trackerBlock(r),
     chips(RECO_STATUS, r.status || null, v => {
       if (v && NEEDS_NOTE.has(v)) open.add("r"+r.id);
