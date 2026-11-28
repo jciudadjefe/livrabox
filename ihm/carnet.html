@@ -52,6 +52,7 @@ h2{font-family:var(--display);font-weight:500;font-size:1.05rem;margin:10px 0 0;
 .meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .tag{font-size:.72rem;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
 .tag.kindle{background:var(--warn-soft);color:var(--warn)}
+.tag.wish{background:transparent;border:1px solid var(--ok);color:var(--ok)}
 .tag.ok{background:var(--ok-soft);color:var(--ok)}
 .tag.claude{background:var(--line);color:var(--fg)}
 .score{font-family:var(--mono);font-size:.9rem;font-weight:500;white-space:nowrap}
@@ -132,8 +133,13 @@ details.hist[open]>summary{margin-bottom:10px}
 const KINDS = {livres:"livre", series:"serie", films:"film"};
 const RECO_STATUS = [
   ["envie","Ça me tente"],["en_cours","En cours"],["fini","Fini","good"],
-  ["abandonne","Abandonné","bad"],["pas_pour_moi","Pas pour moi","bad"],["deja","Déjà lu ou vu"]
+  ["abandonne","Abandonné","bad"],["pas_pour_moi","Pas pour moi","bad"],["deja","Déjà lu ou vu"],["plus_tard","Pas en ce moment"]
 ];
+const SNOOZE_DAYS = 90, BOOKS_SHOWN = 50;
+function isSnoozed(r){ return r.status === "plus_tard" && r.snoozeUntil && new Date(r.snoozeUntil + "T00:00:00") > new Date(); }
+function isActive(r){ return !DONE_RECO.has(r.status) && !isSnoozed(r); }
+function inDays(n){ const d = new Date(); d.setDate(d.getDate() + n); return d.toISOString().slice(0,10); }
+function frDate(iso){ return new Date(iso + "T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"}); }
 const YT_STATUS = [
   ["a_voir","À voir"],["vu","Vu","good"],["pas_fini","Pas fini"],["skippe","Skippé","bad"],["plus_tard","Plus tard"]
 ];
@@ -150,7 +156,7 @@ let db = null, files = null, mdRecos = null, mdState = "wait", dbRecos = [], tri
 const open = new Set(); // fiches dont le détail est ouvert
 const MD_PATH = "livrabox/recommendations/recos.md";
 // clé du .md -> champ. Même liste que scripts/recos_md.py.
-const MD_KEYS = {"id":"id","par":"by","genre":"genre","possédé":"owned","source":"source","lot":"batch","ordre":"order","moyenne":"avg","votes":"votes","lecteurs":"readers","stats":"statsSource","saisons":"seasons","livraddict":"livraddict","seriebox":"seriebox","kindle":"shop","prix":"price","prix relevé le":"priceDate","pages":"pages","durée":"runtime","plateformes":"platforms","statut":"showStatus","nombre de saisons":"nSeasons","épisodes":"episodes","durée épisode":"epRuntime","pourquoi":"why"};
+const MD_KEYS = {"id":"id","par":"by","genre":"genre","possédé":"owned","envie livraddict":"wish","source":"source","lot":"batch","ordre":"order","moyenne":"avg","votes":"votes","lecteurs":"readers","stats":"statsSource","saisons":"seasons","livraddict":"livraddict","seriebox":"seriebox","kindle":"shop","prix":"price","prix relevé le":"priceDate","pages":"pages","durée":"runtime","plateformes":"platforms","statut":"showStatus","nombre de saisons":"nSeasons","épisodes":"episodes","durée épisode":"epRuntime","pourquoi":"why"};
 const MY_SUBS = /canal\+|prime video/i; // ses abonnements actuels (profil.md)
 const MD_NUM = new Set(["order","avg","votes","readers","price","pages","runtime","nSeasons","episodes","epRuntime"]);
 const MD_SECTIONS = {"livres":"livre","séries":"serie","series":"serie","films":"film"};
@@ -184,14 +190,14 @@ function parseMd(text){
       let v = m[2].trim();
       if (MD_NUM.has(f)) v = v === "" ? null : Number(v.replace(",","."));
       else if (f === "seasons") v = (v.match(/\d+/g) || []).map(Number);
-      else if (f === "owned") v = /^o/i.test(v);
+      else if (f === "owned" || f === "wish") v = /^o/i.test(v);
       cur[f] = v;
     }
   }
   return out.filter(r => r.id && /^[\w-]+$/.test(r.id));
 }
 // Le contenu vient du .md, l'état (statut, note, épisode vu) de la base.
-const STATE = ["status","note","comment","integre","progress","link","updatedAt"];
+const STATE = ["status","note","comment","integre","progress","link","updatedAt","snoozeUntil"];
 function mergeRecos(){
   if (!mdRecos){ recos = dbRecos; return; }
   const byId = new Map(dbRecos.map(d => [d.id, d]));
@@ -398,13 +404,17 @@ function recoCard(r){
     r.why ? el("p",{class:"why"}, r.why) : null,
     el("div",{class:"meta"},
       r.source ? el("span",{class:"tag"+(isOwned(r)?" kindle":"")}, r.source) : null,
-      r.integre ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null),
+      r.wish ? el("span",{class:"tag wish"},"Dans tes envies Livraddict") : null,
+      r.integre && r.status ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null),
     siteLinks(r),
     trackerBlock(r),
     chips(RECO_STATUS, r.status || null, v => {
       if (v && NEEDS_NOTE.has(v)) open.add("r"+r.id);
-      write("recos/"+r.id, () => saveDoc("recos", r, {status:v, updatedAt:now(), integre:false}));
+      const upd = {status:v, updatedAt:now(), integre:false};
+      upd.snoozeUntil = v === "plus_tard" ? inDays(SNOOZE_DAYS) : null;
+      write("recos/"+r.id, () => saveDoc("recos", r, upd));
     }, "Où tu en es"),
+    isSnoozed(r) ? el("div",{class:"scale"},"En pause jusqu'au "+frDate(r.snoozeUntil)+" : je te la reproposerai ensuite.") : null,
     showDetail ? noteEditor(r, "recos") : el("button",{type:"button",class:"btn ghost",style:"align-self:flex-start",onclick:()=>{open.add("r"+r.id); render();}},"Ajouter une note ou un commentaire"));
 }
 
@@ -521,7 +531,7 @@ function render(){
   document.querySelectorAll("#tabs a").forEach(a => a.setAttribute("aria-current", a.dataset.tab === t ? "page" : "false"));
   const act = document.querySelector('#tabs a[aria-current="page"]');
   if (act){ const nv = act.parentElement; if (act.offsetLeft + act.offsetWidth > nv.scrollLeft + nv.clientWidth || act.offsetLeft < nv.scrollLeft) nv.scrollLeft = act.offsetLeft - 8; }
-  for (const [k,kind] of Object.entries(KINDS)) document.getElementById("n-"+k).textContent = recos.filter(r => r.kind === kind && !DONE_RECO.has(r.status)).length;
+  for (const [k,kind] of Object.entries(KINDS)) document.getElementById("n-"+k).textContent = Math.min(kind === "livre" ? BOOKS_SHOWN : 1e9, recos.filter(r => r.kind === kind && isActive(r)).length);
   document.getElementById("n-achats").textContent = achats.filter(a => !DONE_ACHAT.has(a.status) && !(a.until && new Date(a.until+"T23:59:00") < new Date())).length;
   document.getElementById("n-youtube").textContent = videos.filter(v => !DONE_YT.has(v.status)).length + chaines.filter(c => !DONE_CH.has(c.status)).length;
 
@@ -557,8 +567,22 @@ function render(){
       if (batch) kids.push(el("div",{class:"notice"},"Recos du "+new Date(batch+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"})+". Zéro spoil : chaque reco est justifiée par tes notes, jamais par l'histoire."));
       let shown = items;
       if (kind === "livre"){
-        kids.push(filterBar(items.filter(r => !DONE_RECO.has(r.status))));
-        shown = items.filter(r => (!filt.own || (filt.own === "oui") === isOwned(r)) && (!filt.genre || genresOf(r).includes(filt.genre)));
+        // Toutes les recos actives sont classées par ordre de préférence ; on en montre BOOKS_SHOWN.
+        const act = recos.filter(r => r.kind === "livre" && isActive(r)).sort((a,b) => (a.order||999)-(b.order||999));
+        kids.push(filterBar(act));
+        const match = act.filter(r => (!filt.own || (filt.own === "oui") === isOwned(r)) && (!filt.genre || genresOf(r).includes(filt.genre)));
+        const top = match.slice(0, BOOKS_SHOWN);
+        kids.push(el("div",{class:"scale"}, top.length + " livres, classés du plus conseillé au moins conseillé" + (match.length > top.length ? " (" + (match.length - top.length) + " autres en réserve)" : "") + "."));
+        kids.push(top.length ? el("div",{class:"list"}, top.map(recoCard)) : el("div",{class:"empty"}, act.length ? "Aucune reco active avec ces filtres." : "Pas de reco ici pour l'instant."));
+        const snoozed = items.filter(isSnoozed);
+        for (const [lab, arr] of [["En pause", snoozed], ["Historique", items.filter(r => DONE_RECO.has(r.status))]]){
+          if (!arr.length) continue;
+          const hk = "hist:"+lab;
+          const d = el("details",{class:"hist",open:open.has(hk)||null,ontoggle:()=>{d.open?open.add(hk):open.delete(hk);}},
+            el("summary",null, lab+" ("+arr.length+")"), el("div",{class:"list"}, arr.map(recoCard)));
+          kids.push(d);
+        }
+        shown = null;
       } else {
         const act = items.filter(r => !DONE_RECO.has(r.status));
         const nSub = act.filter(onMySubs).length;
@@ -568,7 +592,7 @@ function render(){
         if (filt.dispo) shown = items.filter(onMySubs);
         shown = [...shown].sort((a,b) => (a.status === "en_cours" ? 0 : 1) - (b.status === "en_cours" ? 0 : 1) || (onMySubs(b)?1:0) - (onMySubs(a)?1:0));
       }
-      kids.push(...section(shown, recoCard, r => DONE_RECO.has(r.status),
+      if (shown) kids.push(...section(shown, recoCard, r => DONE_RECO.has(r.status),
         shown.length < items.length ? "Aucune reco active avec ces filtres." : "Pas de reco ici pour l'instant. Demande à Claude dans le projet Livrabox.", "Historique"));
     } else kids.push(el("div",{class:"empty"},"Chargement de tes recos…"));
   }

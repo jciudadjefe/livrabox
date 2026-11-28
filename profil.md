@@ -82,6 +82,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **YouTube** : je regarde pas mal de vidéos YouTube sur mon temps perso. Je note celles à voir dans le carnet (vu, skippé, pas fini, avis), qui sert à cerner mes goûts YouTube. Mes chaînes préférées sont listées dans « Ce que j'aime ».
 - **Plateformes** : fin novembre 2026, je n'ai que **Canal+** et **Amazon Prime Video**. Privilégier les films et séries dispo sur ces deux plateformes et indiquer clairement la dispo (sinon dire où c'est).
 - **Infos pratiques sur les recos** : je veux voir le nombre de pages d'un livre, la durée d'un film, et pour une série son statut (en cours ou terminée), le nombre de saisons, le nombre total d'épisodes et la durée d'un épisode.
+- **Recos de livres** (28/11/2026) : je veux une longue liste (50 livres affichés, classés du plus conseillé au moins conseillé), en piochant beaucoup dans ce que j'ai déjà acheté sur Kindle et dans mes envies Livraddict. La première sélection de 20 ne m'inspirait pas vraiment. *Les Secrets de la femme de ménage* : pas en ce moment, à reproposer fin février 2027.
 - **Croisements** : j'aime lire le livre et voir l'adaptation (*Harry Potter*, *Le Prestige*, *Misery*, *Fight Club*, *Seul sur Mars*, *Projet Dernière Chance*, *La Ligne verte*).
 
 ## Pour les recommandations

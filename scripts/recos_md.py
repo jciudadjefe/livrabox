@@ -19,7 +19,7 @@ MD = "recommendations/recos.md"
 SECTIONS = [("livre", "Livres"), ("serie", "Séries"), ("film", "Films")]
 # clé du md -> champ de la base. Même liste que dans ihm/carnet.html (MD_KEYS).
 KEYS = [
-    ("id", "id"), ("par", "by"), ("genre", "genre"), ("possédé", "owned"), ("source", "source"),
+    ("id", "id"), ("par", "by"), ("genre", "genre"), ("possédé", "owned"), ("envie livraddict", "wish"), ("source", "source"),
     ("lot", "batch"), ("ordre", "order"), ("moyenne", "avg"), ("votes", "votes"), ("lecteurs", "readers"),
     ("stats", "statsSource"), ("saisons", "seasons"), ("livraddict", "livraddict"), ("seriebox", "seriebox"),
     ("kindle", "shop"), ("prix", "price"), ("prix relevé le", "priceDate"), ("pages", "pages"), ("durée", "runtime"),
@@ -58,9 +58,16 @@ def export(src, out):
         for d in sorted((d for d in docs if d.get("kind") == kind), key=lambda d: (d.get("batch") or "", d.get("order") or 0)):
             lines.append("### " + d["title"])
             for key, field in KEYS:
+                if field == "wish":
+                    if d.get("wish"):
+                        lines.append("- envie livraddict : oui")
+                    continue
                 if field == "owned":
                     if kind == "livre":
-                        lines.append("- possédé : " + ("oui" if re.search("kindle", d.get("source") or "", re.I) else "non"))
+                        o = d.get("owned")
+                        if o is None:
+                            o = bool(re.search("kindle", d.get("source") or "", re.I))
+                        lines.append("- possédé : " + ("oui" if o else "non"))
                     continue
                 v = d.get(field)
                 if v is None or v == "" or v == []:
@@ -100,7 +107,7 @@ def parse(path):
                     v = int(v)
             elif field == "seasons":
                 v = [int(x) for x in re.findall(r"\d+", v)]
-            elif field == "owned":
+            elif field in ("owned", "wish"):
                 v = v.lower().startswith("o")
             cur[field] = v
     for r in out:

@@ -6,335 +6,6 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 
 ## Livres
 
-### Le Sang des innocents
-- id : l-sang-des-innocents
-- par : S. A. Cosby
-- genre : Thriller, policier, roman noir
-- possédé : non
-- source : En cours
-- lot : 2026-11-28
-- ordre : 0
-- livraddict : https://www.livraddict.com/biblio/book.php?id=464468
-- moyenne : 17,1
-- votes : 208
-- lecteurs : 275
-- stats : Livraddict
-- pages : 397
-- pourquoi : Ta lecture en cours, choisie pour le thème « USA » du book club.
-
-### Atomka
-- id : l-atomka
-- par : Franck Thilliez
-- genre : Policier, thriller
-- possédé : non
-- source : Nouveau
-- lot : 2026-11-28
-- ordre : 1
-- livraddict : https://www.livraddict.com/biblio/livre/franck-sharko-et-lucie-henebelle-tome-3-atomka.html
-- kindle : https://www.amazon.fr/s?k=Atomka+Franck+Thilliez&i=digital-text
-- moyenne : 16,6
-- votes : 687
-- lecteurs : 1241
-- stats : Livraddict
-- pages : 596
-- pourquoi : Tome 3 de Sharko et Henebelle, la suite logique après Gataca. Tu as donné 18 à La faille (tome 8).
-
-### Les Secrets de la femme de ménage
-- id : l-secrets-femme-de-menage
-- par : Freida McFadden
-- genre : Thriller psychologique
-- possédé : oui
-- source : Déjà sur ton Kindle
-- lot : 2026-11-28
-- ordre : 2
-- livraddict : https://www.livraddict.com/biblio/livre/la-femme-de-menage-tome-2-les-secrets-de-la-femme-de-menage.html
-- pourquoi : Tome 2, après le tome 1 noté 18.
-
-### Le Tribunal des âmes
-- id : l-tribunal-des-ames
-- par : Donato Carrisi
-- genre : Policier
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 3
-- livraddict : https://www.livraddict.com/biblio/livre/le-tribunal-des-ames.html
-- kindle : https://www.amazon.fr/s?k=Le+Tribunal+des+%C3%A2mes+Donato+Carrisi&i=digital-text
-- moyenne : 16,1
-- votes : 333
-- lecteurs : 558
-- stats : Livraddict
-- pages : 453
-- pourquoi : Tu as lu toute la série Mila Vasquez (16 à 17). C'est son autre série.
-
-### Toutes les nuances de la nuit
-- id : l-nuances-de-la-nuit
-- par : Chris Whitaker
-- genre : Policier, thriller
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 4
-- livraddict : https://www.livraddict.com/biblio/livre/toutes-les-nuances-de-la-nuit.html
-- kindle : https://www.amazon.fr/s?k=Toutes+les+nuances+de+la+nuit+Chris+Whitaker&i=digital-text
-- moyenne : 17,6
-- votes : 251
-- lecteurs : 319
-- stats : Livraddict
-- pages : 816
-- pourquoi : Moyenne de 17,6. Pour qui a aimé La Ligne verte (18).
-
-### Dans son silence
-- id : l-dans-son-silence
-- par : Alex Michaelides
-- genre : Thriller
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 5
-- livraddict : https://www.livraddict.com/biblio/livre/dans-son-silence.html
-- kindle : https://www.amazon.fr/s?k=Dans+son+silence+Alex+Michaelides&i=digital-text
-- moyenne : 16,0
-- votes : 646
-- lecteurs : 843
-- stats : Livraddict
-- pages : 374
-- pourquoi : Pour qui a aimé Verity (17) et La psy (16).
-
-### Upgrade
-- id : l-upgrade
-- par : Blake Crouch
-- genre : Science-fiction, thriller
-- possédé : non
-- source : Nouveau
-- lot : 2026-11-28
-- ordre : 6
-- livraddict : https://www.livraddict.com/biblio/livre/upgrade.html
-- kindle : https://www.amazon.fr/s?k=Upgrade+Blake+Crouch&i=digital-text
-- moyenne : 15,8
-- votes : 40
-- lecteurs : 54
-- stats : Livraddict
-- pages : 440
-- pourquoi : Même auteur que Dark Matter (17) et Récursion (15).
-
-### Replay
-- id : l-replay
-- par : Ken Grimwood
-- genre : Science-fiction
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 7
-- livraddict : https://www.livraddict.com/biblio/livre/replay.html
-- kindle : https://www.amazon.fr/s?k=Replay+Ken+Grimwood&i=digital-text
-- moyenne : 15,9
-- votes : 256
-- lecteurs : 390
-- stats : Livraddict
-- pages : 345
-- pourquoi : Moyenne de 15,9. Pour qui a aimé Des fleurs pour Algernon (17).
-
-### Silo
-- id : l-silo
-- par : Hugh Howey
-- possédé : oui
-- source : Déjà sur ton Kindle
-- lot : 2026-11-28
-- ordre : 8
-- pourquoi : Pour qui a aimé Weir et Crouch. La série Silo, dans tes envies, en est l'adaptation.
-
-### Fourth Wing
-- id : l-fourth-wing
-- par : Rebecca Yarros
-- genre : Fantasy, romance
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 9
-- moyenne : 17,7
-- stats : Livraddict (ta liste d'envies)
-- livraddict : https://www.livraddict.com/biblio/book.php?id=441922
-- kindle : https://www.amazon.fr/s?k=Fourth+Wing+Rebecca+Yarros&i=digital-text
-- pourquoi : Même autrice que Chère Ella (17). Moyenne de 17,7.
-
-### La Vérité sur l'affaire Harry Quebert
-- id : l-harry-quebert
-- par : Joël Dicker
-- genre : Thriller
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 10
-- livraddict : https://www.livraddict.com/biblio/livre/la-verite-sur-l-affaire-harry-quebert.html
-- kindle : https://www.amazon.fr/s?k=La+V%C3%A9rit%C3%A9+sur+l%27affaire+Harry+Quebert+Jo%C3%ABl+Dicker&i=digital-text
-- moyenne : 17,2
-- votes : 3838
-- lecteurs : 5758
-- stats : Livraddict
-- pages : 665
-- pourquoi : Moyenne de 17,2, pour un fan de Thilliez.
-
-### Le Tueur de l'ombre
-- id : l-tueur-de-l-ombre
-- par : Claire Favan
-- genre : Thriller
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 11
-- livraddict : https://www.livraddict.com/biblio/livre/le-tueur-de-l-ombre.html
-- kindle : https://www.amazon.fr/s?k=Le+Tueur+de+l%27ombre+Claire+Favan&i=digital-text
-- moyenne : 16,2
-- votes : 258
-- lecteurs : 390
-- stats : Livraddict
-- pages : 535
-- pourquoi : La suite du Tueur intime, que tu as noté 18. Moyenne de 16,2.
-
-### Nous sommes Légion (Nous sommes Bob, tome 1)
-- id : l-nous-sommes-legion
-- par : Dennis E. Taylor
-- genre : Science-fiction
-- possédé : oui
-- source : Déjà sur ton Kindle
-- lot : 2026-11-28
-- ordre : 12
-- livraddict : https://www.livraddict.com/biblio/livre/nous-sommes-bob-tome-1-nous-sommes-legion.html
-- moyenne : 15,3
-- votes : 39
-- lecteurs : 63
-- stats : Livraddict
-- pages : 384
-- pourquoi : Pour qui a aimé Projet Dernière Chance (19) et Seul sur Mars.
-
-### Les Sept Maris d'Evelyn Hugo
-- id : l-evelyn-hugo
-- par : Taylor Jenkins Reid
-- genre : Contemporain, romance
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 13
-- livraddict : https://www.livraddict.com/biblio/livre/les-sept-maris-d-evelyn-hugo.html
-- kindle : https://www.amazon.fr/s?k=Les+Sept+Maris+d%27Evelyn+Hugo+Taylor+Jenkins+Reid&i=digital-text
-- moyenne : 17,4
-- votes : 2112
-- lecteurs : 2882
-- stats : Livraddict
-- pages : 500
-- pourquoi : Moyenne de 17,4. Pour qui a aimé Verity (17) et Chère Ella (17).
-
-### Surtensions
-- id : l-surtensions
-- par : Olivier Norek
-- genre : Policier
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 14
-- livraddict : https://www.livraddict.com/biblio/livre/surtensions.html
-- kindle : https://www.amazon.fr/s?k=Surtensions+Olivier+Norek&i=digital-text
-- moyenne : 17,5
-- votes : 750
-- lecteurs : 1097
-- stats : Livraddict
-- pages : 501
-- pourquoi : Tome 3 de la série Coste, après Code 93 (16) et Territoires (14). Moyenne de 17,5, la meilleure de la série.
-
-### Dungeon Crawler Carl, tome 1
-- id : l-dungeon-crawler-carl
-- par : Matt Dinniman
-- genre : Science-fiction, humour
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 15
-- livraddict : https://www.livraddict.com/biblio/livre/dungeon-crawler-carl-tome-1.html
-- kindle : https://www.amazon.fr/s?k=Dungeon+Crawler+Carl%2C+tome+1+Matt+Dinniman&i=digital-text
-- moyenne : 17,3
-- votes : 525
-- lecteurs : 784
-- stats : Livraddict
-- pages : 508
-- pourquoi : Moyenne de 17,3. De la SF qui se dévore, pour alterner après un polar.
-
-### Ma vie sans gravité
-- id : l-ma-vie-sans-gravite
-- par : Thomas Pesquet
-- genre : Histoire vraie
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 17
-- livraddict : https://www.livraddict.com/biblio/livre/ma-vie-sans-gravite.html
-- kindle : https://www.amazon.fr/s?k=Ma+vie+sans+gravit%C3%A9+Thomas+Pesquet&i=digital-text
-- moyenne : 17,5
-- votes : 103
-- lecteurs : 157
-- stats : Livraddict
-- pages : 402
-- pourquoi : Moyenne de 17,5. Une histoire vraie pour qui a aimé Seul sur Mars et Projet Dernière Chance (19).
-
-### J'irai tuer pour vous
-- id : l-j-irai-tuer-pour-vous
-- par : Henri Loevenbruck
-- genre : Thriller
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 18
-- moyenne : 17,4
-- stats : Livraddict (ta liste d'envies)
-- livraddict : https://www.livraddict.com/biblio/livre/j-irai-tuer-pour-vous.html
-- kindle : https://www.amazon.fr/s?k=J%27irai+tuer+pour+vous+Henri+Loevenbruck&i=digital-text
-- pourquoi : Moyenne de 17,4, pour un fan de Thilliez et de Carrisi.
-
-### Celle qui sait
-- id : l-celle-qui-sait
-- par : Riley Sager
-- genre : Thriller
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 19
-- moyenne : 16
-- stats : Livraddict (ta liste d'envies)
-- livraddict : https://www.livraddict.com/biblio/livre/celle-qui-sait.html
-- kindle : https://www.amazon.fr/s?k=Celle+qui+sait+Riley+Sager&i=digital-text
-- pourquoi : Moyenne de 16. Pour qui a aimé La femme de ménage (18) et Verity (17).
-
-### Katie
-- id : l-katie
-- par : Michael McDowell
-- genre : Thriller, horreur
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 20
-- moyenne : 17
-- votes : 628
-- lecteurs : 885
-- stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/livre/katie-1.html
-- kindle : https://www.amazon.fr/s?k=Katie+Michael+McDowell&i=digital-text
-- pourquoi : Moyenne de 17. Pour qui a aimé Misery (16) et La Ligne verte (18).
-
-### Ready Player One
-- id : l-ready-player-one
-- par : Ernest Cline
-- genre : Science-fiction
-- possédé : non
-- source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 21
-- moyenne : 16,7
-- votes : 452
-- stats : Livraddict
-- livraddict : https://www.livraddict.com/biblio/livre/ready-player-tome-1-player-one-ready-player-one.html
-- kindle : https://www.amazon.fr/s?k=Ready+Player+One+Ernest+Cline&i=digital-text
-- pourquoi : Moyenne de 16,6. Pour le fan de JDG et de culture rétro, côté roman.
-
 ### Le Manuscrit inachevé
 - id : l-manuscrit-inacheve
 - par : Franck Thilliez
@@ -342,8 +13,64 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 21
+- ordre : 1
 - pourquoi : Le tome 1 de la série Caleb Traskman, à lire avant Il était deux fois (tome 2, déjà sur ton Kindle aussi). Thilliez est ton auteur le plus lu : 18 pour 1991, 17 pour Rêver.
+
+### Le Boyfriend
+- id : l-le-boyfriend
+- par : Freida McFadden
+- genre : Thriller psychologique
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 2
+- pourquoi : Déjà sur ton Kindle. McFadden, c'est 18 pour La Femme de ménage et 16 pour La psy. Un livre seul, sans série.
+
+### Toutes les nuances de la nuit
+- id : l-nuances-de-la-nuit
+- par : Chris Whitaker
+- genre : Policier, thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 3
+- moyenne : 17,6
+- votes : 251
+- lecteurs : 319
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/toutes-les-nuances-de-la-nuit.html
+- kindle : https://www.amazon.fr/s?k=Toutes+les+nuances+de+la+nuit+Chris+Whitaker&i=digital-text
+- pages : 816
+- pourquoi : Moyenne de 17,6. Pour qui a aimé La Ligne verte (18).
+
+### L'Espion français
+- id : l-espion-francais
+- par : Jack Beaumont
+- genre : Thriller, espionnage
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 4
+- pourquoi : Déjà sur ton Kindle. La suite de L'Homme sans nom, que tu as lu et noté 16. Pour qui a aimé Le Bureau des légendes (17).
+
+### Surtensions
+- id : l-surtensions
+- par : Olivier Norek
+- genre : Policier
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 5
+- moyenne : 17,5
+- votes : 750
+- lecteurs : 1097
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/surtensions.html
+- kindle : https://www.amazon.fr/s?k=Surtensions+Olivier+Norek&i=digital-text
+- pages : 501
+- pourquoi : Tome 3 de la série Coste, après Code 93 (16) et Territoires (14). Moyenne de 17,5, la meilleure de la série.
 
 ### Vindicta
 - id : l-vindicta
@@ -352,20 +79,26 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 22
+- ordre : 6
 - pourquoi : Un thriller français indépendant, sans série à suivre. Pour qui a aimé Le Chuchoteur (17) et Les Refuges (16).
 
-### La Colline
-- id : l-la-colline
-- par : Mathilde Beaussault
-- genre : Thriller
-- possédé : oui
-- source : Déjà sur ton Kindle (dans tes envies)
+### Les Sept Maris d'Evelyn Hugo
+- id : l-evelyn-hugo
+- par : Taylor Jenkins Reid
+- genre : Contemporain, romance
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 23
-- moyenne : 16,9
+- ordre : 7
+- moyenne : 17,4
+- votes : 2112
+- lecteurs : 2882
 - stats : Livraddict
-- pourquoi : Déjà dans ta liste d'envies et sur ton Kindle. Un roman court (336 pages), noté 16,9 de moyenne.
+- livraddict : https://www.livraddict.com/biblio/livre/les-sept-maris-d-evelyn-hugo.html
+- kindle : https://www.amazon.fr/s?k=Les+Sept+Maris+d%27Evelyn+Hugo+Taylor+Jenkins+Reid&i=digital-text
+- pages : 500
+- pourquoi : Moyenne de 17,4. Pour qui a aimé Verity (17) et Chère Ella (17).
 
 ### L'Âme du mal
 - id : l-ame-du-mal
@@ -374,8 +107,98 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 24
+- ordre : 8
 - pourquoi : Le tome 1 de sa Trilogie du mal, son livre le plus suivi. Plus proche du thriller d'enquête que Le Signal (13), dans la veine de Thilliez.
+
+### Dungeon Crawler Carl, tome 1
+- id : l-dungeon-crawler-carl
+- par : Matt Dinniman
+- genre : Science-fiction, humour
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 9
+- moyenne : 17,3
+- votes : 525
+- lecteurs : 784
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/dungeon-crawler-carl-tome-1.html
+- kindle : https://www.amazon.fr/s?k=Dungeon+Crawler+Carl%2C+tome+1+Matt+Dinniman&i=digital-text
+- pages : 508
+- pourquoi : Moyenne de 17,3. De la SF qui se dévore, pour alterner après un polar.
+
+### Les Lendemains
+- id : l-les-lendemains
+- par : Mélissa Da Costa
+- genre : Contemporain
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 10
+- pourquoi : Déjà sur ton Kindle. Pour changer des thrillers : un roman d'émotion, si tu as aimé Avant toi et Chère Ella (17). Tout le bleu du ciel, de la même autrice, est noté 17,7.
+
+### J'irai tuer pour vous
+- id : l-j-irai-tuer-pour-vous
+- par : Henri Loevenbruck
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 11
+- moyenne : 17,4
+- stats : Livraddict (ta liste d'envies)
+- livraddict : https://www.livraddict.com/biblio/livre/j-irai-tuer-pour-vous.html
+- kindle : https://www.amazon.fr/s?k=J%27irai+tuer+pour+vous+Henri+Loevenbruck&i=digital-text
+- pages : 640
+- pourquoi : Moyenne de 17,4, pour un fan de Thilliez et de Carrisi.
+
+### La Colline
+- id : l-la-colline
+- par : Mathilde Beaussault
+- genre : Thriller
+- possédé : oui
+- envie livraddict : oui
+- source : Déjà sur ton Kindle (dans tes envies)
+- lot : 2026-11-28
+- ordre : 12
+- moyenne : 16,9
+- stats : Livraddict
+- pages : 336
+- pourquoi : Déjà dans ta liste d'envies et sur ton Kindle. Un roman court (336 pages), noté 16,9 de moyenne.
+
+### Shutter Island
+- id : l-shutter-island
+- par : Dennis Lehane
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 13
+- moyenne : 17,0
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Shutter+Island+Dennis+Lehane&i=digital-text
+- pages : 357
+- pourquoi : Dans tes envies Livraddict. Tu aimes lire le livre d'un film que tu as vu (Le Prestige, Fight Club, Misery).
+
+### Atomka
+- id : l-atomka
+- par : Franck Thilliez
+- genre : Policier, thriller
+- possédé : non
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 14
+- moyenne : 16,6
+- votes : 687
+- lecteurs : 1241
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/franck-sharko-et-lucie-henebelle-tome-3-atomka.html
+- kindle : https://www.amazon.fr/s?k=Atomka+Franck+Thilliez&i=digital-text
+- pages : 596
+- pourquoi : Tome 3 de Sharko et Henebelle, la suite logique après Gataca. Tu as donné 18 à La faille (tome 8).
 
 ### L'Assassin royal, tome 1 (Assassin's Apprentice)
 - id : l-assassin-royal-1
@@ -384,8 +207,222 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais, la trilogie entière)
 - lot : 2026-11-28
-- ordre : 25
+- ordre : 15
 - pourquoi : Une fantasy racontée par un seul narrateur, donc facile à suivre. Pour alterner après les thrillers, si tu as aimé Harry Potter (17) et Le puits des mémoires (15).
+
+### Ma vie sans gravité
+- id : l-ma-vie-sans-gravite
+- par : Thomas Pesquet
+- genre : Histoire vraie
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 16
+- moyenne : 17,5
+- votes : 103
+- lecteurs : 157
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/ma-vie-sans-gravite.html
+- kindle : https://www.amazon.fr/s?k=Ma+vie+sans+gravit%C3%A9+Thomas+Pesquet&i=digital-text
+- pages : 402
+- pourquoi : Moyenne de 17,5. Une histoire vraie pour qui a aimé Seul sur Mars et Projet Dernière Chance (19).
+
+### Leçons de chimie
+- id : l-lecons-de-chimie
+- par : Bonnie Garmus
+- genre : Contemporain
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 17
+- moyenne : 17,4
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Le%C3%A7ons+de+chimie+Bonnie+Garmus&i=digital-text
+- pages : 576
+- pourquoi : Dans tes envies Livraddict. Pour alterner : un roman feel-good noté 17,4, si tu as aimé Les Sept Maris d'Evelyn Hugo.
+
+### Nous sommes Légion (Nous sommes Bob, tome 1)
+- id : l-nous-sommes-legion
+- par : Dennis E. Taylor
+- genre : Science-fiction
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 18
+- moyenne : 15,3
+- votes : 39
+- lecteurs : 63
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/nous-sommes-bob-tome-1-nous-sommes-legion.html
+- pages : 384
+- pourquoi : Pour qui a aimé Projet Dernière Chance (19) et Seul sur Mars.
+
+### Surface
+- id : l-surface
+- par : Olivier Norek
+- genre : Policier
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 19
+- moyenne : 17,2
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Surface+Olivier+Norek&i=digital-text
+- pages : 424
+- pourquoi : Dans tes envies Livraddict. Norek : 16 pour Code 93 et Entre deux mondes. Un livre seul.
+
+### Upgrade
+- id : l-upgrade
+- par : Blake Crouch
+- genre : Science-fiction, thriller
+- possédé : non
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 20
+- moyenne : 15,8
+- votes : 40
+- lecteurs : 54
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/upgrade.html
+- kindle : https://www.amazon.fr/s?k=Upgrade+Blake+Crouch&i=digital-text
+- pages : 440
+- pourquoi : Même auteur que Dark Matter (17) et Récursion (15).
+
+### Le Retour de Carrie Soto
+- id : l-carrie-soto
+- par : Taylor Jenkins Reid
+- genre : Contemporain
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 21
+- moyenne : 17,6
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Le+Retour+de+Carrie+Soto+Taylor+Jenkins+Reid&i=digital-text
+- pages : 426
+- pourquoi : Dans tes envies Livraddict. De l'autrice d'Evelyn Hugo, livre seul.
+
+### La Vérité sur l'affaire Harry Quebert
+- id : l-harry-quebert
+- par : Joël Dicker
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 22
+- moyenne : 17,2
+- votes : 3838
+- lecteurs : 5758
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/la-verite-sur-l-affaire-harry-quebert.html
+- kindle : https://www.amazon.fr/s?k=La+V%C3%A9rit%C3%A9+sur+l%27affaire+Harry+Quebert+Jo%C3%ABl+Dicker&i=digital-text
+- pages : 665
+- pourquoi : Moyenne de 17,2, pour un fan de Thilliez.
+
+### Juste une ombre
+- id : l-juste-une-ombre
+- par : Karine Giebel
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 23
+- moyenne : 17,1
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Juste+une+ombre+Karine+Giebel&i=digital-text
+- pourquoi : Dans tes envies Livraddict. Giebel : 15 pour Toutes blessent, la dernière tue. Plus resserré que Glen Affric (14).
+
+### November 9
+- id : l-november-9
+- par : Colleen Hoover
+- genre : Romance
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 24
+- moyenne : 17,2
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=November+9+Colleen+Hoover&i=digital-text
+- pages : 380
+- pourquoi : Dans tes envies Livraddict. Hoover : 17 pour Verity et Maybe Someday.
+
+### Le Chant du loup (Le Clan Bennett, tome 1)
+- id : l-clan-bennett-1
+- par : TJ Klune
+- genre : Fantasy, romance
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 25
+- moyenne : 17,7
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Le+Chant+du+loup+TJ+Klune&i=digital-text
+- pages : 592
+- pourquoi : Dans tes envies Livraddict, noté 17,7. Plus d'intrigue que La Maison au milieu de la mer céruléenne (13).
+
+### Katie
+- id : l-katie
+- par : Michael McDowell
+- genre : Thriller, horreur
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 26
+- moyenne : 17,0
+- votes : 628
+- lecteurs : 885
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/katie-1.html
+- kindle : https://www.amazon.fr/s?k=Katie+Michael+McDowell&i=digital-text
+- pages : 456
+- pourquoi : Moyenne de 17. Pour qui a aimé Misery (16) et La Ligne verte (18).
+
+### Le Tribunal des âmes
+- id : l-tribunal-des-ames
+- par : Donato Carrisi
+- genre : Policier
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 27
+- moyenne : 16,1
+- votes : 333
+- lecteurs : 558
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/le-tribunal-des-ames.html
+- kindle : https://www.amazon.fr/s?k=Le+Tribunal+des+%C3%A2mes+Donato+Carrisi&i=digital-text
+- pages : 453
+- pourquoi : Tu as lu toute la série Mila Vasquez (16 à 17). C'est son autre série.
+
+### Une belle vie
+- id : l-une-belle-vie
+- par : Virginie Grimaldi
+- genre : Contemporain
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 28
+- pourquoi : Déjà sur ton Kindle. Grimaldi, dont tu as lu Il nous restera ça (15). Une lecture douce entre deux polars.
+
+### Il est grand temps de rallumer les étoiles
+- id : l-rallumer-les-etoiles
+- par : Virginie Grimaldi
+- genre : Contemporain
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 29
+- pourquoi : Déjà sur ton Kindle. Grimaldi en version road trip, pour alterner avec les thrillers.
 
 ### Le Meurtre de Roger Ackroyd (The Murder of Roger Ackroyd)
 - id : l-roger-ackroyd
@@ -394,8 +431,495 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais)
 - lot : 2026-11-28
-- ordre : 26
+- ordre : 30
 - pourquoi : Un des Christie les mieux notés, court, avec un seul enquêteur et peu de suspects. Tu as mis 14 à Ils étaient dix ; celui-ci est souvent préféré par ceux qui aiment les fins à retournement de Thilliez.
+
+### Les Apparences (Gone Girl)
+- id : l-les-apparences
+- par : Gillian Flynn
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 31
+- moyenne : 16,1
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Les+Apparences+Gillian+Flynn&i=digital-text
+- pages : 573
+- pourquoi : Dans tes envies Livraddict. Le livre du Gone Girl de Fincher, que tu as vu.
+
+### Dans son silence
+- id : l-dans-son-silence
+- par : Alex Michaelides
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 32
+- moyenne : 16,0
+- votes : 646
+- lecteurs : 843
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/dans-son-silence.html
+- kindle : https://www.amazon.fr/s?k=Dans+son+silence+Alex+Michaelides&i=digital-text
+- pages : 374
+- pourquoi : Pour qui a aimé Verity (17) et La psy (16).
+
+### Replay
+- id : l-replay
+- par : Ken Grimwood
+- genre : Science-fiction
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 33
+- moyenne : 15,9
+- votes : 256
+- lecteurs : 390
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/replay.html
+- kindle : https://www.amazon.fr/s?k=Replay+Ken+Grimwood&i=digital-text
+- pages : 345
+- pourquoi : Moyenne de 15,9. Pour qui a aimé Des fleurs pour Algernon (17).
+
+### Celle qui sait
+- id : l-celle-qui-sait
+- par : Riley Sager
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 34
+- moyenne : 16,0
+- stats : Livraddict (ta liste d'envies)
+- livraddict : https://www.livraddict.com/biblio/livre/celle-qui-sait.html
+- kindle : https://www.amazon.fr/s?k=Celle+qui+sait+Riley+Sager&i=digital-text
+- pages : 524
+- pourquoi : Moyenne de 16. Pour qui a aimé La femme de ménage (18) et Verity (17).
+
+### Vertige
+- id : l-vertige
+- par : Franck Thilliez
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 35
+- moyenne : 16,5
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Vertige+Franck+Thilliez&i=digital-text
+- pages : 292
+- pourquoi : Dans tes envies Livraddict. Thilliez hors série, court (292 pages).
+
+### Puzzle
+- id : l-puzzle
+- par : Franck Thilliez
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 36
+- moyenne : 16,4
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Puzzle+Franck+Thilliez&i=digital-text
+- pages : 378
+- pourquoi : Dans tes envies Livraddict. Thilliez hors série, livre seul.
+
+### La Maison des voix
+- id : l-maison-des-voix
+- par : Donato Carrisi
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 37
+- moyenne : 16,4
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=La+Maison+des+voix+Donato+Carrisi&i=digital-text
+- pages : 299
+- pourquoi : Dans tes envies Livraddict. Carrisi : 17 pour Le Chuchoteur. Tome 1 d'une nouvelle série.
+
+### L'Espace d'un an (Les Voyageurs, tome 1)
+- id : l-espace-d-un-an
+- par : Becky Chambers
+- genre : Science-fiction
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 38
+- pourquoi : Déjà sur ton Kindle. Chambers : 15 pour Apprendre, si par bonheur. Le tome 1 de sa série la plus aimée, plus vivant que Histoires de moine et de robot (12).
+
+### Tout le bleu du ciel
+- id : l-tout-le-bleu-du-ciel
+- par : Mélissa Da Costa
+- genre : Contemporain
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 39
+- moyenne : 17,7
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Tout+le+bleu+du+ciel+M%C3%A9lissa+Da+Costa&i=digital-text
+- pages : 838
+- pourquoi : Dans tes envies Livraddict, noté 17,7. Un roman d'émotion, pour qui a aimé Avant toi.
+
+### Là où chantent les écrevisses
+- id : l-ecrevisses
+- par : Delia Owens
+- genre : Contemporain, drame
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 40
+- moyenne : 17,2
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=L%C3%A0+o%C3%B9+chantent+les+%C3%A9crevisses+Delia+Owens&i=digital-text
+- pages : 476
+- pourquoi : Dans tes envies Livraddict, noté 17,2. Un livre que tu peux aussi voir en film ensuite.
+
+### Le Tueur de l'ombre
+- id : l-tueur-de-l-ombre
+- par : Claire Favan
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 41
+- moyenne : 16,2
+- votes : 258
+- lecteurs : 390
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/le-tueur-de-l-ombre.html
+- kindle : https://www.amazon.fr/s?k=Le+Tueur+de+l%27ombre+Claire+Favan&i=digital-text
+- pages : 535
+- pourquoi : La suite du Tueur intime, que tu as noté 18. Moyenne de 16,2.
+
+### Fourth Wing
+- id : l-fourth-wing
+- par : Rebecca Yarros
+- genre : Fantasy, romance
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 42
+- moyenne : 17,7
+- stats : Livraddict (ta liste d'envies)
+- livraddict : https://www.livraddict.com/biblio/book.php?id=441922
+- kindle : https://www.amazon.fr/s?k=Fourth+Wing+Rebecca+Yarros&i=digital-text
+- pages : 617
+- pourquoi : Même autrice que Chère Ella (17). Moyenne de 17,7.
+
+### Les Fiancés de l'hiver (La Passe-miroir, tome 1)
+- id : l-passe-miroir-1
+- par : Christelle Dabos
+- genre : Fantasy
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 43
+- moyenne : 17,3
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Les+Fianc%C3%A9s+de+l%27hiver+Christelle+Dabos&i=digital-text
+- pages : 586
+- pourquoi : Dans tes envies Livraddict, noté 17,3. Une fantasy française, pour qui a aimé Harry Potter.
+
+### Ready Player One
+- id : l-ready-player-one
+- par : Ernest Cline
+- genre : Science-fiction
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 44
+- moyenne : 16,7
+- votes : 452
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/ready-player-tome-1-player-one-ready-player-one.html
+- kindle : https://www.amazon.fr/s?k=Ready+Player+One+Ernest+Cline&i=digital-text
+- pages : 404
+- pourquoi : Moyenne de 16,6. Pour le fan de JDG et de culture rétro, côté roman.
+
+### Meurtres pour rédemption
+- id : l-meurtres-pour-redemption
+- par : Karine Giebel
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 45
+- moyenne : 17,6
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Meurtres+pour+r%C3%A9demption+Karine+Giebel&i=digital-text
+- pages : 999
+- pourquoi : Dans tes envies Livraddict, noté 17,6. Un gros pavé (999 pages) : à garder pour les vacances.
+
+### Mon cœur a déménagé
+- id : l-mon-coeur-a-demenage
+- par : Michel Bussi
+- genre : Thriller
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 46
+- pourquoi : Déjà sur ton Kindle. Bussi, auteur de Nymphéas noirs (14). Plus court et plus direct.
+
+### The Night Circus (Le Cirque des rêves)
+- id : l-night-circus
+- par : Erin Morgenstern
+- genre : Fantasy
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 47
+- pourquoi : Déjà sur ton Kindle, en anglais. Une fantasy pour adultes, pour qui a aimé Le Prestige (17).
+
+### L'Institut
+- id : l-institut
+- par : Stephen King
+- genre : Fantastique, thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 48
+- moyenne : 16,4
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=L%27Institut+Stephen+King&i=digital-text
+- pages : 601
+- pourquoi : Dans tes envies Livraddict. King côté enfermement, comme Misery (16) et Charlie.
+
+### Lui et moi
+- id : l-lui-et-moi
+- par : Alice Feeney
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 49
+- moyenne : 16,3
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Lui+et+moi+Alice+Feeney&i=digital-text
+- pages : 362
+- pourquoi : Dans tes envies Livraddict. Un thriller psychologique court, si tu as aimé La psy (16) et Verity (17).
+
+### Défaillances systèmes (Journal d'un AssaSynth, tome 1)
+- id : l-assasynth-1
+- par : Martha Wells
+- genre : Science-fiction
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 50
+- moyenne : 15,9
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=D%C3%A9faillances+syst%C3%A8mes+Martha+Wells&i=digital-text
+- pages : 149
+- pourquoi : Dans tes envies Livraddict. Très court (149 pages), pour qui a aimé Nous sommes Bob et Seul sur Mars. Existe en français.
+
+### Les Rivières pourpres
+- id : l-rivieres-pourpres
+- par : Jean-Christophe Grangé
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 51
+- moyenne : 16,5
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Les+Rivi%C3%A8res+pourpres+Jean-Christophe+Grang%C3%A9&i=digital-text
+- pages : 405
+- pourquoi : Dans tes envies Livraddict. Un classique du thriller français, si tu aimes Thilliez et Chattam.
+
+### L'Analyste
+- id : l-l-analyste
+- par : John Katzenbach
+- genre : Thriller
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 52
+- moyenne : 16,6
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=L%27Analyste+John+Katzenbach&i=digital-text
+- pages : 492
+- pourquoi : Dans tes envies Livraddict. Pour qui a aimé Dans son silence et La psy.
+
+### Le Poète
+- id : l-le-poete
+- par : Michael Connelly
+- genre : Policier
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 53
+- moyenne : 16,6
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Le+Po%C3%A8te+Michael+Connelly&i=digital-text
+- pages : 485
+- pourquoi : Dans tes envies Livraddict. Un polar américain classique, livre seul.
+
+### Spin
+- id : l-spin
+- par : Robert Charles Wilson
+- genre : Science-fiction
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 54
+- moyenne : 16,7
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Spin+Robert+Charles+Wilson&i=digital-text
+- pages : 608
+- pourquoi : Dans tes envies Livraddict. SF à grand concept, pour qui a aimé Dark Matter (17) et Récursion.
+
+### La Ballade de Lila K
+- id : l-lila-k
+- par : Blandine Le Callet
+- genre : Science-fiction
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 55
+- moyenne : 17,0
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=La+Ballade+de+Lila+K+Blandine+Le+Callet&i=digital-text
+- pages : 400
+- pourquoi : Dans tes envies Livraddict, noté 17. Une SF française intimiste, si tu as aimé Des fleurs pour Algernon.
+
+### Olympus (Le Prix des étoiles, tome 2)
+- id : l-olympus
+- par : Gabriel Kerguelen
+- genre : Science-fiction
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 56
+- pourquoi : Déjà sur ton Kindle. La suite d'Uluru, que tu as lu (14).
+
+### Le Guide du voyageur galactique
+- id : l-h2g2
+- par : Douglas Adams
+- genre : Science-fiction, humour
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 57
+- pourquoi : Déjà sur ton Kindle. Une SF qui fait rire, très courte. Pour souffler entre deux thrillers.
+
+### Les Démoniaques
+- id : l-les-demoniaques
+- par : Mattias Köping
+- genre : Thriller, noir
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 58
+- pourquoi : Déjà sur ton Kindle. Un thriller français très sombre, à réserver si tu as aimé Toutes blessent, la dernière tue (15).
+
+### Le Crime de l'Orient-Express
+- id : l-orient-express
+- par : Agatha Christie
+- genre : Policier, classique
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 59
+- moyenne : 16,9
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=Le+Crime+de+l%27Orient-Express+Agatha+Christie&i=digital-text
+- pages : 230
+- pourquoi : Dans tes envies Livraddict. Court (230 pages), un huis clos à un seul enquêteur.
+
+### Le Bug humain
+- id : l-le-bug-humain
+- par : Sébastien Bohler
+- genre : Essai, sciences
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 60
+- pourquoi : Déjà sur ton Kindle. Un essai de vulgarisation sur le cerveau, si tu as aimé Fouloscopie (16).
+
+### Le Portrait de Dorian Gray
+- id : l-dorian-gray
+- par : Oscar Wilde
+- genre : Classique, fantastique
+- possédé : oui
+- envie livraddict : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 61
+- moyenne : 16,0
+- stats : Livraddict
+- pourquoi : Déjà sur ton Kindle et dans tes envies Livraddict. Un classique court.
+
+### La Fille, seule (Ella Dark, tome 1)
+- id : l-la-fille-seule
+- par : Blake Pierce
+- genre : Thriller
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 62
+- pourquoi : Déjà sur ton Kindle. Un thriller court et rapide, de la même veine que La Fille dans le brouillard (16).
+
+### Les Secrets de la femme de ménage
+- id : l-secrets-femme-de-menage
+- par : Freida McFadden
+- genre : Thriller psychologique
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 63
+- livraddict : https://www.livraddict.com/biblio/livre/la-femme-de-menage-tome-2-les-secrets-de-la-femme-de-menage.html
+- pourquoi : Tome 2, après le tome 1 noté 18.
+
+### Le Sang des innocents
+- id : l-sang-des-innocents
+- par : S. A. Cosby
+- genre : Thriller, policier, roman noir
+- possédé : non
+- source : En cours
+- lot : 2026-11-28
+- ordre : 64
+- moyenne : 17,1
+- votes : 208
+- lecteurs : 275
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/book.php?id=464468
+- pages : 397
+- pourquoi : Ta lecture en cours, choisie pour le thème « USA » du book club.
+
+### Silo
+- id : l-silo
+- par : Hugh Howey
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 65
+- pourquoi : Pour qui a aimé Weir et Crouch. La série Silo, dans tes envies, en est l'adaptation.
 
 ## Séries
 
@@ -421,7 +945,6 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 2
-- plateformes : 
 - statut : terminée
 - nombre de saisons : 2
 - épisodes : 20
@@ -624,7 +1147,6 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - lot : 2026-11-28
 - ordre : 4
 - durée : 106
-- plateformes : 
 - pourquoi : Thriller espagnol, pour qui a aimé Usual Suspects et Slevin.
 
 ### Triangle
@@ -635,7 +1157,6 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - lot : 2026-11-28
 - ordre : 5
 - durée : 99
-- plateformes : 
 - pourquoi : Pour qui a aimé Predestination (18) et Coherence.
 
 ### Annihilation
@@ -671,16 +1192,6 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - plateformes : Prime Video, HBO Max, Paramount+
 - pourquoi : Pour qui a aimé Mr. Nobody.
 
-### Mademoiselle
-- id : f-mademoiselle
-- par : Park Chan-wook, 2016
-- genre : Thriller coréen
-- source : Nouveau
-- lot : 2026-11-28
-- ordre : 10
-- durée : 145
-- pourquoi : Par le réalisateur d'Old Boy.
-
 ### Comancheria (Hell or High Water)
 - id : f-comancheria
 - par : David Mackenzie, 2016
@@ -691,3 +1202,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - durée : 102
 - plateformes : Prime Video
 - pourquoi : Un polar sec et court. Pour qui a aimé No Country for Old Men (15).
+
+### Mademoiselle
+- id : f-mademoiselle
+- par : Park Chan-wook, 2016
+- genre : Thriller coréen
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 10
+- durée : 145
+- pourquoi : Par le réalisateur d'Old Boy.
