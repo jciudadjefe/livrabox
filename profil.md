@@ -53,6 +53,8 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 - **Lecture** : surtout en ebook et en français, avec des relectures en anglais (*Harry Potter*). Je lis les séries policières dans l'ordre.
 - **Alterner** : je change généralement de style d'un livre à l'autre (un thriller, puis une SF, puis une romance…).
 - **Choix à l'aveugle** : je lance un livre ou une série sans savoir de quoi ça parle. Je me base surtout sur les notes. **Je déteste les spoils.**
+- **Book club** : je participe à un book club avec un thème par mois. En novembre 2026, le thème était « USA », d'où *Le Sang des innocents*. Les recos peuvent coller au thème du mois quand je le donne.
+- **Kindle** : j'achète la plupart de mes ebooks sur Kindle et j'ai une bonne pile à lire (53 livres achetés et pas encore lus fin novembre 2026, voir `data/kindle/`). J'ai aussi eu l'abonnement Kindle Unlimited.
 - **Revisionnages** : je revois souvent mes favoris. *Dark* 4 ou 5 fois, *Lastman* et *The Office* plusieurs fois.
 - **Visionnage** : je donne leur chance à beaucoup de séries mais j'abandonne vite (162 abandons). Un format court ou une fin écrite d'avance m'aide à aller au bout.
 - **Croisements** : j'aime lire le livre et voir l'adaptation (*Harry Potter*, *Le Prestige*, *Misery*, *Fight Club*, *Seul sur Mars*, *Projet Dernière Chance*, *La Ligne verte*).
@@ -64,8 +66,9 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 3. Ma liste d'envies Livraddict et mes « Envie de voir » Seriebox sont un bon point de départ.
 4. Ne pas proposer ce qui est déjà vu ou lu. Les exports dans `data/` font foi.
 5. **Zéro spoil** : pas de résumé ni de prémisse. Justifier une reco par mes notes, des comparaisons (« si tu as aimé X ») et la note moyenne, jamais par l'intrigue.
-6. Varier les styles d'une reco à l'autre pour coller à mon habitude d'alterner.
+6. Proposer d'abord ce que je possède déjà sur Kindle quand ça colle à mes goûts.
+7. Varier les styles d'une reco à l'autre pour coller à mon habitude d'alterner.
 
 ## En cours
 
-- *Le Sang des innocents* (lecture en cours fin novembre 2026, note pressentie 16).
+- *Le Sang des innocents* (lecture en cours fin novembre 2026, choisi pour le thème « USA » du book club, note pressentie 16).

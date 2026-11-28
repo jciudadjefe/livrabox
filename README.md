@@ -9,6 +9,7 @@ Dépôt privé qui regroupe mes profils de lecture et de visionnage, pour en tir
 | Dossier | Rôle |
 |---|---|
 | `data/livraddict/` | Exports de mon profil [Livraddict](https://www.livraddict.com) (livres lus, en cours, à lire, notes) |
+| `data/kindle/` | Livres achetés sur Kindle (d'après les reçus Amazon), avec leur statut lu ou à lire |
 | `data/seriebox/` | Exports de mon profil [Seriebox](https://www.seriebox.com) (séries vues, en cours, à voir, notes) |
 | `recommendations/` | Recommandations de lecture et de visionnage générées à partir des exports |
 
