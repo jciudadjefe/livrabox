@@ -96,6 +96,8 @@ form.add h3{margin:0;font-family:var(--display);font-size:1rem;grid-column:1/-1}
 .ep strong{font-family:var(--mono);font-weight:500}
 .tracker .row input[type=url]{flex:1 1 220px}
 .btn.small{padding:5px 10px;font-size:.8rem}
+.filters{display:flex;flex-direction:column;gap:8px}
+.filters .chip{min-height:30px;font-size:.8rem}
 .empty{color:var(--muted);text-align:center;padding:28px 12px;border:1px dashed var(--line);border-radius:12px}
 details.hist>summary{cursor:pointer;color:var(--muted);font-weight:600;font-size:.85rem;padding:6px 0}
 details.hist[open]>summary{margin-bottom:10px}
@@ -139,8 +141,15 @@ const DONE_CH = new Set(["adoptee","bof","pas_pour_moi"]);
 const ACHAT_STATUS = [["achete","Acheté","good"],["plus_tard","Plus tard"],["pas_interesse","Pas intéressé","bad"]];
 const DONE_ACHAT = new Set(["achete","pas_interesse"]);
 
-let db = null, tried = false, pending = false, recos = [], videos = [], chaines = [], achats = [], loaded = {recos:false, youtube:false, chaines:false, achats:false}, readOnly = false, offline = false;
+let db = null, files = null, mdRecos = null, mdState = "wait", dbRecos = [], tried = false, pending = false, recos = [], videos = [], chaines = [], achats = [], loaded = {recos:false, youtube:false, chaines:false, achats:false}, readOnly = false, offline = false;
 const open = new Set(); // fiches dont le détail est ouvert
+const MD_PATH = "livrabox/recommendations/recos.md";
+// clé du .md -> champ. Même liste que scripts/recos_md.py.
+const MD_KEYS = {"id":"id","par":"by","genre":"genre","possédé":"owned","source":"source","lot":"batch","ordre":"order","moyenne":"avg","votes":"votes","lecteurs":"readers","stats":"statsSource","saisons":"seasons","livraddict":"livraddict","seriebox":"seriebox","kindle":"shop","prix":"price","prix relevé le":"priceDate","pourquoi":"why"};
+const MD_NUM = new Set(["order","avg","votes","readers","price"]);
+const MD_SECTIONS = {"livres":"livre","séries":"serie","series":"serie","films":"film"};
+let filt = {own:null, genre:null};
+try { filt = Object.assign(filt, JSON.parse(localStorage.getItem("suivi-filtres") || "{}")); } catch(e){}
 const queues = new Map();
 const view = document.getElementById("view");
 
@@ -157,6 +166,59 @@ function el(tag, attrs, ...kids){
 }
 function tab(){ const h = location.hash.slice(1); return ["youtube","livres","series","films","achats"].includes(h) ? h : "youtube"; }
 function now(){ return new Date().toISOString(); }
+
+function parseMd(text){
+  const out = []; let kind = null, cur = null;
+  for (const line of text.split(/\r?\n/)){
+    let m;
+    if ((m = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith("###")){ kind = MD_SECTIONS[m[1].toLowerCase()] || null; cur = null; continue; }
+    if ((m = line.match(/^###\s+(.+?)\s*$/)) && kind){ cur = {title:m[1], kind}; out.push(cur); continue; }
+    if ((m = line.match(/^-\s*([^:]+?)\s*:\s*(.*)$/)) && cur){
+      const f = MD_KEYS[m[1].trim().toLowerCase()]; if (!f) continue;
+      let v = m[2].trim();
+      if (MD_NUM.has(f)) v = v === "" ? null : Number(v.replace(",","."));
+      else if (f === "seasons") v = (v.match(/\d+/g) || []).map(Number);
+      else if (f === "owned") v = /^o/i.test(v);
+      cur[f] = v;
+    }
+  }
+  return out.filter(r => r.id && /^[\w-]+$/.test(r.id));
+}
+// Le contenu vient du .md, l'état (statut, note, épisode vu) de la base.
+const STATE = ["status","note","comment","integre","progress","link","updatedAt"];
+function mergeRecos(){
+  if (!mdRecos){ recos = dbRecos; return; }
+  const byId = new Map(dbRecos.map(d => [d.id, d]));
+  const seen = new Set();
+  recos = mdRecos.map(m => { seen.add(m.id); const d = byId.get(m.id) || {}; const st = {}; for (const k of STATE) if (k in d) st[k] = d[k]; return Object.assign({}, m, st, {inDb: byId.has(m.id)}); });
+  for (const d of dbRecos) if (!seen.has(d.id)) recos.push(Object.assign({inDb:true}, d));
+}
+function saveDoc(coll, item, fields){
+  if (coll === "recos" && item.inDb === false){
+    const doc = {}; for (const [k,v] of Object.entries(item)) if (k !== "id" && k !== "inDb" && v !== undefined) doc[k] = v;
+    return db.doc("recos/"+item.id).set(Object.assign(doc, fields));
+  }
+  return db.doc(coll+"/"+item.id).update(fields);
+}
+function isOwned(r){ return r.owned != null ? !!r.owned : /kindle/i.test(r.source || ""); }
+function genresOf(r){ return (r.genre || "").split(/[,·\/]/).map(g => g.trim()).filter(g => g && !/^\d/.test(g)).map(g => g[0].toUpperCase() + g.slice(1).toLowerCase()); }
+function setFilt(k, v){ filt[k] = v; try { localStorage.setItem("suivi-filtres", JSON.stringify(filt)); } catch(e){} render(); }
+function filterBar(items){
+  const counts = new Map();
+  for (const r of items) if (!filt.own || (filt.own === "oui") === isOwned(r)) for (const g of genresOf(r)) counts.set(g, (counts.get(g)||0) + 1);
+  const gs = [...counts.entries()].sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0],"fr"));
+  if (filt.genre && !counts.has(filt.genre)) filt.genre = null;
+  const nOwn = items.filter(isOwned).length;
+  const fchip = (on, txt, fn) => el("button",{type:"button",class:"chip","aria-pressed":String(on),onclick:fn}, txt);
+  return el("div",{class:"filters"},
+    el("div",{class:"chips",role:"group","aria-label":"Possession"},
+      fchip(!filt.own, "Tous ("+items.length+")", () => setFilt("own", null)),
+      fchip(filt.own === "non", "À acheter ("+(items.length-nOwn)+")", () => setFilt("own", filt.own === "non" ? null : "non")),
+      fchip(filt.own === "oui", "Déjà possédés ("+nOwn+")", () => setFilt("own", filt.own === "oui" ? null : "oui"))),
+    gs.length ? el("div",{class:"chips genres",role:"group","aria-label":"Genre"},
+      fchip(!filt.genre, "Tous les genres", () => setFilt("genre", null)),
+      gs.map(([g,n]) => fchip(filt.genre === g, g+" ("+n+")", () => setFilt("genre", filt.genre === g ? null : g)))) : null);
+}
 
 // Une écriture à la fois par document.
 function write(path, fn){
@@ -192,7 +254,7 @@ function noteEditor(item, coll){
     let n = note.value.trim() === "" ? null : Number(note.value.replace(",","."));
     if (n != null && (isNaN(n) || n < 0 || n > 20)) { ok.textContent = ""; showErr("La note va de 0 à 20."); return; }
     save.disabled = true;
-    try { await write(coll+"/"+item.id, () => db.doc(coll+"/"+item.id).update({note:n, comment:com.value.trim(), updatedAt:now(), integre:false})); ok.textContent = "Enregistré"; }
+    try { await write(coll+"/"+item.id, () => saveDoc(coll, item, {note:n, comment:com.value.trim(), updatedAt:now(), integre:false})); ok.textContent = "Enregistré"; }
     catch(e){} finally { save.disabled = readOnly; }
   }}, "Enregistrer");
   return el("div",{class:"detail"},
@@ -230,14 +292,14 @@ function trackerBlock(r){
         const upd = {progress:nx, updatedAt:now(), integre:false};
         if (!nextEp(Object.assign({}, r, {progress:nx}))) upd.status = "fini";
         else if (r.status !== "en_cours") upd.status = "en_cours";
-        write("recos/"+r.id, () => db.doc("recos/"+r.id).update(upd));
+        write("recos/"+r.id, () => saveDoc("recos", r, upd));
       }});
       kids.push(el("label",{class:"ep",for:id}, cb, el("span",null,"Prochain épisode : ", el("strong",null,epLabel(nx)))));
     } else kids.push(el("div",{class:"ep"},"Série terminée"));
     const pv = prevEp(r);
     kids.push(el("div",{class:"row"},
       el("span",{class:"scale"}, (p.e ? "Dernier vu : "+epLabel(p)+" · " : "")+seen+" / "+total+" épisodes"),
-      pv ? el("button",{type:"button",class:"btn ghost small",disabled:readOnly,onclick:()=>write("recos/"+r.id, () => db.doc("recos/"+r.id).update({progress:pv, updatedAt:now()}))},"Annuler le dernier") : null));
+      pv ? el("button",{type:"button",class:"btn ghost small",disabled:readOnly,onclick:()=>write("recos/"+r.id, () => saveDoc("recos", r, {progress:pv, updatedAt:now()}))},"Annuler le dernier") : null));
   }
   const href = safeHref(r.link);
   if (href || open.has("l"+r.id)){
@@ -250,7 +312,7 @@ function trackerBlock(r){
         const v = inp.value.trim();
         if (v && !v.startsWith("https://")){ showErr("Colle un lien qui commence par https://"); return; }
         open.delete("l"+r.id);
-        write("recos/"+r.id, () => db.doc("recos/"+r.id).update({link:v||null, updatedAt:now()}));
+        write("recos/"+r.id, () => saveDoc("recos", r, {link:v||null, updatedAt:now()}));
       }},"Enregistrer le lien")));
     }
   }
@@ -264,7 +326,7 @@ function siteLinks(r){
   const lnk = (href, txt) => el("a",{class:"site-link",href,target:"_blank",rel:"noopener"}, txt + " ↗");
   if (r.kind === "livre"){
     const shop = safeHref(r.shop) || ("https://www.amazon.fr/s?k=" + encodeURIComponent(q) + "&i=digital-text");
-    const owned = /kindle/i.test(r.source || "");
+    const owned = isOwned(r);
     let txt = owned ? "Kindle (déjà acheté)" : "Kindle";
     if (!owned && r.price != null) txt += " · " + String(r.price).replace(".",",") + " €" + (r.priceDate ? " le " + new Date(r.priceDate).toLocaleDateString("fr-FR",{day:"numeric",month:"short"}) : "");
     else if (!owned && !DONE_RECO.has(r.status)) txt += " · voir le prix";
@@ -303,13 +365,13 @@ function recoCard(r){
     statsLine(r),
     r.why ? el("p",{class:"why"}, r.why) : null,
     el("div",{class:"meta"},
-      r.source ? el("span",{class:"tag"+(/kindle/i.test(r.source)?" kindle":"")}, r.source) : null,
+      r.source ? el("span",{class:"tag"+(isOwned(r)?" kindle":"")}, r.source) : null,
       r.integre ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null),
     siteLinks(r),
     trackerBlock(r),
     chips(RECO_STATUS, r.status || null, v => {
       if (v && NEEDS_NOTE.has(v)) open.add("r"+r.id);
-      write("recos/"+r.id, () => db.doc("recos/"+r.id).update({status:v, updatedAt:now(), integre:false}));
+      write("recos/"+r.id, () => saveDoc("recos", r, {status:v, updatedAt:now(), integre:false}));
     }, "Où tu en es"),
     showDetail ? noteEditor(r, "recos") : el("button",{type:"button",class:"btn ghost",style:"align-self:flex-start",onclick:()=>{open.add("r"+r.id); render();}},"Ajouter une note ou un commentaire"));
 }
@@ -460,9 +522,15 @@ function render(){
     if (loaded.recos){
       const items = recos.filter(r => r.kind === kind).sort((a,b) => (b.batch||"").localeCompare(a.batch||"") || (a.order||0)-(b.order||0));
       const batch = items[0] && items[0].batch;
+      if (mdState === "fail") kids.push(el("div",{class:"notice"},"Le fichier recos.md n'a pas pu être lu ici : la page affiche la copie gardée dans sa base."));
       if (batch) kids.push(el("div",{class:"notice"},"Recos du "+new Date(batch+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"})+". Zéro spoil : chaque reco est justifiée par tes notes, jamais par l'histoire."));
-      kids.push(...section(items, recoCard, r => DONE_RECO.has(r.status),
-        "Pas de reco ici pour l'instant. Demande à Claude dans le projet Livrabox.", "Historique"));
+      let shown = items;
+      if (kind === "livre"){
+        kids.push(filterBar(items.filter(r => !DONE_RECO.has(r.status))));
+        shown = items.filter(r => (!filt.own || (filt.own === "oui") === isOwned(r)) && (!filt.genre || genresOf(r).includes(filt.genre)));
+      }
+      kids.push(...section(shown, recoCard, r => DONE_RECO.has(r.status),
+        shown.length < items.length ? "Aucune reco active avec ces filtres." : "Pas de reco ici pour l'instant. Demande à Claude dans le projet Livrabox.", "Historique"));
     } else kids.push(el("div",{class:"empty"},"Chargement de tes recos…"));
   }
   // Garder le focus et le défilement lors d'un nouveau rendu
@@ -471,11 +539,27 @@ function render(){
   if (f){ const n = document.getElementById(f); if (n) n.focus(); }
 }
 
+async function loadMd(){
+  try { files = await window.claude.use("files"); } catch(e){ files = null; }
+  if (!files){ mdState = "fail"; render(); return; }
+  for (let i = 0; i < 2; i++){
+    try {
+      const res = await files.read(MD_PATH);
+      const list = parseMd(new TextDecoder().decode(res.bytes));
+      if (list.length){ mdRecos = list; mdState = "ok"; mergeRecos(); if (!isTyping()) render(); else pending = true; return; }
+      break;
+    } catch(e){
+      if (e && (e.code === "rate_limited" || e.code === "changed" || (e.code === "not_found" && i === 0))){ await new Promise(r => setTimeout(r, (e.retryAfterMs || 2500))); continue; }
+      break;
+    }
+  }
+  mdState = "fail"; render();
+}
 function listen(coll, key){
   const timer = setTimeout(()=>{ offline = true; render(); }, 10000);
   db.collection(coll).onSnapshot(snap => {
     const arr = snap.docs.map(d => Object.assign({id:d.id}, d.data()));
-    if (key === "recos") recos = arr; else if (key === "chaines") chaines = arr; else if (key === "achats") achats = arr; else videos = arr;
+    if (key === "recos"){ dbRecos = arr; mergeRecos(); } else if (key === "chaines") chaines = arr; else if (key === "achats") achats = arr; else videos = arr;
     loaded[key] = true;
     if (!snap.metadata.fromCache){ clearTimeout(timer); offline = false; }
     if (!isTyping()) render(); else pending = true;
@@ -492,6 +576,7 @@ render();
   tried = true;
   if (!db){ loaded.recos = loaded.youtube = loaded.chaines = loaded.achats = true; render(); return; }
   listen("recos","recos"); listen("youtube","youtube"); listen("chaines","chaines"); listen("achats","achats");
+  loadMd();
 })();
 })();
 </script>

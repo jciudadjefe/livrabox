@@ -1,0 +1,521 @@
+# Recos de Suivi Médias
+
+Source des recos affichées dans Suivi Médias. La page lit ce fichier tel quel.
+Ce que Jérémy coche (statut, note, commentaire, épisode vu) reste dans la base de la page.
+Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil dans « pourquoi ».
+
+## Livres
+
+### Le Sang des innocents
+- id : l-sang-des-innocents
+- par : S. A. Cosby
+- genre : Thriller, policier, roman noir
+- possédé : non
+- source : En cours
+- lot : 2026-11-28
+- ordre : 0
+- moyenne : 17,1
+- votes : 208
+- lecteurs : 275
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/book.php?id=464468
+- pourquoi : Ta lecture en cours, choisie pour le thème « USA » du book club.
+
+### Atomka
+- id : l-atomka
+- par : Franck Thilliez
+- genre : Policier, thriller
+- possédé : non
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 1
+- moyenne : 16,6
+- votes : 687
+- lecteurs : 1241
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/franck-sharko-et-lucie-henebelle-tome-3-atomka.html
+- kindle : https://www.amazon.fr/s?k=Atomka+Franck+Thilliez&i=digital-text
+- pourquoi : Tome 3 de Sharko et Henebelle, la suite logique après Gataca. Tu as donné 18 à La faille (tome 8).
+
+### Les Secrets de la femme de ménage
+- id : l-secrets-femme-de-menage
+- par : Freida McFadden
+- genre : Thriller psychologique
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 2
+- livraddict : https://www.livraddict.com/biblio/livre/la-femme-de-menage-tome-2-les-secrets-de-la-femme-de-menage.html
+- pourquoi : Tome 2, après le tome 1 noté 18.
+
+### Le Tribunal des âmes
+- id : l-tribunal-des-ames
+- par : Donato Carrisi
+- genre : Policier
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 3
+- moyenne : 16,1
+- stats : Livraddict (ta liste d'envies)
+- livraddict : https://www.livraddict.com/biblio/livre/le-tribunal-des-ames.html
+- kindle : https://www.amazon.fr/s?k=Le+Tribunal+des+%C3%A2mes+Donato+Carrisi&i=digital-text
+- pourquoi : Tu as lu toute la série Mila Vasquez (16 à 17). C'est son autre série.
+
+### Toutes les nuances de la nuit
+- id : l-nuances-de-la-nuit
+- par : Chris Whitaker
+- genre : Policier, thriller
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 4
+- moyenne : 17,6
+- votes : 251
+- lecteurs : 319
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/toutes-les-nuances-de-la-nuit.html
+- kindle : https://www.amazon.fr/s?k=Toutes+les+nuances+de+la+nuit+Chris+Whitaker&i=digital-text
+- pourquoi : Moyenne de 17,6. Pour qui a aimé La Ligne verte (18).
+
+### Dans son silence
+- id : l-dans-son-silence
+- par : Alex Michaelides
+- genre : Thriller
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 5
+- moyenne : 16
+- votes : 646
+- lecteurs : 843
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/dans-son-silence.html
+- kindle : https://www.amazon.fr/s?k=Dans+son+silence+Alex+Michaelides&i=digital-text
+- pourquoi : Pour qui a aimé Verity (17) et La psy (16).
+
+### Upgrade
+- id : l-upgrade
+- par : Blake Crouch
+- genre : Science-fiction, thriller
+- possédé : non
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 6
+- moyenne : 15,8
+- votes : 40
+- lecteurs : 54
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/upgrade.html
+- kindle : https://www.amazon.fr/s?k=Upgrade+Blake+Crouch&i=digital-text
+- pourquoi : Même auteur que Dark Matter (17) et Récursion (15).
+
+### Replay
+- id : l-replay
+- par : Ken Grimwood
+- genre : Science-fiction
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 7
+- moyenne : 15,9
+- stats : Livraddict (ta liste d'envies)
+- livraddict : https://www.livraddict.com/biblio/livre/replay.html
+- kindle : https://www.amazon.fr/s?k=Replay+Ken+Grimwood&i=digital-text
+- pourquoi : Moyenne de 15,9. Pour qui a aimé Des fleurs pour Algernon (17).
+
+### Silo
+- id : l-silo
+- par : Hugh Howey
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 8
+- pourquoi : Pour qui a aimé Weir et Crouch. La série Silo, dans tes envies, en est l'adaptation.
+
+### Fourth Wing
+- id : l-fourth-wing
+- par : Rebecca Yarros
+- genre : Fantasy, romance
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 9
+- moyenne : 17,7
+- stats : Livraddict (ta liste d'envies)
+- livraddict : https://www.livraddict.com/biblio/book.php?id=441922
+- kindle : https://www.amazon.fr/s?k=Fourth+Wing+Rebecca+Yarros&i=digital-text
+- pourquoi : Même autrice que Chère Ella (17). Moyenne de 17,7.
+
+### La Vérité sur l'affaire Harry Quebert
+- id : l-harry-quebert
+- par : Joël Dicker
+- genre : Thriller
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 10
+- moyenne : 17,2
+- votes : 3838
+- lecteurs : 5758
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/la-verite-sur-l-affaire-harry-quebert.html
+- kindle : https://www.amazon.fr/s?k=La+V%C3%A9rit%C3%A9+sur+l%27affaire+Harry+Quebert+Jo%C3%ABl+Dicker&i=digital-text
+- pourquoi : Moyenne de 17,2, pour un fan de Thilliez.
+
+### Le Tueur de l'ombre
+- id : l-tueur-de-l-ombre
+- par : Claire Favan
+- genre : Thriller
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 11
+- moyenne : 16,2
+- votes : 258
+- lecteurs : 390
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/le-tueur-de-l-ombre.html
+- kindle : https://www.amazon.fr/s?k=Le+Tueur+de+l%27ombre+Claire+Favan&i=digital-text
+- pourquoi : La suite du Tueur intime, que tu as noté 18. Moyenne de 16,2.
+
+### Nous sommes Légion (Nous sommes Bob, tome 1)
+- id : l-nous-sommes-legion
+- par : Dennis E. Taylor
+- genre : Science-fiction
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 12
+- moyenne : 15,3
+- votes : 39
+- lecteurs : 63
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/nous-sommes-bob-tome-1-nous-sommes-legion.html
+- pourquoi : Pour qui a aimé Projet Dernière Chance (19) et Seul sur Mars.
+
+### Les Sept Maris d'Evelyn Hugo
+- id : l-evelyn-hugo
+- par : Taylor Jenkins Reid
+- genre : Contemporain, romance
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 13
+- moyenne : 17,4
+- stats : Livraddict (ta liste d'envies)
+- livraddict : https://www.livraddict.com/biblio/livre/les-sept-maris-d-evelyn-hugo.html
+- kindle : https://www.amazon.fr/s?k=Les+Sept+Maris+d%27Evelyn+Hugo+Taylor+Jenkins+Reid&i=digital-text
+- pourquoi : Moyenne de 17,4. Pour qui a aimé Verity (17) et Chère Ella (17).
+
+### Surtensions
+- id : l-surtensions
+- par : Olivier Norek
+- genre : Policier
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 14
+- moyenne : 17,5
+- votes : 750
+- lecteurs : 1097
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/surtensions.html
+- kindle : https://www.amazon.fr/s?k=Surtensions+Olivier+Norek&i=digital-text
+- pourquoi : Tome 3 de la série Coste, après Code 93 (16) et Territoires (14). Moyenne de 17,5, la meilleure de la série.
+
+### Dungeon Crawler Carl, tome 1
+- id : l-dungeon-crawler-carl
+- par : Matt Dinniman
+- genre : Science-fiction, humour
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 15
+- moyenne : 17,3
+- votes : 525
+- lecteurs : 784
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/dungeon-crawler-carl-tome-1.html
+- kindle : https://www.amazon.fr/s?k=Dungeon+Crawler+Carl%2C+tome+1+Matt+Dinniman&i=digital-text
+- pourquoi : Moyenne de 17,3. De la SF qui se dévore, pour alterner après un polar.
+
+### Il était deux fois
+- id : l-il-etait-deux-fois
+- par : Franck Thilliez
+- genre : Thriller
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 16
+- livraddict : https://www.livraddict.com/biblio/livre/il-etait-deux-fois-3.html
+- pourquoi : Ton auteur le plus lu (16,3 de moyenne, 18 pour 1991).
+
+### Ma vie sans gravité
+- id : l-ma-vie-sans-gravite
+- par : Thomas Pesquet
+- genre : Histoire vraie
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 17
+- moyenne : 17,5
+- votes : 103
+- lecteurs : 157
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/ma-vie-sans-gravite.html
+- kindle : https://www.amazon.fr/s?k=Ma+vie+sans+gravit%C3%A9+Thomas+Pesquet&i=digital-text
+- pourquoi : Moyenne de 17,5. Une histoire vraie pour qui a aimé Seul sur Mars et Projet Dernière Chance (19).
+
+### J'irai tuer pour vous
+- id : l-j-irai-tuer-pour-vous
+- par : Henri Loevenbruck
+- genre : Thriller
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 18
+- moyenne : 17,4
+- stats : Livraddict (ta liste d'envies)
+- livraddict : https://www.livraddict.com/biblio/livre/j-irai-tuer-pour-vous.html
+- kindle : https://www.amazon.fr/s?k=J%27irai+tuer+pour+vous+Henri+Loevenbruck&i=digital-text
+- pourquoi : Moyenne de 17,4, pour un fan de Thilliez et de Carrisi.
+
+### Celle qui sait
+- id : l-celle-qui-sait
+- par : Riley Sager
+- genre : Thriller
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 19
+- moyenne : 16
+- stats : Livraddict (ta liste d'envies)
+- livraddict : https://www.livraddict.com/biblio/livre/celle-qui-sait.html
+- kindle : https://www.amazon.fr/s?k=Celle+qui+sait+Riley+Sager&i=digital-text
+- pourquoi : Moyenne de 16. Pour qui a aimé La femme de ménage (18) et Verity (17).
+
+### Katie
+- id : l-katie
+- par : Michael McDowell
+- genre : Thriller, horreur
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 20
+- moyenne : 17
+- votes : 628
+- lecteurs : 885
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/katie-1.html
+- kindle : https://www.amazon.fr/s?k=Katie+Michael+McDowell&i=digital-text
+- pourquoi : Moyenne de 17. Pour qui a aimé Misery (16) et La Ligne verte (18).
+
+### Ready Player One
+- id : l-ready-player-one
+- par : Ernest Cline
+- genre : Science-fiction
+- possédé : non
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 21
+- moyenne : 16,7
+- votes : 452
+- stats : Livraddict
+- livraddict : https://www.livraddict.com/biblio/livre/ready-player-tome-1-player-one-ready-player-one.html
+- kindle : https://www.amazon.fr/s?k=Ready+Player+One+Ernest+Cline&i=digital-text
+- pourquoi : Moyenne de 16,6. Pour le fan de JDG et de culture rétro, côté roman.
+
+## Séries
+
+### Dark
+- id : s-dark-revisionnage
+- par : Revisionnage
+- genre : Mystère, science-fiction · 3 saisons
+- source : En cours
+- lot : 2026-11-28
+- ordre : 0
+- saisons : 10, 8, 8
+- pourquoi : Ta série notée 19, que tu revois régulièrement. Dernière position connue : 1x06 vu.
+
+### 1899
+- id : s-1899
+- par : Netflix, 1 saison
+- genre : Mystère, science-fiction · minisérie
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 1
+- pourquoi : Par les créateurs de Dark (19). Une seule saison, aucun risque d'annulation en cours de route.
+
+### Counterpart
+- id : s-counterpart
+- par : 2 saisons, terminée
+- genre : Espionnage, science-fiction · 2 saisons
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 2
+- pourquoi : Pour qui a aimé Fringe (18) et Le Bureau des Légendes (17).
+
+### Midnight Mass
+- id : s-midnight-mass
+- par : Mike Flanagan, minisérie
+- genre : Horreur · minisérie
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 3
+- pourquoi : Après Hill House (17) et Bly Manor (16).
+
+### The Fall of the House of Usher
+- id : s-house-of-usher
+- par : Mike Flanagan, minisérie
+- genre : Horreur · minisérie
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 4
+- pourquoi : L'autre minisérie de Flanagan.
+
+### Happy Valley
+- id : s-happy-valley
+- par : Polar britannique
+- genre : Polar britannique · 3 saisons
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 5
+- pourquoi : Pour qui a aimé Broadchurch (17).
+
+### Mare of Easttown
+- id : s-mare-of-easttown
+- par : Minisérie
+- genre : Polar · minisérie
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 6
+- pourquoi : Pour qui a aimé The Killing (17) et Broadchurch.
+
+### Slow Horses
+- id : s-slow-horses
+- par : Espionnage britannique
+- genre : Espionnage
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 7
+- pourquoi : Pour l'amateur du Bureau des Légendes.
+
+### From
+- id : s-from
+- par : Série en cours
+- genre : Horreur, mystère · en cours
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 8
+- pourquoi : Pour qui a aimé Lost (17).
+
+### Steins;Gate
+- id : s-steins-gate
+- par : Anime
+- genre : Anime, science-fiction
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 9
+- pourquoi : Pour qui a aimé Boku dake ga Inai Machi (17) et Dark.
+
+### Conversations with a Killer: The Ted Bundy Tapes
+- id : s-ted-bundy-tapes
+- par : True crime, minisérie
+- genre : True crime documentaire · minisérie
+- source : Ta liste d'envies
+- lot : 2026-11-28
+- ordre : 10
+- pourquoi : Comme Making a Murderer (19), Grégory et Don't F**k with Cats (17).
+
+## Films
+
+### Incendies
+- id : f-incendies
+- par : Denis Villeneuve, 2010
+- genre : Drame, mystère
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 1
+- pourquoi : Avant Prisoners et Premier contact (18 tous les deux).
+
+### Memories of Murder
+- id : f-memories-of-murder
+- par : Bong Joon-ho, 2003
+- genre : Polar coréen
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 2
+- pourquoi : Okja 18, Parasite 17. Pour qui a aimé Zodiac.
+
+### Gone Baby Gone
+- id : f-gone-baby-gone
+- par : Ben Affleck, 2007
+- genre : Polar, drame
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 3
+- pourquoi : Pour qui a aimé Mystic River et Prisoners.
+
+### L'Accusé (Contratiempo)
+- id : f-contratiempo
+- par : Oriol Paulo, 2016
+- genre : Thriller espagnol
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 4
+- pourquoi : Thriller espagnol, pour qui a aimé Usual Suspects et Slevin.
+
+### Triangle
+- id : f-triangle
+- par : Christopher Smith, 2009
+- genre : Thriller fantastique
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 5
+- pourquoi : Pour qui a aimé Predestination (18) et Coherence.
+
+### Annihilation
+- id : f-annihilation
+- par : Alex Garland, 2018
+- genre : Science-fiction
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 6
+- pourquoi : Par le réalisateur d'Ex Machina. Pour qui a aimé Premier contact.
+
+### Blade Runner 2049
+- id : f-blade-runner-2049
+- par : Denis Villeneuve, 2017
+- genre : Science-fiction
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 7
+- pourquoi : Villeneuve encore. Tu as vu le premier Blade Runner, mais pas la suite.
+
+### Everything Everywhere All at Once
+- id : f-eeaao
+- par : Daniel Kwan et Daniel Scheinert, 2022
+- genre : Science-fiction, comédie
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 8
+- pourquoi : Pour qui a aimé Mr. Nobody.
+
+### Nocturnal Animals
+- id : f-nocturnal-animals
+- par : Tom Ford, 2016
+- genre : Thriller psychologique
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 9
+- pourquoi : Pour qui a aimé Gone Girl (18).
+
+### Mademoiselle
+- id : f-mademoiselle
+- par : Park Chan-wook, 2016
+- genre : Thriller coréen
+- source : Nouveau
+- lot : 2026-11-28
+- ordre : 10
+- pourquoi : Par le réalisateur d'Old Boy.
