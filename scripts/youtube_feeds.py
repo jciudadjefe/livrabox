@@ -1,7 +1,9 @@
 """Lit les flux RSS publics des chaînes YouTube de Jérémy et liste les vidéos récentes.
 
-Usage : python3 scripts/youtube_feeds.py [sortie.json]
-Écrit une liste JSON (chaîne, titre, date, vues, lien) et affiche les vidéos des 21 derniers jours.
+Usage :
+  python3 scripts/youtube_feeds.py [sortie.json]                 chaînes abonnées (référence, plus proposées)
+  python3 scripts/youtube_feeds.py --decouvertes [sortie.json]   chaînes qu'il ne suit pas, pour les recos
+Écrit une liste JSON (chaîne, genre, titre, date, vues, lien) et affiche les vidéos des 21 derniers jours.
 """
 import datetime
 import json
@@ -25,14 +27,36 @@ CHAINES = {
     "Obscuria": "UCiRXPBF5046g88LgXzVMzVQ",
     "Vzion": "UCUIGt6CyzmMMLkLiUlVz91A",
     "Sylvinq": "UCb6MVtOClXQ5Q7NXMH0M1fg",
-    # "Aliens" : chaîne à identifier
+    # "Aliens" (reportages) : chaîne non identifiée
+}
+
+# Chaînes qu'il ne suit pas, d'où viennent les recos. Nom -> (id, genre).
+# Retours du 28/11/2026 : Micode et M. Bobine adoptées (donc retirées d'ici), Nota Bene rejetée,
+# Mamytwink, Poisson Fécond, ScienceEtonnante, Hygiène Mentale et Fossoyeur de Films jugées bof.
+DECOUVERTES = {
+    "Underscore_": ("UCWedHS9qKebauVIK2J7383g", "tech et hacking"),
+    "cocadmin": ("UCVRJ6D343dX-x730MRP8tNw", "tech et hacking"),
+    "Defakator": ("UCz8d9aIgjFatVW1IaCOmQRQ", "enquêtes et arnaques"),
+    "Gaspard G": ("UCI-8QMy9n3I5Pv6mTmXoAXA", "reportage immersif"),
+    "Charles Villa": ("UCjfPQ8Zo9NhrBa0tinsSUrQ", "reportage immersif"),
+    "Mister Geopolitix": ("UCX9lsdsTKfTi1eqoyL-RS-Q", "géopolitique et espionnage"),
+    "Thinkerview": ("UCQgWpmt02UtJkyO32HGUASQ", "interviews longues"),
+    "Durendal": ("UCcliHNE38fJ4n4gYYB0TCQw", "cinéma, analyses"),
+    "Captain Popcorn": ("UCZeyUZmGAyRLDfM2ir3q-OQ", "cinéma, analyses"),
+    "Pierre Croce": ("UCC_r3spMB5i5QKgtdNVO0OQ", "cinéma, humour"),
+    "Le Monde à L'envers": ("UC_Gd0Qm1c0L8q9NpL0MYNOQ", "vulgarisation insolite"),
+    "AstronoGeek": ("UC5X4e8ScZI2AFd_vkjSoyoQ", "espace et mystères"),
+    "Monsieur Phi": ("UCqA8H22FwgBVcF3GJpp0MQw", "philo et paradoxes"),
+    "Linguisticae": ("UCofQxJWd4qkqc7ZgaLkZfcw", "vulgarisation, langues"),
 }
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
 
 
 def main():
+    args = [a for a in sys.argv[1:] if a != "--decouvertes"]
+    liste = {n: v for n, v in DECOUVERTES.items()} if "--decouvertes" in sys.argv else {n: (c, "abonnement") for n, c in CHAINES.items()}
     out = []
-    for nom, cid in CHAINES.items():
+    for nom, (cid, genre) in liste.items():
         try:
             xml = urllib.request.urlopen("https://www.youtube.com/feeds/videos.xml?channel_id=" + cid, timeout=20).read()
         except Exception as e:  # une chaîne en panne ne bloque pas les autres
@@ -43,18 +67,19 @@ def main():
             st = e.find("m:group/m:community/m:statistics", NS)
             out.append({
                 "channel": nom,
+                "genre": genre,
                 "videoId": e.find("yt:videoId", NS).text,
                 "title": e.find("a:title", NS).text,
                 "published": e.find("a:published", NS).text,
                 "views": int(st.get("views")) if st is not None else None,
                 "url": e.find("a:link", NS).get("href"),
             })
-    with open(sys.argv[1] if len(sys.argv) > 1 else "videos.json", "w") as f:
+    with open(args[0] if args else "videos.json", "w") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     limite = (datetime.datetime.utcnow() - datetime.timedelta(days=21)).isoformat()
     for v in sorted(out, key=lambda v: v["published"], reverse=True):
         if v["published"] >= limite:
-            print(v["published"][:10], v["channel"], "|", v["title"], "|", v["views"], "|", v["url"])
+            print(v["published"][:10], v["channel"], "(" + v["genre"] + ")", "|", v["title"], "|", v["views"], "|", v["url"])
 
 
 if __name__ == "__main__":

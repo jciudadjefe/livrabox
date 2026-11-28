@@ -228,6 +228,7 @@ function ytCard(v){
     el("div",{class:"meta"},
       v.priorite ? el("span",{class:"tag"+(v.priorite===1?" kindle":"")}, v.priorite===1 ? "À regarder en premier" : v.priorite===2 ? "Priorité normale" : "Si tu as le temps") : null,
       v.from === "claude" ? el("span",{class:"tag claude"},"Reco de Claude") : null,
+      v.genre ? el("span",{class:"tag"}, v.genre) : null,
       v.integre ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null,
       href ? el("a",{class:"yt-link",href,target:"_blank",rel:"noopener"},"Ouvrir sur YouTube ↗") : null),
     chips(YT_STATUS, v.status || null, s => write("youtube/"+v.id, () => db.doc("youtube/"+v.id).update({status:s, updatedAt:now(), integre:false})), "Statut"),
@@ -308,7 +309,7 @@ function render(){
     if (loaded.youtube){
       const sorted = [...videos].sort((a,b) => (a.priorite||2)-(b.priorite||2) || (b.publishedAt||b.addedAt||"").localeCompare(a.publishedAt||a.addedAt||""));
       kids.push(...section(sorted, ytCard, v => DONE_YT.has(v.status),
-        "Aucune vidéo à regarder. Les nouvelles vidéos de tes abonnements arrivent ici chaque soir, et tu peux aussi coller un lien ci-dessus.", "Vidéos déjà traitées"));
+        "Aucune vidéo à regarder. Chaque soir, Claude ajoute ici des vidéos de chaînes que tu ne suis pas, choisies d'après tes goûts. Tu peux aussi coller un lien ci-dessus.", "Vidéos déjà traitées"));
       if (false && chaines.length){
         kids.push(el("h2",null,"Chaînes à découvrir"));
         const cs = [...chaines].sort((a,b) => (a.order||0)-(b.order||0));
