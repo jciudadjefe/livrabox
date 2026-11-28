@@ -38,6 +38,14 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 - **Films d'émotion** : *La Vie est belle*, *Hatchi*, *Whiplash*, *La La Land*, *L'Odyssée de Pi*.
 - **Origines** : surtout des films américains, mais mes meilleures moyennes vont aux films allemands (15,9, avec *La Vague*, *Who Am I*, *La Vie des autres*). J'apprécie aussi le cinéma coréen (*Parasite*, *Okja*).
 
+### YouTube
+Mes chaînes préférées (liste donnée le 28/11/2026) : Aliens, Bazar du Grenier, Joueur du Grenier (JDG), OK Charlotte, Benoît Le Corre, Depielo et Depielo+, Dryv, Eric Flag, Feldup, Fouloscopie, Fabien Olicard, Revues du Monde, Obscuria, Vzion, Sylvinq.
+
+Ce qui en ressort :
+- **L'étrange, les mystères d'Internet et les histoires vraies** : Feldup, Obscuria. C'est cohérent avec mon goût pour le true crime documentaire.
+- **La vulgarisation et la psychologie** : Fouloscopie, Fabien Olicard, Revues du Monde pour l'histoire.
+- **L'humour et le rétro** : Joueur du Grenier, Bazar du Grenier.
+
 ## Ce que je n'aime pas
 
 - **La SF classique, lente ou contemplative** : *1984* 10, *Fondation* 14, *Histoires de moine et de robot* 12, *Des milliards de tapis de cheveux* 12. Mes notes de SF chutent dès qu'il n'y a pas de tension.
@@ -57,7 +65,7 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 - **Kindle** : j'achète la plupart de mes ebooks sur Kindle et j'ai une bonne pile à lire (53 livres achetés et pas encore lus fin novembre 2026, voir `data/kindle/`). J'ai aussi eu l'abonnement Kindle Unlimited.
 - **Revisionnages** : je revois souvent mes favoris. *Dark* 4 ou 5 fois, *Lastman* et *The Office* plusieurs fois.
 - **Visionnage** : je donne leur chance à beaucoup de séries mais j'abandonne vite (162 abandons). Un format court ou une fin écrite d'avance m'aide à aller au bout.
-- **YouTube** : je regarde pas mal de vidéos YouTube sur mon temps perso. Je note celles à voir dans le carnet (vu, skippé, pas fini, avis), qui sert à cerner mes goûts YouTube.
+- **YouTube** : je regarde pas mal de vidéos YouTube sur mon temps perso. Je note celles à voir dans le carnet (vu, skippé, pas fini, avis), qui sert à cerner mes goûts YouTube. Mes chaînes préférées sont listées dans « Ce que j'aime ».
 - **Croisements** : j'aime lire le livre et voir l'adaptation (*Harry Potter*, *Le Prestige*, *Misery*, *Fight Club*, *Seul sur Mars*, *Projet Dernière Chance*, *La Ligne verte*).
 
 ## Pour les recommandations

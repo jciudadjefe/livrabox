@@ -34,7 +34,7 @@ header .wrap{padding-block:14px 0}
 h1{font-family:var(--display);font-weight:700;font-size:1.55rem;margin:0;letter-spacing:-.01em}
 .sub{color:var(--muted);font-size:.85rem;margin:2px 0 10px}
 nav{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
-nav a{flex:0 0 auto;text-decoration:none;color:var(--muted);font-weight:600;font-size:.9rem;padding:8px 9px 10px;border-bottom:3px solid transparent;display:flex;gap:6px;align-items:center}
+nav a{flex:0 0 auto;text-decoration:none;color:var(--muted);font-weight:600;font-size:.88rem;padding:8px 7px 10px;border-bottom:3px solid transparent;display:flex;gap:6px;align-items:center}
 nav a[aria-current="page"]{color:var(--fg);border-color:var(--k,var(--accent))}
 nav a:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 nav .n{font-family:var(--mono);font-size:.72rem;background:var(--line);color:var(--fg);border-radius:99px;padding:0 6px}
@@ -92,15 +92,15 @@ details.hist[open]>summary{margin-bottom:10px}
     <h1>Carnet Livrabox</h1>
     <p class="sub" id="sub">Coche ce que tu lis et regardes. Claude s'en sert pour mettre ton profil à jour et affiner les prochaines recos.</p>
     <nav id="tabs" aria-label="Catégories">
+      <a href="#youtube" data-tab="youtube" style="--k:var(--yt)">YouTube <span class="n" id="n-youtube">0</span></a>
       <a href="#livres" data-tab="livres" style="--k:var(--livre)">Livres <span class="n" id="n-livres">0</span></a>
       <a href="#series" data-tab="series" style="--k:var(--serie)">Séries <span class="n" id="n-series">0</span></a>
       <a href="#films" data-tab="films" style="--k:var(--film)">Films <span class="n" id="n-films">0</span></a>
-      <a href="#youtube" data-tab="youtube" style="--k:var(--yt)">YouTube <span class="n" id="n-youtube">0</span></a>
     </nav>
   </div>
 </header>
 <main><div class="wrap" id="view">
-  <div class="empty" id="loading">Chargement de tes recos…</div>
+  <div class="empty" id="loading">Chargement de ta liste…</div>
 </div></main>
 
 <script>
@@ -117,8 +117,10 @@ const AVIS = [["aime","J'ai aimé","good"],["bof","Bof"],["pas_aime","Pas aimé"
 const NEEDS_NOTE = new Set(["fini","abandonne","deja"]);
 const DONE_RECO = new Set(["fini","abandonne","pas_pour_moi","deja"]);
 const DONE_YT = new Set(["vu","pas_fini","skippe"]);
+const CH_STATUS = [["a_voir","À découvrir"],["adoptee","Je m'abonne","good"],["bof","Bof"],["pas_pour_moi","Pas pour moi","bad"]];
+const DONE_CH = new Set(["adoptee","bof","pas_pour_moi"]);
 
-let db = null, tried = false, pending = false, recos = [], videos = [], loaded = {recos:false, youtube:false}, readOnly = false, offline = false;
+let db = null, tried = false, pending = false, recos = [], videos = [], chaines = [], loaded = {recos:false, youtube:false, chaines:false}, readOnly = false, offline = false;
 const open = new Set(); // fiches dont le détail est ouvert
 const queues = new Map();
 const view = document.getElementById("view");
@@ -134,7 +136,7 @@ function el(tag, attrs, ...kids){
   for (const k of kids.flat()) if (k != null && k !== false) e.append(k.nodeType ? k : document.createTextNode(String(k)));
   return e;
 }
-function tab(){ const h = location.hash.slice(1); return ["livres","series","films","youtube"].includes(h) ? h : "livres"; }
+function tab(){ const h = location.hash.slice(1); return ["youtube","livres","series","films"].includes(h) ? h : "youtube"; }
 function now(){ return new Date().toISOString(); }
 
 // Une écriture à la fois par document.
@@ -238,6 +240,19 @@ function ytCard(v){
         : el("button",{type:"button",class:"btn ghost",disabled:readOnly,onclick:()=>{open.add("del"+v.id); render();}},"Supprimer")));
 }
 
+function chCard(c){
+  const href = safeHref(c.url);
+  return el("article",{class:"card"+(DONE_CH.has(c.status)?" done":"")},
+    el("div",{class:"top"}, el("h3",{class:"title"}, c.title)),
+    c.why ? el("p",{class:"why"}, c.why) : null,
+    el("div",{class:"meta"},
+      el("span",{class:"tag claude"},"Chaîne conseillée"),
+      c.integre ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null,
+      href ? el("a",{class:"yt-link",href,target:"_blank",rel:"noopener"},"Voir sur YouTube ↗") : null),
+    chips(CH_STATUS, c.status || null, s => write("chaines/"+c.id, () => db.doc("chaines/"+c.id).update({status:s, updatedAt:now(), integre:false})), "Ton avis sur la chaîne"),
+    open.has("c"+c.id) ? noteEditor(c, "chaines") : el("button",{type:"button",class:"btn ghost",style:"align-self:flex-start",onclick:()=>{open.add("c"+c.id); render();}},"Commenter"));
+}
+
 function addForm(){
   const url = el("input",{type:"url",id:"yt-url",placeholder:"https://www.youtube.com/watch?v=…",required:true,disabled:readOnly});
   const title = el("input",{type:"text",id:"yt-title",placeholder:"Titre (facultatif)",disabled:readOnly});
@@ -264,11 +279,12 @@ function addForm(){
 }
 
 function section(items, cardFn, isDone, emptyText, histLabel){
+  const hk = "hist:"+histLabel;
   const act = items.filter(i => !isDone(i)), hist = items.filter(isDone);
   const out = [];
   out.push(act.length ? el("div",{class:"list"}, act.map(cardFn)) : el("div",{class:"empty"}, emptyText));
   if (hist.length){
-    const d = el("details",{class:"hist",open:open.has("hist")||null,ontoggle:()=>{d.open?open.add("hist"):open.delete("hist");}},
+    const d = el("details",{class:"hist",open:open.has(hk)||null,ontoggle:()=>{d.open?open.add(hk):open.delete(hk);}},
       el("summary",null, histLabel+" ("+hist.length+")"), el("div",{class:"list"}, hist.map(cardFn)));
     out.push(d);
   }
@@ -279,7 +295,7 @@ function render(){
   const t = tab();
   document.querySelectorAll("#tabs a").forEach(a => a.setAttribute("aria-current", a.dataset.tab === t ? "page" : "false"));
   for (const [k,kind] of Object.entries(KINDS)) document.getElementById("n-"+k).textContent = recos.filter(r => r.kind === kind && !DONE_RECO.has(r.status)).length;
-  document.getElementById("n-youtube").textContent = videos.filter(v => !DONE_YT.has(v.status)).length;
+  document.getElementById("n-youtube").textContent = videos.filter(v => !DONE_YT.has(v.status)).length + chaines.filter(c => !DONE_CH.has(c.status)).length;
 
   const kids = [];
   if (tried && !db){ kids.push(el("div",{class:"notice warn"},"Le carnet ne peut pas se connecter à son stockage ici. Ouvre-le depuis claude.ai en étant connecté.")); }
@@ -291,7 +307,12 @@ function render(){
     if (loaded.youtube){
       const sorted = [...videos].sort((a,b) => (b.addedAt||"").localeCompare(a.addedAt||""));
       kids.push(...section(sorted, ytCard, v => DONE_YT.has(v.status),
-        "Aucune vidéo à regarder. Colle un lien ci-dessus pour commencer ta liste.", "Déjà traitées"));
+        "Aucune vidéo à regarder. Colle un lien ci-dessus pour commencer ta liste.", "Vidéos déjà traitées"));
+      if (chaines.length){
+        kids.push(el("h2",null,"Chaînes à découvrir"));
+        const cs = [...chaines].sort((a,b) => (a.order||0)-(b.order||0));
+        kids.push(...section(cs, chCard, c => DONE_CH.has(c.status), "Tu as fait le tour des chaînes conseillées. Je t'en proposerai d'autres.", "Chaînes déjà testées"));
+      }
     } else kids.push(el("div",{class:"empty"},"Chargement de ta liste…"));
   } else {
     const kind = KINDS[t];
@@ -313,7 +334,7 @@ function listen(coll, key){
   const timer = setTimeout(()=>{ offline = true; render(); }, 10000);
   db.collection(coll).onSnapshot(snap => {
     const arr = snap.docs.map(d => Object.assign({id:d.id}, d.data()));
-    if (key === "recos") recos = arr; else videos = arr;
+    if (key === "recos") recos = arr; else if (key === "chaines") chaines = arr; else videos = arr;
     loaded[key] = true;
     if (!snap.metadata.fromCache){ clearTimeout(timer); offline = false; }
     if (!isTyping()) render(); else pending = true;
@@ -328,8 +349,8 @@ render();
   for (let i = 0; i < 30 && !window.claude; i++) await new Promise(r => setTimeout(r, 100));
   try { db = window.claude ? await window.claude.use("db") : null; } catch(e){ db = null; }
   tried = true;
-  if (!db){ loaded.recos = loaded.youtube = true; render(); return; }
-  listen("recos","recos"); listen("youtube","youtube");
+  if (!db){ loaded.recos = loaded.youtube = loaded.chaines = true; render(); return; }
+  listen("recos","recos"); listen("youtube","youtube"); listen("chaines","chaines");
 })();
 })();
 </script>

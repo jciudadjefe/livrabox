@@ -24,4 +24,4 @@ Dépôt privé qui regroupe mes profils de lecture et de visionnage, pour en tir
 
 Le [Carnet Livrabox](https://claude.ai/artifact/4mMb77oqPttE86Ez6itgVM) (privé, utilisable sur téléphone) affiche les recos livres, séries et films, et ma liste de vidéos YouTube. Pour chaque reco : ça me tente, en cours, fini, abandonné, pas pour moi, déjà lu ou vu, avec une note sur 20 et un commentaire. Pour chaque vidéo : à voir, vu, pas fini, skippé, plus tard, et un avis.
 
-Les données vivent dans la base du carnet (collections `recos` et `youtube`). Claude les lit, met `profil.md` à jour, marque les entrées traitées comme « prises en compte » et y ajoute les nouvelles recos.
+Les données vivent dans la base du carnet (collections `recos`, `youtube` et `chaines` pour les chaînes YouTube conseillées). Claude les lit, met `profil.md` à jour, marque les entrées traitées comme « prises en compte » et y ajoute les nouvelles recos.
