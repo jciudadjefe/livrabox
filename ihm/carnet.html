@@ -223,9 +223,10 @@ function ytCard(v){
     el("div",{class:"top"},
       el("h3",{class:"title"}, v.title || (v.videoId ? "Vidéo "+v.videoId : "Vidéo sans titre")),
       v.note != null ? el("span",{class:"score"}, String(v.note).replace(".",",")+" / 20") : null),
-    v.channel ? el("div",{class:"by"}, v.channel) : null,
+    (v.channel || v.publishedAt) ? el("div",{class:"by"}, [v.channel, v.publishedAt ? "sortie le "+new Date(v.publishedAt).toLocaleDateString("fr-FR",{day:"numeric",month:"long"}) : null].filter(Boolean).join(" · ")) : null,
     v.why ? el("p",{class:"why"}, v.why) : null,
     el("div",{class:"meta"},
+      v.priorite ? el("span",{class:"tag"+(v.priorite===1?" kindle":"")}, v.priorite===1 ? "À regarder en premier" : v.priorite===2 ? "Priorité normale" : "Si tu as le temps") : null,
       v.from === "claude" ? el("span",{class:"tag claude"},"Reco de Claude") : null,
       v.integre ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null,
       href ? el("a",{class:"yt-link",href,target:"_blank",rel:"noopener"},"Ouvrir sur YouTube ↗") : null),
@@ -305,10 +306,10 @@ function render(){
   if (t === "youtube"){
     kids.push(addForm());
     if (loaded.youtube){
-      const sorted = [...videos].sort((a,b) => (b.addedAt||"").localeCompare(a.addedAt||""));
+      const sorted = [...videos].sort((a,b) => (a.priorite||2)-(b.priorite||2) || (b.publishedAt||b.addedAt||"").localeCompare(a.publishedAt||a.addedAt||""));
       kids.push(...section(sorted, ytCard, v => DONE_YT.has(v.status),
-        "Aucune vidéo à regarder. Colle un lien ci-dessus pour commencer ta liste.", "Vidéos déjà traitées"));
-      if (chaines.length){
+        "Aucune vidéo à regarder. Les nouvelles vidéos de tes abonnements arrivent ici chaque soir, et tu peux aussi coller un lien ci-dessus.", "Vidéos déjà traitées"));
+      if (false && chaines.length){
         kids.push(el("h2",null,"Chaînes à découvrir"));
         const cs = [...chaines].sort((a,b) => (a.order||0)-(b.order||0));
         kids.push(...section(cs, chCard, c => DONE_CH.has(c.status), "Tu as fait le tour des chaînes conseillées. Je t'en proposerai d'autres.", "Chaînes déjà testées"));
