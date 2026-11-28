@@ -51,6 +51,9 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 ## Mes habitudes
 
 - **Lecture** : surtout en ebook et en français, avec des relectures en anglais (*Harry Potter*). Je lis les séries policières dans l'ordre.
+- **Alterner** : je change généralement de style d'un livre à l'autre (un thriller, puis une SF, puis une romance…).
+- **Choix à l'aveugle** : je lance un livre ou une série sans savoir de quoi ça parle. Je me base surtout sur les notes. **Je déteste les spoils.**
+- **Revisionnages** : je revois souvent mes favoris. *Dark* 4 ou 5 fois, *Lastman* et *The Office* plusieurs fois.
 - **Visionnage** : je donne leur chance à beaucoup de séries mais j'abandonne vite (162 abandons). Un format court ou une fin écrite d'avance m'aide à aller au bout.
 - **Croisements** : j'aime lire le livre et voir l'adaptation (*Harry Potter*, *Le Prestige*, *Misery*, *Fight Club*, *Seul sur Mars*, *Projet Dernière Chance*, *La Ligne verte*).
 
@@ -60,3 +63,9 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 2. Une minisérie ou une série terminée passe avant une série en cours de diffusion à 8 saisons.
 3. Ma liste d'envies Livraddict et mes « Envie de voir » Seriebox sont un bon point de départ.
 4. Ne pas proposer ce qui est déjà vu ou lu. Les exports dans `data/` font foi.
+5. **Zéro spoil** : pas de résumé ni de prémisse. Justifier une reco par mes notes, des comparaisons (« si tu as aimé X ») et la note moyenne, jamais par l'intrigue.
+6. Varier les styles d'une reco à l'autre pour coller à mon habitude d'alterner.
+
+## En cours
+
+- *Le Sang des innocents* (lecture en cours fin novembre 2026, note pressentie 16).
