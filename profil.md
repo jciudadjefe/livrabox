@@ -57,9 +57,13 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 - **Kindle** : j'achète la plupart de mes ebooks sur Kindle et j'ai une bonne pile à lire (53 livres achetés et pas encore lus fin novembre 2026, voir `data/kindle/`). J'ai aussi eu l'abonnement Kindle Unlimited.
 - **Revisionnages** : je revois souvent mes favoris. *Dark* 4 ou 5 fois, *Lastman* et *The Office* plusieurs fois.
 - **Visionnage** : je donne leur chance à beaucoup de séries mais j'abandonne vite (162 abandons). Un format court ou une fin écrite d'avance m'aide à aller au bout.
+- **YouTube** : je regarde pas mal de vidéos YouTube sur mon temps perso. Je note celles à voir dans le carnet (vu, skippé, pas fini, avis), qui sert à cerner mes goûts YouTube.
 - **Croisements** : j'aime lire le livre et voir l'adaptation (*Harry Potter*, *Le Prestige*, *Misery*, *Fight Club*, *Seul sur Mars*, *Projet Dernière Chance*, *La Ligne verte*).
 
 ## Pour les recommandations
+
+Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont dans le [Carnet Livrabox](https://claude.ai/artifact/4mMb77oqPttE86Ez6itgVM). Ils priment sur les exports quand ils sont plus récents.
+
 
 1. Je préfère un thriller ou une SF avec un concept fort et un twist à une œuvre « importante » mais lente.
 2. Une minisérie ou une série terminée passe avant une série en cours de diffusion à 8 saisons.
