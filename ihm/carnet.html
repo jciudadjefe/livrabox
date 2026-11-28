@@ -1,4 +1,4 @@
-<title>Carnet Livrabox</title>
+<title>Suivi Médias</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
@@ -34,7 +34,7 @@ header .wrap{padding-block:14px 0}
 h1{font-family:var(--display);font-weight:700;font-size:1.55rem;margin:0;letter-spacing:-.01em}
 .sub{color:var(--muted);font-size:.85rem;margin:2px 0 10px}
 nav{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
-nav a{flex:0 0 auto;text-decoration:none;color:var(--muted);font-weight:600;font-size:.88rem;padding:8px 7px 10px;border-bottom:3px solid transparent;display:flex;gap:6px;align-items:center}
+nav a{flex:0 0 auto;text-decoration:none;color:var(--muted);font-weight:600;font-size:.88rem;padding:8px 6px 10px;border-bottom:3px solid transparent;display:flex;gap:6px;align-items:center}
 nav a[aria-current="page"]{color:var(--fg);border-color:var(--k,var(--accent))}
 nav a:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 nav .n{font-family:var(--mono);font-size:.72rem;background:var(--line);color:var(--fg);border-radius:99px;padding:0 6px}
@@ -95,13 +95,14 @@ details.hist[open]>summary{margin-bottom:10px}
 
 <header>
   <div class="wrap">
-    <h1>Carnet Livrabox</h1>
+    <h1>Suivi Médias</h1>
     <p class="sub" id="sub">Coche ce que tu lis et regardes. Claude s'en sert pour mettre ton profil à jour et affiner les prochaines recos.</p>
     <nav id="tabs" aria-label="Catégories">
       <a href="#youtube" data-tab="youtube" style="--k:var(--yt)">YouTube <span class="n" id="n-youtube">0</span></a>
       <a href="#livres" data-tab="livres" style="--k:var(--livre)">Livres <span class="n" id="n-livres">0</span></a>
       <a href="#series" data-tab="series" style="--k:var(--serie)">Séries <span class="n" id="n-series">0</span></a>
       <a href="#films" data-tab="films" style="--k:var(--film)">Films <span class="n" id="n-films">0</span></a>
+      <a href="#achats" data-tab="achats" style="--k:var(--warn)">Achats <span class="n" id="n-achats">0</span></a>
     </nav>
   </div>
 </header>
@@ -125,8 +126,10 @@ const DONE_RECO = new Set(["fini","abandonne","pas_pour_moi","deja"]);
 const DONE_YT = new Set(["vu","pas_fini","skippe"]);
 const CH_STATUS = [["a_voir","À découvrir"],["adoptee","Je m'abonne","good"],["bof","Bof"],["pas_pour_moi","Pas pour moi","bad"]];
 const DONE_CH = new Set(["adoptee","bof","pas_pour_moi"]);
+const ACHAT_STATUS = [["achete","Acheté","good"],["plus_tard","Plus tard"],["pas_interesse","Pas intéressé","bad"]];
+const DONE_ACHAT = new Set(["achete","pas_interesse"]);
 
-let db = null, tried = false, pending = false, recos = [], videos = [], chaines = [], loaded = {recos:false, youtube:false, chaines:false}, readOnly = false, offline = false;
+let db = null, tried = false, pending = false, recos = [], videos = [], chaines = [], achats = [], loaded = {recos:false, youtube:false, chaines:false, achats:false}, readOnly = false, offline = false;
 const open = new Set(); // fiches dont le détail est ouvert
 const queues = new Map();
 const view = document.getElementById("view");
@@ -142,7 +145,7 @@ function el(tag, attrs, ...kids){
   for (const k of kids.flat()) if (k != null && k !== false) e.append(k.nodeType ? k : document.createTextNode(String(k)));
   return e;
 }
-function tab(){ const h = location.hash.slice(1); return ["youtube","livres","series","films"].includes(h) ? h : "youtube"; }
+function tab(){ const h = location.hash.slice(1); return ["youtube","livres","series","films","achats"].includes(h) ? h : "youtube"; }
 function now(){ return new Date().toISOString(); }
 
 // Une écriture à la fois par document.
@@ -317,6 +320,23 @@ function chCard(c){
     open.has("c"+c.id) ? noteEditor(c, "chaines") : el("button",{type:"button",class:"btn ghost",style:"align-self:flex-start",onclick:()=>{open.add("c"+c.id); render();}},"Commenter"));
 }
 
+function achatCard(a){
+  const href = safeHref(a.url);
+  const fin = a.until ? new Date(a.until+"T23:59:00") : null;
+  const expire = fin && fin < new Date() && !DONE_ACHAT.has(a.status);
+  return el("article",{class:"card"+(DONE_ACHAT.has(a.status)||expire?" done":"")},
+    el("div",{class:"top"},
+      el("h3",{class:"title"}, a.title),
+      a.price != null ? el("span",{class:"score"}, String(a.price).replace(".",",")+" €"+(a.oldPrice!=null?"  (au lieu de "+String(a.oldPrice).replace(".",",")+" €)":"")) : null),
+    a.by ? el("div",{class:"by"}, a.by) : null,
+    a.why ? el("p",{class:"why"}, a.why) : null,
+    el("div",{class:"meta"},
+      a.lang ? el("span",{class:"tag"}, a.lang) : null,
+      a.until ? el("span",{class:"tag"+(expire?"":" kindle")}, expire ? "Promo terminée" : "Jusqu'au "+new Date(a.until+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"})) : null,
+      href ? el("a",{class:"yt-link",href,target:"_blank",rel:"noopener"},"Voir sur Amazon ↗") : null),
+    chips(ACHAT_STATUS, a.status || null, v => write("achats/"+a.id, () => db.doc("achats/"+a.id).update({status:v, updatedAt:now(), integre:false})), "Ta décision"));
+}
+
 function addForm(){
   const url = el("input",{type:"url",id:"yt-url",placeholder:"https://www.youtube.com/watch?v=…",required:true,disabled:readOnly});
   const title = el("input",{type:"text",id:"yt-title",placeholder:"Titre (facultatif)",disabled:readOnly});
@@ -358,13 +378,16 @@ function section(items, cardFn, isDone, emptyText, histLabel){
 function render(){
   const t = tab();
   document.querySelectorAll("#tabs a").forEach(a => a.setAttribute("aria-current", a.dataset.tab === t ? "page" : "false"));
+  const act = document.querySelector('#tabs a[aria-current="page"]');
+  if (act){ const nv = act.parentElement; if (act.offsetLeft + act.offsetWidth > nv.scrollLeft + nv.clientWidth || act.offsetLeft < nv.scrollLeft) nv.scrollLeft = act.offsetLeft - 8; }
   for (const [k,kind] of Object.entries(KINDS)) document.getElementById("n-"+k).textContent = recos.filter(r => r.kind === kind && !DONE_RECO.has(r.status)).length;
+  document.getElementById("n-achats").textContent = achats.filter(a => !DONE_ACHAT.has(a.status) && !(a.until && new Date(a.until+"T23:59:00") < new Date())).length;
   document.getElementById("n-youtube").textContent = videos.filter(v => !DONE_YT.has(v.status)).length + chaines.filter(c => !DONE_CH.has(c.status)).length;
 
   const kids = [];
-  if (tried && !db){ kids.push(el("div",{class:"notice warn"},"Le carnet ne peut pas se connecter à son stockage ici. Ouvre-le depuis claude.ai en étant connecté.")); }
+  if (tried && !db){ kids.push(el("div",{class:"notice warn"},"La page ne peut pas se connecter à son stockage ici. Ouvre-le depuis claude.ai en étant connecté.")); }
   else if (offline){ kids.push(el("div",{class:"notice warn"},"Tes données ne répondent pas encore. Ce qui s'affiche peut ne pas être à jour.")); }
-  if (readOnly) kids.push(el("div",{class:"notice"},"Lecture seule : seul le propriétaire du carnet peut cocher."));
+  if (readOnly) kids.push(el("div",{class:"notice"},"Lecture seule : seul le propriétaire peut cocher."));
 
   if (t === "youtube"){
     kids.push(addForm());
@@ -378,6 +401,13 @@ function render(){
         kids.push(...section(cs, chCard, c => DONE_CH.has(c.status), "Tu as fait le tour des chaînes conseillées. Je t'en proposerai d'autres.", "Chaînes déjà testées"));
       }
     } else kids.push(el("div",{class:"empty"},"Chargement de ta liste…"));
+  } else if (t === "achats"){
+    kids.push(el("div",{class:"notice"},"Les bonnes affaires Kindle du jour qui collent à tes goûts, ajoutées chaque matin par Claude. Claude n'achète jamais rien à ta place."));
+    if (loaded.achats){
+      const items = [...achats].sort((a,b) => (b.date||"").localeCompare(a.date||"") || (a.order||0)-(b.order||0));
+      kids.push(...section(items, achatCard, a => DONE_ACHAT.has(a.status) || (a.until && new Date(a.until+"T23:59:00") < new Date()),
+        "Pas de promo à signaler pour l'instant. La sélection du matin arrive ici.", "Déjà traitées ou expirées"));
+    } else kids.push(el("div",{class:"empty"},"Chargement des promos…"));
   } else {
     const kind = KINDS[t];
     if (loaded.recos){
@@ -398,7 +428,7 @@ function listen(coll, key){
   const timer = setTimeout(()=>{ offline = true; render(); }, 10000);
   db.collection(coll).onSnapshot(snap => {
     const arr = snap.docs.map(d => Object.assign({id:d.id}, d.data()));
-    if (key === "recos") recos = arr; else if (key === "chaines") chaines = arr; else videos = arr;
+    if (key === "recos") recos = arr; else if (key === "chaines") chaines = arr; else if (key === "achats") achats = arr; else videos = arr;
     loaded[key] = true;
     if (!snap.metadata.fromCache){ clearTimeout(timer); offline = false; }
     if (!isTyping()) render(); else pending = true;
@@ -413,8 +443,8 @@ render();
   for (let i = 0; i < 30 && !window.claude; i++) await new Promise(r => setTimeout(r, 100));
   try { db = window.claude ? await window.claude.use("db") : null; } catch(e){ db = null; }
   tried = true;
-  if (!db){ loaded.recos = loaded.youtube = loaded.chaines = true; render(); return; }
-  listen("recos","recos"); listen("youtube","youtube"); listen("chaines","chaines");
+  if (!db){ loaded.recos = loaded.youtube = loaded.chaines = loaded.achats = true; render(); return; }
+  listen("recos","recos"); listen("youtube","youtube"); listen("chaines","chaines"); listen("achats","achats");
 })();
 })();
 </script>

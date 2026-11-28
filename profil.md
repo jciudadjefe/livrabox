@@ -80,7 +80,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 
 ## Pour les recommandations
 
-Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont dans le [Carnet Livrabox](https://claude.ai/artifact/4mMb77oqPttE86Ez6itgVM). Ils priment sur les exports quand ils sont plus récents.
+Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont dans le [Suivi Médias](https://claude.ai/artifact/4mMb77oqPttE86Ez6itgVM). Ils priment sur les exports quand ils sont plus récents.
 
 
 1. Je préfère un thriller ou une SF avec un concept fort et un twist à une œuvre « importante » mais lente.
