@@ -4,6 +4,8 @@ Dépôt privé qui regroupe mes profils de lecture et de visionnage, pour en tir
 
 ## Contenu
 
+- [`profil.md`](profil.md) : mon profil de lecteur et de spectateur (ce que j'aime, ce que je n'aime pas, mes habitudes).
+
 | Dossier | Rôle |
 |---|---|
 | `data/livraddict/` | Exports de mon profil [Livraddict](https://www.livraddict.com) (livres lus, en cours, à lire, notes) |

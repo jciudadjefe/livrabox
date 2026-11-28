@@ -1,0 +1,62 @@
+# Mon profil de lecteur et de spectateur
+
+Profil déduit de mes notes Livraddict et Seriebox (exports du 28/11/2026). À mettre à jour à chaque nouvel export ou quand un goût change. Les sections « Ce que j'aime » et « Ce que je n'aime pas » sont des tendances tirées des notes, pas des règles absolues.
+
+## En chiffres
+
+| | Volume | Note moyenne |
+|---|---|---|
+| Livres lus | 100 titres (82 romans, 15 BD), dont 73 en ebook, 12 en anglais | 15,6 / 20 |
+| Séries et émissions | 459 suivies (120 terminées, 162 abandonnées, 160 en envie), environ 4 860 h de visionnage | 15,1 / 20 |
+| Films | 753 visionnages, dont 153 au cinéma | 14,5 / 20 |
+
+Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
+
+Échelle personnelle : 18 ou plus, c'est un coup de cœur. 16 à 17, c'est très bien. 14, c'est moyen pour moi. 12 ou moins, c'est raté.
+
+## Ce que j'aime
+
+### Livres
+- **Thrillers et polars à twist** : c'est le cœur de ma lecture (32 thrillers et 19 polars). Auteurs fétiches : **Franck Thilliez** (9 lus, 16,3 de moyenne, 18 pour *1991* et *La faille*), **Donato Carrisi**, **Freida McFadden**, **Claire Favan** (*Le Tueur intime* 18).
+- **SF « grand concept » qui se lit comme un thriller** : **Andy Weir** (*Projet Dernière Chance* 19, mon meilleur livre), **Blake Crouch** (*Dark Matter* 17), *Des fleurs pour Algernon*, *Le Prestige*, la trilogie *La Faucheuse*.
+- **Fantasy jeunesse et aventure** : *Harry Potter* (17,7 de moyenne), la BD *Lastman* (17 sur les 12 tomes).
+- **Romance intense** : Colleen Hoover (*Verity*, *Maybe someday*), Rebecca Yarros (*Chère Ella*).
+- **Stephen King** quand il fait dans l'émotion ou l'enfermement : *La Ligne verte* 18, *Misery* 16.
+
+### Séries
+- **Mystères à mythologie et récits sur le temps** : *Dark* 19, *Sense8* 19, *Utopia* 19, *Fringe*, *Lost*, *The Leftovers*, *The OA*, *Boku dake ga Inai Machi*.
+- **Grands drames criminels** : *Breaking Bad* 19, *The Wire*, *Oz*, *The Shield*, *Better Call Saul*, *Banshee*.
+- **Polars d'enquête** : *Broadchurch*, *Mindhunter*, *The Killing*, *Le Bureau des Légendes*.
+- **True crime documentaire** : *Making a Murderer* 19, *Grégory*, *Don't F**k with Cats*, *The Keepers*, *13 Novembre*.
+- **Horreur de Mike Flanagan** : *The Haunting of Hill House* 17, *Bly Manor* 16.
+- **Comédies « malaise »** : *The Office (US)* 19, *Parks and Recreation*, *Psychoville*, *The League of Gentlemen*.
+- **Séries bouclées** : je finis bien plus souvent les minis séries et les séries terminées en peu de saisons.
+
+### Films
+- **Twist et structure tordue** : *Usual Suspects* 19, *Seven* 19, *Memento*, *Fight Club*, *Shutter Island*, *Predestination*, *Le Prestige*, *Slevin*, *The Game*, *Who Am I*.
+- **Réalisateurs favoris** : **Christopher Nolan** (*Interstellar*, *Inception*, *Memento*, *Le Prestige*), **David Fincher** (*Seven*, *Fight Club*, *Gone Girl*, *The Game*), **Denis Villeneuve** (*Prisoners*, *Premier contact*), **Tarantino** (*Pulp Fiction*, *Reservoir Dogs*).
+- **Films d'émotion** : *La Vie est belle*, *Hatchi*, *Whiplash*, *La La Land*, *L'Odyssée de Pi*.
+- **Origines** : surtout des films américains, mais mes meilleures moyennes vont aux films allemands (15,9, avec *La Vague*, *Who Am I*, *La Vie des autres*). J'apprécie aussi le cinéma coréen (*Parasite*, *Okja*).
+
+## Ce que je n'aime pas
+
+- **La SF classique, lente ou contemplative** : *1984* 10, *Fondation* 14, *Histoires de moine et de robot* 12, *Des milliards de tapis de cheveux* 12. Mes notes de SF chutent dès qu'il n'y a pas de tension.
+- **La fantasy poétique ou onirique** : *L'Océan au bout du chemin* (Gaiman) 11, *La Maison au milieu de la mer céruléenne* 13.
+- **Les films d'auteur esthétisants ou provocants** : *Only God Forgives* 9, *Spring Breakers* 8, *The Substance* 8, *L'Échelle de Jacob* 8.
+- **Les parodies et les comédies lourdes** : *Spartatouille* 8, *Big Movie* 8, *Bachelorette* 6, *Les Bronzés 3* 9. Les comédies horrifiques et policières sont mes genres de films les moins bien notés.
+- **Les séries procédurales qui s'étirent** : je décroche des longues séries de network (*Castle*, *The Mentalist*, *Blindspot*, *The Blacklist*, *Suits*, *Designated Survivor*).
+- **Les super-héros façon CW** : *Arrow*, *The Flash*, *Supergirl*, *Legends of Tomorrow*, *Iron Fist* (11 à 14).
+- **Le costume et la fresque historique au long cours** : abandonnés *Outlander*, *Downton Abbey*, *Merlin*, *Versailles*, *Vikings*, *Black Sails*.
+
+## Mes habitudes
+
+- **Lecture** : surtout en ebook et en français, avec des relectures en anglais (*Harry Potter*). Je lis les séries policières dans l'ordre.
+- **Visionnage** : je donne leur chance à beaucoup de séries mais j'abandonne vite (162 abandons). Un format court ou une fin écrite d'avance m'aide à aller au bout.
+- **Croisements** : j'aime lire le livre et voir l'adaptation (*Harry Potter*, *Le Prestige*, *Misery*, *Fight Club*, *Seul sur Mars*, *Projet Dernière Chance*, *La Ligne verte*).
+
+## Pour les recommandations
+
+1. Je préfère un thriller ou une SF avec un concept fort et un twist à une œuvre « importante » mais lente.
+2. Une minisérie ou une série terminée passe avant une série en cours de diffusion à 8 saisons.
+3. Ma liste d'envies Livraddict et mes « Envie de voir » Seriebox sont un bon point de départ.
+4. Ne pas proposer ce qui est déjà vu ou lu. Les exports dans `data/` font foi.
