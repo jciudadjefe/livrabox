@@ -531,11 +531,10 @@ function render(){
   if (readOnly) kids.push(el("div",{class:"notice"},"Lecture seule : seul le propriétaire peut cocher."));
 
   if (t === "youtube"){
-    kids.push(addForm());
     if (loaded.youtube){
       const sorted = [...videos].sort((a,b) => (a.priorite||2)-(b.priorite||2) || (b.publishedAt||b.addedAt||"").localeCompare(a.publishedAt||a.addedAt||""));
       kids.push(...section(sorted, ytCard, v => DONE_YT.has(v.status),
-        "Aucune vidéo à regarder. Chaque soir, Claude ajoute ici des vidéos de chaînes que tu ne suis pas, choisies d'après tes goûts. Tu peux aussi coller un lien ci-dessus.", "Vidéos déjà traitées"));
+        "Aucune vidéo à regarder. Chaque soir, Claude ajoute ici des vidéos de chaînes que tu ne suis pas, choisies d'après tes goûts.", "Vidéos déjà traitées"));
       if (false && chaines.length){
         kids.push(el("h2",null,"Chaînes à découvrir"));
         const cs = [...chaines].sort((a,b) => (a.order||0)-(b.order||0));
