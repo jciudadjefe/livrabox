@@ -60,6 +60,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 
 - **Les livres avec trop de personnages** : j'ai mis 16 au *Sang des innocents* (S. A. Cosby, fini fin novembre 2026, book club « USA »). Je l'ai bien aimé, mais il y avait beaucoup trop de personnages et j'étais perdu sur qui était qui. Éviter les romans chorals ou à très grande distribution.
 - **Silo** (Hugh Howey) : abandonné (novembre 2026).
+- **Les suites sans le tome 1** : ne jamais me recommander un tome 2 ou plus si je n'ai pas lu le premier (remarque du 28/11/2026 sur *Il était deux fois*, tome 2 de la série Caleb Traskman de Thilliez). Recommander le tome 1 à la place.
 
 - **La SF classique, lente ou contemplative** : *1984* 10, *Fondation* 14, *Histoires de moine et de robot* 12, *Des milliards de tapis de cheveux* 12. Mes notes de SF chutent dès qu'il n'y a pas de tension.
 - **La fantasy poétique ou onirique** : *L'Océan au bout du chemin* (Gaiman) 11, *La Maison au milieu de la mer céruléenne* 13.

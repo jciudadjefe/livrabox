@@ -240,17 +240,6 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - kindle : https://www.amazon.fr/s?k=Dungeon+Crawler+Carl%2C+tome+1+Matt+Dinniman&i=digital-text
 - pourquoi : Moyenne de 17,3. De la SF qui se dévore, pour alterner après un polar.
 
-### Il était deux fois
-- id : l-il-etait-deux-fois
-- par : Franck Thilliez
-- genre : Thriller
-- possédé : oui
-- source : Déjà sur ton Kindle
-- lot : 2026-11-28
-- ordre : 16
-- livraddict : https://www.livraddict.com/biblio/livre/il-etait-deux-fois-3.html
-- pourquoi : Ton auteur le plus lu (16,3 de moyenne, 18 pour 1991).
-
 ### Ma vie sans gravité
 - id : l-ma-vie-sans-gravite
 - par : Thomas Pesquet
@@ -325,6 +314,68 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/ready-player-tome-1-player-one-ready-player-one.html
 - kindle : https://www.amazon.fr/s?k=Ready+Player+One+Ernest+Cline&i=digital-text
 - pourquoi : Moyenne de 16,6. Pour le fan de JDG et de culture rétro, côté roman.
+
+### Le Manuscrit inachevé
+- id : l-manuscrit-inacheve
+- par : Franck Thilliez
+- genre : Thriller
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 21
+- pourquoi : Le tome 1 de la série Caleb Traskman, à lire avant Il était deux fois (tome 2, déjà sur ton Kindle aussi). Thilliez est ton auteur le plus lu : 18 pour 1991, 17 pour Rêver.
+
+### Vindicta
+- id : l-vindicta
+- par : Cédric Sire
+- genre : Thriller
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 22
+- pourquoi : Un thriller français indépendant, sans série à suivre. Pour qui a aimé Le Chuchoteur (17) et Les Refuges (16).
+
+### La Colline
+- id : l-la-colline
+- par : Mathilde Beaussault
+- genre : Thriller
+- possédé : oui
+- source : Déjà sur ton Kindle (dans tes envies)
+- lot : 2026-11-28
+- ordre : 23
+- moyenne : 16,9
+- stats : Livraddict
+- pourquoi : Déjà dans ta liste d'envies et sur ton Kindle. Un roman court (336 pages), noté 16,9 de moyenne.
+
+### L'Âme du mal
+- id : l-ame-du-mal
+- par : Maxime Chattam
+- genre : Thriller, policier
+- possédé : oui
+- source : Déjà sur ton Kindle
+- lot : 2026-11-28
+- ordre : 24
+- pourquoi : Le tome 1 de sa Trilogie du mal, son livre le plus suivi. Plus proche du thriller d'enquête que Le Signal (13), dans la veine de Thilliez.
+
+### L'Assassin royal, tome 1 (Assassin's Apprentice)
+- id : l-assassin-royal-1
+- par : Robin Hobb
+- genre : Fantasy
+- possédé : oui
+- source : Déjà sur ton Kindle (en anglais, la trilogie entière)
+- lot : 2026-11-28
+- ordre : 25
+- pourquoi : Une fantasy racontée par un seul narrateur, donc facile à suivre. Pour alterner après les thrillers, si tu as aimé Harry Potter (17) et Le puits des mémoires (15).
+
+### Le Meurtre de Roger Ackroyd (The Murder of Roger Ackroyd)
+- id : l-roger-ackroyd
+- par : Agatha Christie
+- genre : Policier, classique
+- possédé : oui
+- source : Déjà sur ton Kindle (en anglais)
+- lot : 2026-11-28
+- ordre : 26
+- pourquoi : Un des Christie les mieux notés, court, avec un seul enquêteur et peu de suspects. Tu as mis 14 à Ils étaient dix ; celui-ci est souvent préféré par ceux qui aiment les fins à retournement de Thilliez.
 
 ## Séries
 
