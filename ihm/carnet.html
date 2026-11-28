@@ -80,6 +80,12 @@ form.add{background:var(--surface);border:1px solid var(--line);border-radius:12
 form.add .full{grid-column:1/-1}
 form.add h3{margin:0;font-family:var(--display);font-size:1rem;grid-column:1/-1}
 @media (max-width:520px){form.add{grid-template-columns:1fr}}
+.tracker{display:flex;flex-direction:column;gap:8px;background:var(--accent-soft);border-radius:10px;padding:10px 12px}
+.ep{display:flex;gap:10px;align-items:center;font-size:1rem;cursor:pointer;color:var(--fg);font-weight:500}
+.ep input{width:22px;height:22px;accent-color:var(--accent);flex:none}
+.ep strong{font-family:var(--mono);font-weight:500}
+.tracker .row input[type=url]{flex:1 1 220px}
+.btn.small{padding:5px 10px;font-size:.8rem}
 .empty{color:var(--muted);text-align:center;padding:28px 12px;border:1px dashed var(--line);border-radius:12px}
 details.hist>summary{cursor:pointer;color:var(--muted);font-weight:600;font-size:.85rem;padding:6px 0}
 details.hist[open]>summary{margin-bottom:10px}
@@ -183,6 +189,61 @@ function noteEditor(item, coll){
     el("div",{class:"row"}, save, ok));
 }
 
+function epLabel(p){ return p.s+"x"+String(p.e).padStart(2,"0"); }
+function nextEp(r){
+  const p = r.progress || {s:1,e:0}, se = r.seasons || [];
+  if (p.e < (se[p.s-1]||0)) return {s:p.s, e:p.e+1};
+  if (p.s < se.length) return {s:p.s+1, e:1};
+  return null;
+}
+function prevEp(r){
+  const p = r.progress, se = r.seasons || [];
+  if (!p || (p.s===1 && p.e===0)) return null;
+  if (p.e > 1) return {s:p.s, e:p.e-1};
+  if (p.e === 1 && p.s === 1) return {s:1, e:0};
+  return {s:p.s-1, e:se[p.s-2]||1};
+}
+function siteName(u){ return /livraddict/i.test(u) ? "Livraddict" : /seriebox/i.test(u) ? "Seriebox" : "le site"; }
+function trackerBlock(r){
+  const kids = [];
+  if (Array.isArray(r.seasons) && r.seasons.length){
+    const nx = nextEp(r), total = r.seasons.reduce((a,b)=>a+b,0);
+    const p = r.progress || {s:1,e:0};
+    const seen = r.seasons.slice(0,p.s-1).reduce((a,b)=>a+b,0) + p.e;
+    const id = "ep-"+r.id;
+    if (nx){
+      const cb = el("input",{type:"checkbox",id,disabled:readOnly,onchange:()=>{
+        cb.disabled = true;
+        const upd = {progress:nx, updatedAt:now(), integre:false};
+        if (!nextEp(Object.assign({}, r, {progress:nx}))) upd.status = "fini";
+        else if (r.status !== "en_cours") upd.status = "en_cours";
+        write("recos/"+r.id, () => db.doc("recos/"+r.id).update(upd));
+      }});
+      kids.push(el("label",{class:"ep",for:id}, cb, el("span",null,"Prochain épisode : ", el("strong",null,epLabel(nx)))));
+    } else kids.push(el("div",{class:"ep"},"Série terminée"));
+    const pv = prevEp(r);
+    kids.push(el("div",{class:"row"},
+      el("span",{class:"scale"}, (p.e ? "Dernier vu : "+epLabel(p)+" · " : "")+seen+" / "+total+" épisodes"),
+      pv ? el("button",{type:"button",class:"btn ghost small",disabled:readOnly,onclick:()=>write("recos/"+r.id, () => db.doc("recos/"+r.id).update({progress:pv, updatedAt:now()}))},"Annuler le dernier") : null));
+  }
+  const href = safeHref(r.link);
+  if (href || open.has("l"+r.id)){
+    kids.push(el("div",{class:"row"},
+      href ? el("a",{class:"yt-link",href,target:"_blank",rel:"noopener"},"Mettre à jour sur "+siteName(href)+" ↗") : null,
+      el("button",{type:"button",class:"btn ghost small",onclick:()=>{open.has("l"+r.id)?open.delete("l"+r.id):open.add("l"+r.id); render();}}, open.has("l"+r.id) ? "Fermer" : "Changer le lien")));
+    if (open.has("l"+r.id)){
+      const inp = el("input",{type:"url",id:"lnk-"+r.id,placeholder:"https://www.seriebox.com/… ou https://www.livraddict.com/…",value:r.link||"",disabled:readOnly});
+      kids.push(el("div",{class:"row"}, inp, el("button",{type:"button",class:"btn",disabled:readOnly,onclick:()=>{
+        const v = inp.value.trim();
+        if (v && !v.startsWith("https://")){ showErr("Colle un lien qui commence par https://"); return; }
+        open.delete("l"+r.id);
+        write("recos/"+r.id, () => db.doc("recos/"+r.id).update({link:v||null, updatedAt:now()}));
+      }},"Enregistrer le lien")));
+    }
+  }
+  return kids.length ? el("div",{class:"tracker"}, kids) : null;
+}
+
 function recoCard(r){
   const done = DONE_RECO.has(r.status);
   const showDetail = NEEDS_NOTE.has(r.status) || open.has("r"+r.id);
@@ -195,6 +256,7 @@ function recoCard(r){
     el("div",{class:"meta"},
       r.source ? el("span",{class:"tag"+(/kindle/i.test(r.source)?" kindle":"")}, r.source) : null,
       r.integre ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null),
+    trackerBlock(r),
     chips(RECO_STATUS, r.status || null, v => {
       if (v && NEEDS_NOTE.has(v)) open.add("r"+r.id);
       write("recos/"+r.id, () => db.doc("recos/"+r.id).update({status:v, updatedAt:now(), integre:false}));
