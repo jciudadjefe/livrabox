@@ -58,6 +58,9 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 
 ## Ce que je n'aime pas
 
+- **Les livres avec trop de personnages** : j'ai mis 16 au *Sang des innocents* (S. A. Cosby, fini fin novembre 2026, book club « USA »). Je l'ai bien aimé, mais il y avait beaucoup trop de personnages et j'étais perdu sur qui était qui. Éviter les romans chorals ou à très grande distribution.
+- **Silo** (Hugh Howey) : abandonné (novembre 2026).
+
 - **La SF classique, lente ou contemplative** : *1984* 10, *Fondation* 14, *Histoires de moine et de robot* 12, *Des milliards de tapis de cheveux* 12. Mes notes de SF chutent dès qu'il n'y a pas de tension.
 - **La fantasy poétique ou onirique** : *L'Océan au bout du chemin* (Gaiman) 11, *La Maison au milieu de la mer céruléenne* 13.
 - **Les films d'auteur esthétisants ou provocants** : *Only God Forgives* 9, *Spring Breakers* 8, *The Substance* 8, *L'Échelle de Jacob* 8.
@@ -93,5 +96,5 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 
 ## En cours
 
+- *Atomka* (Thilliez) me tente pour la suite.
 - *Dark* : énième revisionnage, épisode 1x06 vu fin novembre 2026.
-- *Le Sang des innocents* (lecture en cours fin novembre 2026, choisi pour le thème « USA » du book club, note pressentie 16).

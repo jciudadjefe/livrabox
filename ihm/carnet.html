@@ -258,6 +258,7 @@ function recoCard(r){
     r.why ? el("p",{class:"why"}, r.why) : null,
     el("div",{class:"meta"},
       r.source ? el("span",{class:"tag"+(/kindle/i.test(r.source)?" kindle":"")}, r.source) : null,
+      (safeHref(r.shop) && !DONE_RECO.has(r.status)) ? el("a",{class:"yt-link",href:safeHref(r.shop),target:"_blank",rel:"noopener"}, "Kindle" + (r.price != null ? " : " + String(r.price).replace(".",",") + " €" + (r.priceDate ? " (relevé le " + new Date(r.priceDate).toLocaleDateString("fr-FR",{day:"numeric",month:"short"}) + ")" : "") : " : voir le prix") + " ↗") : null,
       r.integre ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null),
     trackerBlock(r),
     chips(RECO_STATUS, r.status || null, v => {
