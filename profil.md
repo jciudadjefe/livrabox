@@ -37,6 +37,7 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 - **Réalisateurs favoris** : **Christopher Nolan** (*Interstellar*, *Inception*, *Memento*, *Le Prestige*), **David Fincher** (*Seven*, *Fight Club*, *Gone Girl*, *The Game*), **Denis Villeneuve** (*Prisoners*, *Premier contact*), **Tarantino** (*Pulp Fiction*, *Reservoir Dogs*).
 - **Films d'émotion** : *La Vie est belle*, *Hatchi*, *Whiplash*, *La La Land*, *L'Odyssée de Pi*.
 - **Origines** : surtout des films américains, mais mes meilleures moyennes vont aux films allemands (15,9, avec *La Vague*, *Who Am I*, *La Vie des autres*). J'apprécie aussi le cinéma coréen (*Parasite*, *Okja*).
+- **Vu via le carnet** : *Everything Everywhere All at Once* fini (novembre 2026, pas encore noté).
 
 ### YouTube
 Mes chaînes préférées (liste donnée le 28/11/2026) : Aliens, Bazar du Grenier, Joueur du Grenier (JDG), OK Charlotte, Benoît Le Corre, Depielo et Depielo+, Dryv, Eric Flag, Feldup, Fouloscopie, Fabien Olicard, Revues du Monde, Obscuria, Vzion, Sylvinq.
@@ -62,7 +63,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Silo** (Hugh Howey) : abandonné (novembre 2026).
 - **Les suites sans le tome 1** : ne jamais me recommander un tome 2 ou plus si je n'ai pas lu le premier (remarque du 28/11/2026 sur *Il était deux fois*, tome 2 de la série Caleb Traskman de Thilliez). Recommander le tome 1 à la place.
 
-- **La SF classique, lente ou contemplative** : *1984* 10, *Fondation* 14, *Histoires de moine et de robot* 12, *Des milliards de tapis de cheveux* 12. Mes notes de SF chutent dès qu'il n'y a pas de tension.
+- **La SF classique, lente ou contemplative** : *1984* 10, *Fondation* 14, *Histoires de moine et de robot* 12, *Des milliards de tapis de cheveux* 12. Mes notes de SF chutent dès qu'il n'y a pas de tension. *L'Espace d'un an* (Becky Chambers, Les Voyageurs tome 1) abandonné (carnet, novembre 2026) : la SF « cosy » sans enjeu fort ne me retient pas non plus.
 - **La fantasy poétique ou onirique** : *L'Océan au bout du chemin* (Gaiman) 11, *La Maison au milieu de la mer céruléenne* 13.
 - **Les films d'auteur esthétisants ou provocants** : *Only God Forgives* 9, *Spring Breakers* 8, *The Substance* 8, *L'Échelle de Jacob* 8.
 - **Les parodies et les comédies lourdes** : *Spartatouille* 8, *Big Movie* 8, *Bachelorette* 6, *Les Bronzés 3* 9. Les comédies horrifiques et policières sont mes genres de films les moins bien notés.
