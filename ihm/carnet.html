@@ -147,6 +147,7 @@ const AVIS = [["aime","J'ai aimé","good"],["bof","Bof"],["pas_aime","Pas aimé"
 const NEEDS_NOTE = new Set(["fini","abandonne","deja"]);
 const DONE_RECO = new Set(["fini","abandonne","pas_pour_moi","deja"]);
 const DONE_YT = new Set(["vu","pas_fini","skippe"]);
+const HIDDEN_YT = new Set(["supprime","expire"]); // gardées en base pour ne jamais être reproposées
 const CH_STATUS = [["a_voir","À découvrir"],["adoptee","Je m'abonne","good"],["bof","Bof"],["pas_pour_moi","Pas pour moi","bad"]];
 const DONE_CH = new Set(["adoptee","bof","pas_pour_moi"]);
 const ACHAT_STATUS = [["achete","Acheté","good"],["plus_tard","Plus tard"],["pas_interesse","Pas intéressé","bad"]];
@@ -453,7 +454,7 @@ function ytCard(v){
     el("div",{class:"row"},
       open.has("y"+v.id) ? null : el("button",{type:"button",class:"btn ghost",onclick:()=>{open.add("y"+v.id); render();}},"Commenter"),
       confirmDel
-        ? [el("button",{type:"button",class:"btn danger",disabled:readOnly,onclick:()=>{open.delete("del"+v.id); write("youtube/"+v.id, () => db.doc("youtube/"+v.id).delete());}},"Oui, supprimer"),
+        ? [el("button",{type:"button",class:"btn danger",disabled:readOnly,onclick:()=>{open.delete("del"+v.id); write("youtube/"+v.id, () => db.doc("youtube/"+v.id).update({status:"supprime", updatedAt:now(), integre:false}));}},"Oui, supprimer"),
            el("button",{type:"button",class:"btn ghost",onclick:()=>{open.delete("del"+v.id); render();}},"Annuler")]
         : el("button",{type:"button",class:"btn ghost",disabled:readOnly,onclick:()=>{open.add("del"+v.id); render();}},"Supprimer")));
 }
@@ -533,7 +534,7 @@ function render(){
   if (act){ const nv = act.parentElement; if (act.offsetLeft + act.offsetWidth > nv.scrollLeft + nv.clientWidth || act.offsetLeft < nv.scrollLeft) nv.scrollLeft = act.offsetLeft - 8; }
   for (const [k,kind] of Object.entries(KINDS)) document.getElementById("n-"+k).textContent = Math.min(kind === "livre" ? BOOKS_SHOWN : 1e9, recos.filter(r => r.kind === kind && isActive(r)).length);
   document.getElementById("n-achats").textContent = achats.filter(a => !DONE_ACHAT.has(a.status) && !(a.until && new Date(a.until+"T23:59:00") < new Date())).length;
-  document.getElementById("n-youtube").textContent = videos.filter(v => !DONE_YT.has(v.status)).length + chaines.filter(c => !DONE_CH.has(c.status)).length;
+  document.getElementById("n-youtube").textContent = videos.filter(v => !DONE_YT.has(v.status) && !HIDDEN_YT.has(v.status)).length + chaines.filter(c => !DONE_CH.has(c.status)).length;
 
   const kids = [];
   if (tried && !db){ kids.push(el("div",{class:"notice warn"},"La page ne peut pas se connecter à son stockage ici. Ouvre-le depuis claude.ai en étant connecté.")); }
@@ -542,7 +543,7 @@ function render(){
 
   if (t === "youtube"){
     if (loaded.youtube){
-      const sorted = [...videos].sort((a,b) => (a.priorite||2)-(b.priorite||2) || (b.publishedAt||b.addedAt||"").localeCompare(a.publishedAt||a.addedAt||""));
+      const sorted = videos.filter(v => !HIDDEN_YT.has(v.status)).sort((a,b) => (a.priorite||2)-(b.priorite||2) || (b.publishedAt||b.addedAt||"").localeCompare(a.publishedAt||a.addedAt||""));
       kids.push(...section(sorted, ytCard, v => DONE_YT.has(v.status),
         "Aucune vidéo à regarder. Chaque soir, Claude ajoute ici des vidéos de chaînes que tu ne suis pas, choisies d'après tes goûts.", "Vidéos déjà traitées"));
       if (false && chaines.length){
