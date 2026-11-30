@@ -33,6 +33,7 @@ CHAINES = {
 # Chaînes qu'il ne suit pas, d'où viennent les recos. Nom -> (id, genre).
 # Retours du 28/11/2026 : Micode et M. Bobine adoptées (donc retirées d'ici), Nota Bene rejetée,
 # Mamytwink, Poisson Fécond, ScienceEtonnante, Hygiène Mentale et Fossoyeur de Films jugées bof.
+# 30/11/2026 : AstronoGeek retirée (3 vidéos supprimées par Jérémy le 29/11).
 DECOUVERTES = {
     "Underscore_": ("UCWedHS9qKebauVIK2J7383g", "tech et hacking"),
     "cocadmin": ("UCVRJ6D343dX-x730MRP8tNw", "tech et hacking"),
@@ -45,7 +46,6 @@ DECOUVERTES = {
     "Captain Popcorn": ("UCZeyUZmGAyRLDfM2ir3q-OQ", "cinéma, analyses"),
     "Pierre Croce": ("UCC_r3spMB5i5QKgtdNVO0OQ", "cinéma, humour"),
     "Le Monde à L'envers": ("UC_Gd0Qm1c0L8q9NpL0MYNOQ", "vulgarisation insolite"),
-    "AstronoGeek": ("UC5X4e8ScZI2AFd_vkjSoyoQ", "espace et mystères"),
     "Monsieur Phi": ("UCqA8H22FwgBVcF3GJpp0MQw", "philo et paradoxes"),
     "Linguisticae": ("UCofQxJWd4qkqc7ZgaLkZfcw", "vulgarisation, langues"),
 }

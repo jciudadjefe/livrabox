@@ -53,7 +53,7 @@ Chaînes suggérées et testées (carnet, 28/11/2026) :
 - **Pas pour moi** : Nota Bene (l'histoire racontée façon Nota Bene ne prend pas, contrairement aux Revues du Monde).
 - À retenir : avoir déjà une chaîne proche dans mes abonnements ne suffit pas, je suis sélectif. Les analyses de films et la tech accrochent mieux que les chaînes histoire ou science « classiques ».
 
-Vidéos retirées par moi (29/11/2026), à ne plus proposer : Underscore_ « "Moi, les images IA, je les repère de loin" », AstronoGeek « L'histoire pathétique des espions allemands durant la guerre » et « Elle manque de tuer tout l'hôpital ».
+Vidéos retirées par moi (29/11/2026), à ne plus proposer : Underscore_ « "Moi, les images IA, je les repère de loin" », AstronoGeek « L'histoire pathétique des espions allemands durant la guerre » et « Elle manque de tuer tout l'hôpital ». Trois rejets sur AstronoGeek : chaîne retirée des candidates.
 
 Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épisode de jeu de rôle *Cyberpunk* de Bazar du Grenier (les formats JDR ne m'accrochent pas forcément).
 
@@ -103,5 +103,6 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 
 ## En cours
 
+- *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : en cours (carnet, 29/11/2026).
 - *Atomka* (Thilliez) me tente pour la suite.
 - *Dark* : énième revisionnage, épisode 1x06 vu fin novembre 2026.
