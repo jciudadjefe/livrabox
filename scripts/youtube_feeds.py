@@ -34,8 +34,9 @@ CHAINES = {
 # Retours du 28/11/2026 : Micode et M. Bobine adoptées (donc retirées d'ici), Nota Bene rejetée,
 # Mamytwink, Poisson Fécond, ScienceEtonnante, Hygiène Mentale et Fossoyeur de Films jugées bof.
 # 30/11/2026 : AstronoGeek retirée (3 vidéos supprimées par Jérémy le 29/11).
+# 01/12/2026 : Underscore_ retirée (3 vidéos supprimées), Le Monde à L'envers retirée (mauvais ID, chaîne morte).
+#              Ajout de Le Dessous des Cartes (géopolitique) et Balade Mentale (étrange, vulgarisation).
 DECOUVERTES = {
-    "Underscore_": ("UCWedHS9qKebauVIK2J7383g", "tech et hacking"),
     "cocadmin": ("UCVRJ6D343dX-x730MRP8tNw", "tech et hacking"),
     "Defakator": ("UCz8d9aIgjFatVW1IaCOmQRQ", "enquêtes et arnaques"),
     "Gaspard G": ("UCI-8QMy9n3I5Pv6mTmXoAXA", "reportage immersif"),
@@ -45,7 +46,8 @@ DECOUVERTES = {
     "Durendal": ("UCcliHNE38fJ4n4gYYB0TCQw", "cinéma, analyses"),
     "Captain Popcorn": ("UCZeyUZmGAyRLDfM2ir3q-OQ", "cinéma, analyses"),
     "Pierre Croce": ("UCC_r3spMB5i5QKgtdNVO0OQ", "cinéma, humour"),
-    "Le Monde à L'envers": ("UC_Gd0Qm1c0L8q9NpL0MYNOQ", "vulgarisation insolite"),
+    "Le Dessous des Cartes": ("UCHGMBrXUzClgjEzBMei-Jdw", "géopolitique et espionnage"),
+    "Balade Mentale": ("UCS_7tplUgzJG4DhA16re5Yg", "mystères et vulgarisation"),
     "Monsieur Phi": ("UCqA8H22FwgBVcF3GJpp0MQw", "philo et paradoxes"),
     "Linguisticae": ("UCofQxJWd4qkqc7ZgaLkZfcw", "vulgarisation, langues"),
 }

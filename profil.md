@@ -55,6 +55,8 @@ Chaînes suggérées et testées (carnet, 28/11/2026) :
 
 Vidéos retirées par moi (29/11/2026), à ne plus proposer : Underscore_ « "Moi, les images IA, je les repère de loin" », AstronoGeek « L'histoire pathétique des espions allemands durant la guerre » et « Elle manque de tuer tout l'hôpital ». Trois rejets sur AstronoGeek : chaîne retirée des candidates.
 
+Vidéos retirées par moi (30/11-01/12/2026) : Underscore_ « Cette limite physique va faire tomber Nvidia » et « Polymarket : il traque les parieurs qui ne perdent jamais », cocadmin « Combien d'utilisateurs peuvent tenir sur un serveur à 5€ », Linguisticae « Les mots fantômes de la langue française ». Trois rejets sur Underscore_ : chaîne retirée des candidates. La tech d'actualité ou d'admin système ne m'accroche pas : côté tech, c'est le format enquête à la Micode qui marche. La vulgarisation linguistique non plus.
+
 Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épisode de jeu de rôle *Cyberpunk* de Bazar du Grenier (les formats JDR ne m'accrochent pas forcément).
 
 **Recos YouTube** : je ne veux pas qu'on me propose les vidéos de mes abonnements, je les vois déjà. Je veux des vidéos de chaînes que je ne suis pas, choisies d'après mes goûts.
