@@ -37,7 +37,6 @@ CHAINES = {
 # 01/12/2026 : Underscore_ retirée (3 vidéos supprimées), Le Monde à L'envers retirée (mauvais ID, chaîne morte).
 #              Ajout de Le Dessous des Cartes (géopolitique) et Balade Mentale (étrange, vulgarisation).
 DECOUVERTES = {
-    "cocadmin": ("UCVRJ6D343dX-x730MRP8tNw", "tech et hacking"),
     "Defakator": ("UCz8d9aIgjFatVW1IaCOmQRQ", "enquêtes et arnaques"),
     "Gaspard G": ("UCI-8QMy9n3I5Pv6mTmXoAXA", "reportage immersif"),
     "Charles Villa": ("UCjfPQ8Zo9NhrBa0tinsSUrQ", "reportage immersif"),
@@ -49,7 +48,6 @@ DECOUVERTES = {
     "Le Dessous des Cartes": ("UCHGMBrXUzClgjEzBMei-Jdw", "géopolitique et espionnage"),
     "Balade Mentale": ("UCS_7tplUgzJG4DhA16re5Yg", "mystères et vulgarisation"),
     "Monsieur Phi": ("UCqA8H22FwgBVcF3GJpp0MQw", "philo et paradoxes"),
-    "Linguisticae": ("UCofQxJWd4qkqc7ZgaLkZfcw", "vulgarisation, langues"),
 }
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
 
