@@ -120,7 +120,6 @@ details.hist[open]>summary{margin-bottom:10px}
       <a href="#livres" data-tab="livres" style="--k:var(--livre)">Livres <span class="n" id="n-livres">0</span></a>
       <a href="#series" data-tab="series" style="--k:var(--serie)">Séries <span class="n" id="n-series">0</span></a>
       <a href="#films" data-tab="films" style="--k:var(--film)">Films <span class="n" id="n-films">0</span></a>
-      <a href="#achats" data-tab="achats" style="--k:var(--warn)">Achats <span class="n" id="n-achats">0</span></a>
     </nav>
   </div>
 </header>
@@ -177,7 +176,7 @@ function el(tag, attrs, ...kids){
   for (const k of kids.flat()) if (k != null && k !== false) e.append(k.nodeType ? k : document.createTextNode(String(k)));
   return e;
 }
-function tab(){ const h = location.hash.slice(1); return ["youtube","livres","series","films","achats"].includes(h) ? h : "youtube"; }
+function tab(){ const h = location.hash.slice(1); return ["youtube","livres","series","films"].includes(h) ? h : "youtube"; }
 function now(){ return new Date().toISOString(); }
 
 function parseMd(text){
@@ -533,7 +532,6 @@ function render(){
   const act = document.querySelector('#tabs a[aria-current="page"]');
   if (act){ const nv = act.parentElement; if (act.offsetLeft + act.offsetWidth > nv.scrollLeft + nv.clientWidth || act.offsetLeft < nv.scrollLeft) nv.scrollLeft = act.offsetLeft - 8; }
   for (const [k,kind] of Object.entries(KINDS)) document.getElementById("n-"+k).textContent = Math.min(kind === "livre" ? BOOKS_SHOWN : 1e9, recos.filter(r => r.kind === kind && isActive(r)).length);
-  document.getElementById("n-achats").textContent = achats.filter(a => !DONE_ACHAT.has(a.status) && !(a.until && new Date(a.until+"T23:59:00") < new Date())).length;
   document.getElementById("n-youtube").textContent = videos.filter(v => !DONE_YT.has(v.status) && !HIDDEN_YT.has(v.status)).length + chaines.filter(c => !DONE_CH.has(c.status)).length;
 
   const kids = [];
@@ -639,7 +637,7 @@ render();
   try { db = window.claude ? await window.claude.use("db") : null; } catch(e){ db = null; }
   tried = true;
   if (!db){ loaded.recos = loaded.youtube = loaded.chaines = loaded.achats = true; render(); return; }
-  listen("recos","recos"); listen("youtube","youtube"); listen("chaines","chaines"); listen("achats","achats");
+  listen("recos","recos"); listen("youtube","youtube"); listen("chaines","chaines");
   loadMd();
 })();
 })();
