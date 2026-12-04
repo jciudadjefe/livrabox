@@ -36,6 +36,8 @@ CHAINES = {
 # 30/11/2026 : AstronoGeek retirée (3 vidéos supprimées par Jérémy le 29/11).
 # 01/12/2026 : Underscore_ retirée (3 vidéos supprimées), Le Monde à L'envers retirée (mauvais ID, chaîne morte).
 #              Ajout de Le Dessous des Cartes (géopolitique) et Balade Mentale (étrange, vulgarisation).
+# 04/12/2026 : peu de vidéos longues récentes chez les candidates, ajout de Doc Seven, Victoria Charlton,
+#              Le Grand JD, Max Bird, Le monde en cartes, Scilabus et ARTE.
 DECOUVERTES = {
     "Defakator": ("UCz8d9aIgjFatVW1IaCOmQRQ", "enquêtes et arnaques"),
     "Gaspard G": ("UCI-8QMy9n3I5Pv6mTmXoAXA", "reportage immersif"),
@@ -48,6 +50,13 @@ DECOUVERTES = {
     "Le Dessous des Cartes": ("UCHGMBrXUzClgjEzBMei-Jdw", "géopolitique et espionnage"),
     "Balade Mentale": ("UCS_7tplUgzJG4DhA16re5Yg", "mystères et vulgarisation"),
     "Monsieur Phi": ("UCqA8H22FwgBVcF3GJpp0MQw", "philo et paradoxes"),
+    "Doc Seven": ("UC5Twj1Axp_-9HLsZ5o_cEQQ", "mystères et curiosités"),
+    "Victoria Charlton": ("UCI4z28P09JTbIfhZ-aRFYfg", "true crime"),
+    "Le Grand JD": ("UCzjd9v6DMprAAvOBB4sxBPA", "reportage immersif"),
+    "Max Bird": ("UC-4WUubuVGowG_R7gdgesPA", "mystères et vulgarisation"),
+    "Le monde en cartes": ("UCYA_ElxMgkJlvcKa4SM0dOg", "géopolitique et espionnage"),
+    "Scilabus": ("UCeR8BYZS7IHYjk_9Mh5JgkA", "psychologie et vulgarisation"),
+    "ARTE": ("UCwI-JbGNsojunnHbFAc0M4Q", "reportages et documentaires"),
 }
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
 
