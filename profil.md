@@ -59,6 +59,12 @@ Vidéos retirées par moi (30/11-01/12/2026) : Underscore_ « Cette limite physi
 
 Vidéo retirée par moi (01-02/12/2026) : Le Dessous des Cartes « Estonie - Russie : pourquoi Tallinn ferme ses frontières ». La géopolitique d'actualité au format leçon ARTE ne m'attire pas forcément (premier rejet sur cette chaîne). Chaînes cocadmin et Linguisticae retirées des candidates (formats déjà rejetés).
 
+**Pas de politique ni de géopolitique** (04/12/2026) : ni actu politique, ni interviews politiques, ni chaînes de géopolitique en cartes. Retirées par moi : Le Dessous des Cartes (Poutine et la zone grise, Russie - Ukraine), Le monde en cartes (MBS, région qui se vide), Doc Seven « À qui appartient vraiment l'océan », Gaspard G (Villepin), ARTE Tracks « milliardaires de la tech ». Côté espionnage, c'est le récit à la Vzion qui m'intéresse, pas la géopolitique d'actualité.
+
+**Chaînes que je regardais par le passé** (ce ne sont pas des découvertes, ne pas me les proposer) : Doc Seven, Balade Mentale, AstronoGeek. Max Bird : je ne connaissais pas.
+
+Autres vidéos retirées par moi le 04/12/2026 (lot du vendredi) : Victoria Charlton « TALHOTBLOND » et « John List », Le Grand JD « Un hackeur me montre des dingueries » et « 3 jours enfermé dans un lieu hanté », Max Bird « Les 8 plus grands mystères non résolus de la science », Scilabus « Les réflexes anti-manipulation », Pierre Croce « Une journée à 5 000 € à Marrakech », et toutes les vidéos Balade Mentale et Doc Seven. Restent à voir : Victoria Charlton (Marc Verville), Max Bird (coloniser l'espace), Doc Seven (endroits au mauvais endroit), Pierre Croce (battle des profs), ARTE 42 (le meurtre parfait).
+
 Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épisode de jeu de rôle *Cyberpunk* de Bazar du Grenier (les formats JDR ne m'accrochent pas forcément).
 
 **Recos YouTube** : je ne veux pas qu'on me propose les vidéos de mes abonnements, je les vois déjà. Je veux des vidéos de chaînes que je ne suis pas, choisies d'après mes goûts.

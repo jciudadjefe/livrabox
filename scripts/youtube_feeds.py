@@ -38,23 +38,17 @@ CHAINES = {
 #              Ajout de Le Dessous des Cartes (géopolitique) et Balade Mentale (étrange, vulgarisation).
 # 04/12/2026 : peu de vidéos longues récentes chez les candidates, ajout de Doc Seven, Victoria Charlton,
 #              Le Grand JD, Max Bird, Le monde en cartes, Scilabus et ARTE.
+#              Même soir, retour de Jérémy : pas de politique ni de géopolitique (retrait de Mister Geopolitix,
+#              Thinkerview, Gaspard G, Le Dessous des Cartes, Le monde en cartes) ; Doc Seven et Balade Mentale
+#              déjà connues ; Victoria Charlton et Le Grand JD retirées (2 vidéos supprimées chacune).
 DECOUVERTES = {
     "Defakator": ("UCz8d9aIgjFatVW1IaCOmQRQ", "enquêtes et arnaques"),
-    "Gaspard G": ("UCI-8QMy9n3I5Pv6mTmXoAXA", "reportage immersif"),
     "Charles Villa": ("UCjfPQ8Zo9NhrBa0tinsSUrQ", "reportage immersif"),
-    "Mister Geopolitix": ("UCX9lsdsTKfTi1eqoyL-RS-Q", "géopolitique et espionnage"),
-    "Thinkerview": ("UCQgWpmt02UtJkyO32HGUASQ", "interviews longues"),
     "Durendal": ("UCcliHNE38fJ4n4gYYB0TCQw", "cinéma, analyses"),
     "Captain Popcorn": ("UCZeyUZmGAyRLDfM2ir3q-OQ", "cinéma, analyses"),
     "Pierre Croce": ("UCC_r3spMB5i5QKgtdNVO0OQ", "cinéma, humour"),
-    "Le Dessous des Cartes": ("UCHGMBrXUzClgjEzBMei-Jdw", "géopolitique et espionnage"),
-    "Balade Mentale": ("UCS_7tplUgzJG4DhA16re5Yg", "mystères et vulgarisation"),
     "Monsieur Phi": ("UCqA8H22FwgBVcF3GJpp0MQw", "philo et paradoxes"),
-    "Doc Seven": ("UC5Twj1Axp_-9HLsZ5o_cEQQ", "mystères et curiosités"),
-    "Victoria Charlton": ("UCI4z28P09JTbIfhZ-aRFYfg", "true crime"),
-    "Le Grand JD": ("UCzjd9v6DMprAAvOBB4sxBPA", "reportage immersif"),
     "Max Bird": ("UC-4WUubuVGowG_R7gdgesPA", "mystères et vulgarisation"),
-    "Le monde en cartes": ("UCYA_ElxMgkJlvcKa4SM0dOg", "géopolitique et espionnage"),
     "Scilabus": ("UCeR8BYZS7IHYjk_9Mh5JgkA", "psychologie et vulgarisation"),
     "ARTE": ("UCwI-JbGNsojunnHbFAc0M4Q", "reportages et documentaires"),
 }
