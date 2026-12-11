@@ -51,6 +51,21 @@ DECOUVERTES = {
     "Max Bird": ("UC-4WUubuVGowG_R7gdgesPA", "mystères et vulgarisation"),
     "Scilabus": ("UCeR8BYZS7IHYjk_9Mh5JgkA", "psychologie et vulgarisation"),
     "ARTE": ("UCwI-JbGNsojunnHbFAc0M4Q", "reportages et documentaires"),
+    # 11/12/2026 : candidates trop maigres en vidéos longues récentes, ajout de chaînes trouvées par recherche YouTube.
+    "Ælyn": ("UCVLwqB_2VR2-khCqmV2NByQ", "mystères d'Internet"),
+    "Conte Fécond": ("UCLkfFkC0ALEmRdzYV6UQUag", "mystères d'Internet"),
+    "Qin Hui": ("UCUuh7O6Cnp1lBgfYkD_SzCQ", "tech et immersion"),
+    "L'envers du décode": ("UCrgBTSEQo13M5P7O9Rf7-oQ", "tech, vulgarisation"),
+    "Fracture": ("UCHiOLb3zU6m3dCavx-0Zgyw", "espionnage, témoignages"),
+    "Le Réseau": ("UC3s2TAc90Gyy3-ICd8EPiYw", "espionnage, récits"),
+    "Les Coulisses soviétiques": ("UCGn2AjaxI1Psq37OtiuQidw", "espionnage, récits"),
+    "Immersion": ("UC-0wSz-p4M32k0zH4llzp8A", "reportage immersif"),
+    "Guibar": ("UC3XwDBO3dzyuPlTvRB-cGVg", "reportage immersif"),
+    "Tibi Jones": ("UCSDx1E2Z9eDv0pEgW4_yubA", "reportage immersif"),
+    "Léonard": ("UCWfxFVx8PSo6PejtcOR_69g", "reportage immersif"),
+    "Le Règlement": ("UCcqe1EHmdaLVBwfqk5OtmXw", "jeu vidéo, documentaires"),
+    "Conkerax": ("UCnyXbcCPqBOf_qXjyNF7dlg", "jeu vidéo, documentaires"),
+    "Le Sous-Texte": ("UCAQbSQt1oEoEvC3508HgqIw", "cinéma et séries, analyses"),
 }
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
 

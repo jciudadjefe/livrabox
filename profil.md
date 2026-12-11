@@ -115,4 +115,4 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 
 - *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : en cours (carnet, 29/11/2026).
 - *Atomka* (Thilliez) me tente pour la suite.
-- *Dark* : énième revisionnage, épisode 1x06 vu fin novembre 2026.
+- *Dark* : énième revisionnage, épisode 1x09 vu (carnet, 07/12/2026).
