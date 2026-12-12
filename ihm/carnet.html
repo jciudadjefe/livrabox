@@ -496,6 +496,7 @@ function ytCard(v){
     (v.publishedAt || v.views != null) ? el("div",{class:"facts"},
       v.publishedAt ? el("span",{class:"facts-txt"}, "📅 " + new Date(v.publishedAt).toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"}) + " (" + ago(v.publishedAt) + ")") : null,
       v.views != null ? el("span",{class:"views",title:fmtN(v.views)+" vues"+(v.statsDate?" au "+frDate(v.statsDate):"")}, "👁️ " + fmtViews(v.views)) : null) : null,
+    recoLine(v.why ? parseWhy(v.why).reco : null),
     v.why ? whyList(parseWhy(v.why).lines) : null,
     el("div",{class:"meta"},
       v.priorite ? el("span",{class:"tag"+(v.priorite===1?" kindle":"")}, v.priorite===1 ? "À regarder en premier" : v.priorite===2 ? "Priorité normale" : "Si tu as le temps") : null,
