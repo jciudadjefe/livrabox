@@ -1089,6 +1089,31 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 
 ## Séries
 
+### Outreau, un cauchemar français
+- id : s-outreau
+- par : Série documentaire Netflix
+- genre : True crime
+- source : En cours
+- lot : 2026-12-12
+- ordre : 0
+- saisons : 4
+- plateformes : Netflix
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 4
+- pourquoi : En cours avec ta chérie : 2 épisodes vus sur 4.
+
+### Loups Garous (saison 3)
+- id : s-loups-garous
+- par : Canal+
+- genre : Jeu, divertissement
+- source : Ta liste d'envies
+- lot : 2026-12-12
+- ordre : 0
+- plateformes : Canal+
+- statut : en cours
+- pourquoi : Tu as mis 18 aux deux premières saisons. Tu attends de la regarder avec ta chérie.
+
 ### We Own This City
 - id : s-we-own-this-city
 - par : David Simon, minisérie HBO

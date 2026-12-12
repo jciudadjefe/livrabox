@@ -93,7 +93,8 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Revisionnages** : je revois souvent mes favoris. *Dark* 4 ou 5 fois, *Lastman* et *The Office* plusieurs fois.
 - **Visionnage** : je donne leur chance à beaucoup de séries mais j'abandonne vite (162 abandons). Un format court ou une fin écrite d'avance m'aide à aller au bout.
 - **YouTube** : je regarde pas mal de vidéos YouTube sur mon temps perso. Je note celles à voir dans le carnet (vu, skippé, pas fini, avis), qui sert à cerner mes goûts YouTube. Mes chaînes préférées sont listées dans « Ce que j'aime ».
-- **Plateformes** : fin novembre 2026, je n'ai que **Canal+** et **Amazon Prime Video**. Privilégier les films et séries dispo sur ces deux plateformes et indiquer clairement la dispo (sinon dire où c'est).
+- **Plateformes** : j'ai **Canal+** et **Amazon Prime Video**, et aussi accès à **Netflix** (on y regarde des séries avec ma chérie, décembre 2026). Privilégier Canal+ et Prime pour les recos et indiquer clairement la dispo (sinon dire où c'est).
+- **En couple** : certaines séries se regardent avec ma chérie (Loups Garous, Outreau) : je les garde pour quand on est tous les deux.
 - **Infos pratiques sur les recos** : je veux voir le nombre de pages d'un livre, la durée d'un film, et pour une série son statut (en cours ou terminée), le nombre de saisons, le nombre total d'épisodes et la durée d'un épisode.
 - **Recos de livres** (28/11/2026) : je veux une longue liste (50 livres affichés, classés du plus conseillé au moins conseillé), en piochant beaucoup dans ce que j'ai déjà acheté sur Kindle et dans mes envies Livraddict. La première sélection de 20 ne m'inspirait pas vraiment. *Les Secrets de la femme de ménage* : pas en ce moment, à reproposer fin février 2027.
 - **Recos de séries** (12/12/2026) : je voulais une longue liste de séries dispo sur Canal+, avec une note de recommandation sur 10 et classées de la plus à la moins conseillée. Je ne me souvenais plus avoir donné mes séries vues : l'export Seriebox du 28/11/2026 fait foi. Mon offre Canal+ donne accès à des séries HBO (The Pitt, The White Lotus) mais pas à tout HBO Max.
@@ -117,5 +118,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : en cours (carnet, 29/11/2026).
 - *Atomka* (Thilliez) me tente pour la suite.
 - *Les Revenants* (Canal+) : commencée le 12/12/2026, première de la liste des séries Canal+.
+- *Outreau, un cauchemar français* (Netflix, true crime) : en cours avec ma chérie, 2 épisodes vus sur 4 (12/12/2026).
+- *Loups Garous* saison 3 (Canal+) : très envie de la voir, mais j'attends de la regarder avec ma chérie (les saisons 1 et 2 notées 18).
 - *Dark* : énième revisionnage, épisode 1x09 vu (carnet, 07/12/2026).
 - YouTube : regarde la vidéo de Bazar du Grenier où ils jouent un Jedi (12/12/2026), alors que le JDR *Cyberpunk* de la même chaîne avait été skippé.
