@@ -45,14 +45,19 @@ main .wrap{padding-block:18px 48px;display:flex;flex-direction:column;gap:14px}
 .notice.warn{color:var(--warn);background:var(--warn-soft);border-style:solid;border-color:transparent}
 h2{font-family:var(--display);font-weight:500;font-size:1.05rem;margin:10px 0 0;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-size:.78rem}
 .list{display:flex;flex-direction:column;gap:10px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .card.done{opacity:.86}
 .top{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
 .ico{margin-right:6px;font-size:1.05em}
 .views{font-family:var(--mono);font-size:.82rem;color:var(--fg)}
 .title{font-family:var(--display);font-weight:700;font-size:1.08rem;line-height:1.25;margin:0;min-width:0;overflow-wrap:anywhere}
 .by{color:var(--muted);font-size:.88rem}
-.why{margin:0;font-size:.92rem}
+.why{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:.93rem}
+.why li{display:flex;gap:8px;align-items:baseline}.why li::before{content:"›";color:var(--muted);font-weight:700}
+.reco{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-weight:600}
+.reco b{font-family:var(--mono);font-size:1.15rem;font-weight:500}
+.meter{display:flex;gap:3px}.meter i{width:9px;height:8px;border-radius:2px;background:var(--line)}.meter i.on{background:var(--accent)}.meter i.half{background:linear-gradient(90deg,var(--accent) 50%,var(--line) 50%)}
+.imdb{font-size:.78rem;font-weight:700;padding:2px 8px;border-radius:6px;background:#F5C518;color:#111;white-space:nowrap}
 .meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .tag{font-size:.72rem;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
 .tag.kindle{background:var(--warn-soft);color:var(--warn)}
@@ -211,7 +216,7 @@ function mergeRecos(){
 }
 function saveDoc(coll, item, fields){
   if (coll === "recos" && item.inDb === false){
-    const doc = {}; for (const [k,v] of Object.entries(item)) if (k !== "id" && k !== "inDb" && v !== undefined) doc[k] = v;
+    const doc = {}; for (const [k,v] of Object.entries(item)) if (k !== "id" && k !== "inDb" && k[0] !== "_" && v !== undefined) doc[k] = v;
     return db.doc("recos/"+item.id).set(Object.assign(doc, fields));
   }
   return db.doc(coll+"/"+item.id).update(fields);
@@ -380,19 +385,23 @@ function ago(iso){
   const d = Math.round((Date.now() - new Date(iso)) / 864e5);
   return d < 1 ? "aujourd'hui" : d < 2 ? "hier" : d < 30 ? "il y a " + d + " j" : d < 365 ? "il y a " + Math.round(d/30) + " mois" : "il y a " + Math.round(d/365) + " an" + (d >= 730 ? "s" : "");
 }
-// Sur téléphone, ouvrir YouTube dans son appli plutôt que dans le navigateur.
-const UA = navigator.userAgent || "";
-const IS_ANDROID = /Android/i.test(UA), IS_IOS = /iPhone|iPad|iPod/i.test(UA) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-function ytAppHref(v){
-  const id = v.videoId || ytId(v.url || ""); if (!id) return null;
-  const web = "https://www.youtube.com/watch?v=" + id;
-  if (IS_ANDROID) return "intent://www.youtube.com/watch?v=" + id + "#Intent;scheme=https;package=com.google.android.youtube;S.browser_fallback_url=" + encodeURIComponent(web) + ";end";
-  if (IS_IOS) return "youtube://www.youtube.com/watch?v=" + id;
-  return null;
-}
 function fmtN(n){ return Number(n).toLocaleString("fr-FR"); }
+// « Note de reco : 8,5/10. … 8,0 sur IMDb. » -> note de reco, note IMDb et phrases restantes.
+function parseWhy(why){
+  let t = why || "", reco = null, imdb = null, m;
+  if ((m = t.match(/Note de reco\s*:\s*([\d.,]+)\s*\/\s*10\.?/i))){ reco = Number(m[1].replace(",",".")); t = t.replace(m[0], ""); }
+  if ((m = t.match(/([\d.,]+)\s*sur IMDb(,[^.]*)?\.?/i))){ imdb = m[1]; t = t.replace(m[0], ""); }
+  const lines = t.split(/(?<=[.!?])\s+/).map(x => x.trim()).filter(x => x && x !== ".");
+  return {reco, imdb, lines};
+}
+function whyList(lines){ return lines.length ? el("ul",{class:"why"}, lines.map(l => el("li",null,l))) : null; }
+function recoLine(n){
+  if (n == null || isNaN(n)) return null;
+  const cells = []; for (let i = 1; i <= 10; i++) cells.push(el("i",{class: n >= i ? "on" : n >= i - .5 ? "half" : null}));
+  return el("div",{class:"reco"}, el("span",null,"🎯 Recommandation"), el("b",null, String(n).replace(".",",") + "/10"), el("span",{class:"meter","aria-hidden":"true"}, cells));
+}
 function statsLine(r){
-  if (r.avg == null && !r.genre) return null;
+  if (r.avg == null && !r.genre && !r._imdb) return null;
   const who = r.kind === "livre" ? "lecteurs" : "spectateurs";
   const bits = [];
   if (r.votes != null) bits.push("🗳️ " + fmtN(r.votes) + (r.votes > 1 ? " votes" : " vote"));
@@ -401,7 +410,8 @@ function statsLine(r){
     r.avg != null ? el("span",{class:"avg"}, String(r.avg).replace(".",","), el("small",null,"/20")) : null,
     el("div",{class:"stats-txt"},
       r.genre ? el("span",{class:"genre"}, r.genre) : null,
-      r.avg != null ? el("span",{class:"src"}, "⭐ Moyenne " + (r.statsSource || "") + (bits.length ? " · " + bits.join(" · ") : "")) : null));
+      r.avg != null ? el("span",{class:"src"}, "⭐ Moyenne " + (r.statsSource || "") + (bits.length ? " · " + bits.join(" · ") : "")) : null),
+    r._imdb ? el("span",{class:"imdb",title:"Note IMDb sur 10"}, "IMDb " + r._imdb) : null);
 }
 
 function fmtMin(m){ return m >= 60 ? Math.floor(m/60) + " h " + String(m%60).padStart(2,"0") : m + " min"; }
@@ -430,6 +440,7 @@ function factsLine(r){
 }
 
 function recoCard(r){
+  const pw = parseWhy(r.why); r = Object.assign({}, r, {_imdb: pw.imdb});
   const done = DONE_RECO.has(r.status);
   const showDetail = NEEDS_NOTE.has(r.status) || open.has("r"+r.id);
   return el("article",{class:"card"+(done?" done":"")},
@@ -439,7 +450,8 @@ function recoCard(r){
     r.by ? el("div",{class:"by"}, r.by) : null,
     statsLine(r),
     factsLine(r),
-    r.why ? el("p",{class:"why"}, r.why) : null,
+    recoLine(pw.reco),
+    whyList(pw.lines),
     el("div",{class:"meta"},
       r.source ? el("span",{class:"tag"+(isOwned(r)?" kindle":"")}, r.source) : null,
       r.wish ? el("span",{class:"tag wish"},"Dans tes envies Livraddict") : null,
@@ -481,14 +493,13 @@ function ytCard(v){
     (v.publishedAt || v.views != null) ? el("div",{class:"facts"},
       v.publishedAt ? el("span",{class:"facts-txt"}, "📅 " + new Date(v.publishedAt).toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"}) + " (" + ago(v.publishedAt) + ")") : null,
       v.views != null ? el("span",{class:"views",title:fmtN(v.views)+" vues"+(v.statsDate?" au "+frDate(v.statsDate):"")}, "👁️ " + fmtViews(v.views)) : null) : null,
-    v.why ? el("p",{class:"why"}, v.why) : null,
+    v.why ? whyList(parseWhy(v.why).lines) : null,
     el("div",{class:"meta"},
       v.priorite ? el("span",{class:"tag"+(v.priorite===1?" kindle":"")}, v.priorite===1 ? "À regarder en premier" : v.priorite===2 ? "Priorité normale" : "Si tu as le temps") : null,
       v.from === "claude" ? el("span",{class:"tag claude"},"Reco de Claude") : null,
       v.genre ? el("span",{class:"tag"}, v.genre) : null,
       v.integre ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null,
-      ytAppHref(v) ? el("a",{class:"yt-link",href:ytAppHref(v),target:"_blank",rel:"noopener"},"Ouvrir dans l'appli YouTube ↗") : null,
-      href ? el("a",{class:"yt-link",href,target:"_blank",rel:"noopener"}, ytAppHref(v) ? "Navigateur ↗" : "Ouvrir sur YouTube ↗") : null),
+      href ? el("a",{class:"yt-link",href,target:"_blank",rel:"noopener"},"Ouvrir sur YouTube ↗") : null),
     chips(YT_STATUS, v.status || null, s => write("youtube/"+v.id, () => db.doc("youtube/"+v.id).update({status:s, updatedAt:now(), integre:false})), "Statut"),
     (v.status === "vu" || v.status === "pas_fini") ? chips(AVIS, v.avis || null, a => write("youtube/"+v.id, () => db.doc("youtube/"+v.id).update({avis:a, updatedAt:now(), integre:false})), "Ton avis") : null,
     open.has("y"+v.id) ? noteEditor(v, "youtube") : null,
