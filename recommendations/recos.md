@@ -1014,6 +1014,342 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 
 ## Séries
 
+### La ville nous appartient (We Own This City)
+- id : s-we-own-this-city
+- par : David Simon, minisérie HBO
+- genre : Drame policier
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 2
+- plateformes : Canal+ Séries, HBO Max
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 6
+- durée épisode : 60
+- pourquoi : Note de reco : 9/10. Par le créateur de The Wire (18). Pour qui a aimé aussi The Shield (17) et Oz (18). Format court et bouclé. 7,6 sur IMDb.
+
+### The Pitt
+- id : s-the-pitt
+- par : Série HBO
+- genre : Drame médical
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 3
+- plateformes : Canal+ (2 saisons), HBO Max
+- statut : en cours
+- nombre de saisons : 2
+- épisodes : 30
+- durée épisode : 48
+- pourquoi : Note de reco : 8,5/10. Pour qui a aimé 24 heures chrono (18) pour le rythme, et Dr House malgré l'abandon. 8,9 sur IMDb, l'une des séries les mieux notées du moment.
+
+### Time
+- id : s-time
+- par : Anthologie BBC, Jimmy McGovern
+- genre : Drame carcéral
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 4
+- plateformes : Canal+
+- statut : anthologie, 2 saisons indépendantes
+- nombre de saisons : 2
+- épisodes : 6
+- durée épisode : 60
+- pourquoi : Note de reco : 8,5/10. Pour qui a aimé Oz (18). Chaque saison se regarde seule, en 3 épisodes. 8,2 sur IMDb.
+
+### Gangs of London
+- id : s-gangs-of-london
+- par : Gareth Evans
+- genre : Action, crime
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 5
+- plateformes : Canal+
+- statut : en cours
+- nombre de saisons : 3
+- épisodes : 25
+- durée épisode : 54
+- pourquoi : Note de reco : 8/10. Pour qui a aimé Banshee (17) et Sons of Anarchy (17). 8,0 sur IMDb.
+
+### Dexter : Les Origines (Original Sin)
+- id : s-dexter-original-sin
+- par : Préquelle de Dexter
+- genre : Thriller
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 6
+- plateformes : Canal+, Paramount+
+- statut : saison unique (série arrêtée)
+- nombre de saisons : 1
+- épisodes : 10
+- durée épisode : 51
+- pourquoi : Note de reco : 8/10. Tu as mis 17 à Dexter et vu les 96 épisodes. Se regarde sans avoir vu New Blood. 8,1 sur IMDb.
+
+### Engrenages
+- id : s-engrenages
+- par : Création Canal+
+- genre : Polar
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 7
+- plateformes : Canal+
+- statut : terminée
+- nombre de saisons : 8
+- épisodes : 86
+- durée épisode : 54
+- pourquoi : Note de reco : 8/10. Le grand polar de Canal+, terminé. Pour qui a aimé The Wire (18), The Shield (17) et Le Bureau des légendes (17). 8,5 sur IMDb.
+
+### Gomorra
+- id : s-gomorra
+- par : Série italienne
+- genre : Crime
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 8
+- plateformes : Canal+
+- statut : terminée
+- nombre de saisons : 5
+- épisodes : 58
+- durée épisode : 47
+- pourquoi : Note de reco : 7,5/10. Pour qui a aimé Breaking Bad (19) et The Wire (18). 8,6 sur IMDb.
+
+### Empathie
+- id : s-empathie
+- par : Florence Longpré, Québec
+- genre : Drame psychologique
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 9
+- plateformes : Canal+
+- statut : 1 saison
+- nombre de saisons : 1
+- épisodes : 10
+- durée épisode : 43
+- pourquoi : Note de reco : 7,5/10. Pour qui a aimé Unbelievable (16) et Six Feet Under (17). 8,7 sur IMDb, épisodes courts.
+
+### L'Effondrement
+- id : s-leffondrement
+- par : Les Parasites, Canal+
+- genre : Anticipation
+- source : Ta liste d'envies
+- lot : 2026-12-12
+- ordre : 10
+- plateformes : Canal+
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 8
+- durée épisode : 21
+- pourquoi : Note de reco : 7,5/10. Dans ta liste d'envies. Pour qui a aimé Chernobyl (16). 8 épisodes de 20 minutes. 7,7 sur IMDb.
+
+### ZeroZeroZero
+- id : s-zerozerozero
+- par : Stefano Sollima
+- genre : Crime
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 12
+- plateformes : Canal+
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 8
+- durée épisode : 55
+- pourquoi : Note de reco : 7/10. Par un des réalisateurs de Gomorra. Pour qui a aimé The Wire (18), mais tu avais lâché Narcos (15). 8,1 sur IMDb.
+
+### Yellowjackets
+- id : s-yellowjackets
+- par : Série Showtime
+- genre : Mystère, thriller
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 13
+- plateformes : Canal+ (3 saisons sur 4), Paramount+
+- statut : 4 saisons, dont 3 sur Canal+
+- nombre de saisons : 4
+- épisodes : 39
+- durée épisode : 58
+- pourquoi : Note de reco : 7/10. Pour qui a aimé Lost (17). La 4e saison n'est que sur Paramount+. 7,7 sur IMDb.
+
+### Blue Lights
+- id : s-blue-lights
+- par : Série BBC, Belfast
+- genre : Polar
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 14
+- plateformes : Canal+ (2 saisons)
+- statut : en cours
+- nombre de saisons : 4
+- épisodes : 24
+- durée épisode : 55
+- pourquoi : Note de reco : 7/10. Pour qui a aimé Broadchurch (17) et The Wire (18). 8,2 sur IMDb.
+
+### Babylon Berlin
+- id : s-babylon-berlin
+- par : Tom Tykwer
+- genre : Polar historique
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 15
+- plateformes : Canal+ (4 saisons)
+- statut : 5 saisons, dont 4 sur Canal+
+- nombre de saisons : 5
+- épisodes : 48
+- durée épisode : 47
+- pourquoi : Note de reco : 7/10. Allemand, comme Dark (19), et le cinéma allemand a tes meilleures moyennes. Mais c'est une fresque d'époque, un genre que tu lâches souvent. 8,4 sur IMDb.
+
+### This City Is Ours
+- id : s-this-city-is-ours
+- par : Série BBC
+- genre : Crime organisé
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 16
+- plateformes : Canal+
+- statut : en cours
+- nombre de saisons : 2
+- épisodes : 16
+- durée épisode : 59
+- pourquoi : Note de reco : 6,5/10. Pour qui a aimé Sons of Anarchy (17). 7,8 sur IMDb.
+
+### The White Lotus
+- id : s-the-white-lotus
+- par : Mike White, HBO
+- genre : Satire, drame
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 17
+- plateformes : Canal+, HBO Max
+- statut : anthologie en cours
+- nombre de saisons : 3
+- épisodes : 21
+- durée épisode : 60
+- pourquoi : Note de reco : 6,5/10. Chaque saison se regarde seule. Très primée, mais plus satire que thriller : tu avais lâché Big Little Lies (16). 8,0 sur IMDb.
+
+### The Agency
+- id : s-the-agency
+- par : Remake américain
+- genre : Espionnage
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 18
+- plateformes : Canal+ (2 saisons)
+- statut : en cours
+- nombre de saisons : 2
+- épisodes : 20
+- durée épisode : 50
+- pourquoi : Note de reco : 6,5/10. Remake américain du Bureau des légendes (17) : tu connais déjà l'original, d'où la note modérée. 7,5 sur IMDb.
+
+### Validé
+- id : s-valide
+- par : Franck Gastambide
+- genre : Drame, musique
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 19
+- plateformes : Canal+, Netflix (2 saisons)
+- statut : 3 saisons
+- nombre de saisons : 3
+- épisodes : 27
+- durée épisode : 32
+- pourquoi : Note de reco : 6/10. Pour qui a aimé Orelsan : Montre jamais ça à personne (18). Épisodes courts. 7,1 sur IMDb.
+
+### Sa majesté des mouches
+- id : s-sa-majeste-des-mouches
+- par : Minisérie BBC 2026
+- genre : Drame
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 20
+- plateformes : Canal+
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 4
+- durée épisode : 58
+- pourquoi : Note de reco : 6/10. 4 épisodes seulement. Si tu as aimé Dix petits nègres (16) en minisérie. 6,6 sur IMDb.
+
+### B.R.I.
+- id : s-bri
+- par : Création Canal+
+- genre : Polar
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 21
+- plateformes : Canal+
+- statut : 2 saisons
+- nombre de saisons : 2
+- épisodes : 16
+- durée épisode : 49
+- pourquoi : Note de reco : 5,5/10. Pour qui a aimé The Shield (17), mais en moins bien noté. 6,6 sur IMDb.
+
+### Ceci n'est pas un crime
+- id : s-ceci-nest-pas-un-crime
+- par : Belgique, Irlande
+- genre : Polar
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 22
+- plateformes : Canal+
+- statut : minisérie
+- nombre de saisons : 1
+- épisodes : 6
+- durée épisode : 52
+- pourquoi : Note de reco : 5,5/10. Polar court en 6 épisodes. 6,9 sur IMDb, avec peu de votes.
+
+### Désordres
+- id : s-desordres
+- par : Florence Foresti
+- genre : Comédie
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 23
+- plateformes : Canal+
+- statut : 1 saison
+- nombre de saisons : 1
+- épisodes : 8
+- durée épisode : 27
+- pourquoi : Note de reco : 5/10. Si tu as aimé Bref. (16). 6,6 sur IMDb.
+
+### Prisoner
+- id : s-prisoner
+- par : Série britannique
+- genre : Thriller d'action
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 24
+- plateformes : Canal+
+- statut : 1 saison
+- nombre de saisons : 1
+- épisodes : 6
+- durée épisode : 45
+- pourquoi : Note de reco : 5/10. Pour qui a aimé Banshee (17), mais notes moyennes. 6,5 sur IMDb.
+
+### Plaine orientale
+- id : s-plaine-orientale
+- par : Création Canal+, Corse
+- genre : Polar
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 25
+- plateformes : Canal+ (saison 1)
+- statut : en cours
+- nombre de saisons : 2
+- épisodes : 16
+- durée épisode : 52
+- pourquoi : Note de reco : 5/10. Polar corse de Canal+. Saison 1 seulement sur Canal+. 6,7 sur IMDb.
+
+### Possessions
+- id : s-possessions
+- par : France, Israël
+- genre : Thriller
+- source : Nouveau
+- lot : 2026-12-12
+- ordre : 26
+- plateformes : Canal+
+- statut : minisérie
+- nombre de saisons : 1
+- épisodes : 6
+- durée épisode : 49
+- pourquoi : Note de reco : 4,5/10. Minisérie courte, mais mal notée (5,8 sur IMDb). À garder en dernier recours.
+
 ### Dark
 - id : s-dark-revisionnage
 - par : Revisionnage
@@ -1105,7 +1441,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 8
-- plateformes : Canal+ (saison 1), Netflix, Paramount+
+- plateformes : Paramount+, Netflix (3 saisons)
 - statut : en cours
 - nombre de saisons : 4
 - épisodes : 40
@@ -1131,14 +1467,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - par : Fabrice Gobert, Canal+
 - genre : Mystère, fantastique
 - source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 11
+- lot : 2026-12-12
+- ordre : 1
 - plateformes : Canal+
 - statut : terminée
 - nombre de saisons : 2
 - épisodes : 16
-- durée épisode : 52
-- pourquoi : Dans ta liste d'envies, terminée en 2 saisons. Pour qui a aimé The Leftovers (18) et Dark (19).
+- durée épisode : 55
+- pourquoi : Note de reco : 9/10. Dans ta liste d'envies, terminée en 2 saisons. Pour qui a aimé The Leftovers (18) et Dark (19). 8,0 sur IMDb.
 
 ### The Devil's Hour
 - id : s-the-devils-hour
@@ -1187,13 +1523,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - par : Thomas Lilti, Canal+
 - genre : Drame médical
 - source : Ta liste d'envies
-- lot : 2026-11-28
-- ordre : 15
+- lot : 2026-12-12
+- ordre : 11
 - plateformes : Canal+
 - nombre de saisons : 3
 - épisodes : 22
 - durée épisode : 52
-- pourquoi : Dans ta liste d'envies. Une création Canal+, comme Le Bureau des légendes (17).
+- statut : terminée
+- pourquoi : Note de reco : 7,5/10. Dans ta liste d'envies. Une création Canal+, comme Le Bureau des légendes (17). 8,0 sur IMDb.
 
 ## Films
 
