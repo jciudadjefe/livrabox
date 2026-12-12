@@ -67,7 +67,7 @@ Autres vidéos retirées par moi le 04/12/2026 (lot du vendredi) : Victoria Char
 
 Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épisode de jeu de rôle *Cyberpunk* de Bazar du Grenier (les formats JDR ne m'accrochent pas forcément).
 
-**Recos YouTube** : je ne veux pas qu'on me propose les vidéos de mes abonnements, je les vois déjà. Je veux des vidéos de chaînes que je ne suis pas, choisies d'après mes goûts.
+**Recos YouTube** : je ne veux pas qu'on me propose les vidéos de mes abonnements, je les vois déjà. Je veux des vidéos de chaînes que je ne suis pas, choisies d'après mes goûts. Pas plus d'environ 25 vidéos à voir en même temps (12/12/2026) : mieux vaut remplacer les moins pertinentes par de meilleures que d'en ajouter.
 
 ## Ce que je n'aime pas
 
@@ -117,3 +117,4 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : en cours (carnet, 29/11/2026).
 - *Atomka* (Thilliez) me tente pour la suite.
 - *Dark* : énième revisionnage, épisode 1x09 vu (carnet, 07/12/2026).
+- YouTube : regarde la vidéo de Bazar du Grenier où ils jouent un Jedi (12/12/2026), alors que le JDR *Cyberpunk* de la même chaîne avait été skippé.
