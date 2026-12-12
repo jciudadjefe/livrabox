@@ -71,7 +71,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 
 ## Ce que je n'aime pas
 
-- **Les livres avec trop de personnages** : j'ai mis 16 au *Sang des innocents* (S. A. Cosby, fini fin novembre 2026, book club « USA »). Je l'ai bien aimé, mais il y avait beaucoup trop de personnages et j'étais perdu sur qui était qui. Éviter les romans chorals ou à très grande distribution.
+- **Les livres avec trop de personnages** : j'ai mis 16 au *Sang des innocents* (S. A. Cosby, fini fin novembre 2026, book club « USA »). Je l'ai bien aimé, mais il y avait beaucoup trop de personnages secondaires nommés (le fleuriste, la voisine, le boucher…) et j'étais perdu sur qui était qui, au point d'avoir oublié le dénouement deux semaines après. Éviter les romans chorals ou à très grande distribution.
 - **Silo** (Hugh Howey) : abandonné (novembre 2026).
 - ***Dans la forêt*** (Jean Hegland, a priori ; acheté sur Kindle) : abandonné (décembre 2026), je ne compte pas le retenter (ma chérie l'a lu). Pour le thème faune et flore, je pense plutôt à du nature writing (« The Wild », titre à confirmer).
 - **Les suites sans le tome 1** : ne jamais me recommander un tome 2 ou plus si je n'ai pas lu le premier (remarque du 28/11/2026 sur *Il était deux fois*, tome 2 de la série Caleb Traskman de Thilliez). Recommander le tome 1 à la place.
@@ -88,6 +88,8 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 
 - **Lecture** : surtout en ebook et en français, avec des relectures en anglais (*Harry Potter*). Je suis ouvert à lire en anglais si le niveau n'est pas difficile (vocabulaire courant, style direct). Je lis les séries policières dans l'ordre.
 - **Alterner** : je change généralement de style d'un livre à l'autre (un thriller, puis une SF, puis une romance…).
+- **Où je note** : je laisse un avis sur Livraddict pour chaque livre lu (les exports Livraddict contiennent donc mes avis). Films et séries : je note uniquement sur Seriebox, pas sur SensCritique ni Letterboxd. Je donne le thème du book club chaque mois.
+- **Notes de reco** : une note de recommandation sur 10 sur chaque reco me convient (12/12/2026).
 - **Choix à l'aveugle** : je lance un livre ou une série sans savoir de quoi ça parle. Je me base surtout sur les notes. **Je déteste les spoils.**
 - **Book club** : je participe à un book club avec un thème par mois. En novembre 2026, le thème était « USA », d'où *Le Sang des innocents*. Les recos peuvent coller au thème du mois quand je le donne. Thème de janvier 2027 (choisi à la séance du 10/12/2026) : **faune et flore**. Pour ce thème, je préfère un livre avec de la tension ou un twist à du nature writing contemplatif : sélection ajoutée le 12/12/2026 au Suivi Médias (genre « Faune et flore », Jurassic Park en tête). Les séances ont lieu en général un jeudi par mois à 18h30.
 - **Kindle** : j'achète la plupart de mes ebooks sur Kindle et j'ai une bonne pile à lire (53 livres achetés et pas encore lus fin novembre 2026, voir `data/kindle/`). J'ai aussi eu l'abonnement Kindle Unlimited. Je préfère attendre les promos Kindle plutôt que payer un ebook autour de 10 € : une liste quotidienne des bonnes affaires qui collent à mes goûts m'intéresse. Retours sur les promos proposées : « pas intéressé » par *Famous* (Blake Crouch, en anglais) et *L'ombre du doute* (Jeanne Yliss) le 30/11/2026. « Pas intéressé » par *À la croisée des mondes t.1* (Pullman) le 02/12/2026.
@@ -116,7 +118,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 
 ## En cours
 
-- *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : en cours (carnet, 29/11/2026).
+- *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : en cours depuis le 29/11/2026, j'apprécie beaucoup (12/12/2026).
 - *Atomka* (Thilliez) me tente pour la suite.
 - *Les Revenants* (Canal+) : commencée le 12/12/2026, première de la liste des séries Canal+.
 - *Outreau, un cauchemar français* (Netflix, true crime) : en cours avec ma chérie, 2 épisodes vus sur 4 (12/12/2026).
