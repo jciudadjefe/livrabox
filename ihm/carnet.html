@@ -395,6 +395,8 @@ function parseWhy(why){
   const lines = t.split(/(?<=[.!?])\s+/).map(x => x.trim()).filter(x => x && x !== ".");
   return {reco, imdb, lines};
 }
+// Note de reco sur 10 (tri par défaut de chaque onglet, la plus haute en premier)
+function scoreOf(x){ const n = parseWhy(x && x.why).reco; return n == null || isNaN(n) ? -1 : n; }
 function whyList(lines){ return lines.length ? el("ul",{class:"why"}, lines.map(l => el("li",null,l))) : null; }
 function recoLine(n){
   if (n == null || isNaN(n)) return null;
@@ -598,7 +600,7 @@ function render(){
 
   if (t === "youtube"){
     if (loaded.youtube){
-      const sorted = videos.filter(v => !HIDDEN_YT.has(v.status)).sort((a,b) => (a.priorite||2)-(b.priorite||2) || (b.publishedAt||b.addedAt||"").localeCompare(a.publishedAt||a.addedAt||""));
+      const sorted = videos.filter(v => !HIDDEN_YT.has(v.status)).sort((a,b) => scoreOf(b) - scoreOf(a) || (a.priorite||2)-(b.priorite||2) || (b.publishedAt||b.addedAt||"").localeCompare(a.publishedAt||a.addedAt||""));
       kids.push(...section(sorted, ytCard, v => DONE_YT.has(v.status),
         "Aucune vidéo à regarder. Chaque soir, Claude ajoute ici des vidéos de chaînes que tu ne suis pas, choisies d'après tes goûts.", "Vidéos déjà traitées"));
       if (false && chaines.length){
@@ -624,11 +626,11 @@ function render(){
       let shown = items;
       if (kind === "livre"){
         // Toutes les recos actives sont classées par ordre de préférence ; on en montre BOOKS_SHOWN.
-        const act = recos.filter(r => r.kind === "livre" && isActive(r)).sort((a,b) => (a.order||999)-(b.order||999));
+        const act = recos.filter(r => r.kind === "livre" && isActive(r)).sort((a,b) => scoreOf(b) - scoreOf(a) || (a.order||999)-(b.order||999));
         kids.push(filterBar(act));
         const match = act.filter(r => (!filt.own || (filt.own === "oui") === isOwned(r)) && (!filt.genre || genresOf(r).includes(filt.genre)));
         const top = match.slice(0, BOOKS_SHOWN);
-        kids.push(el("div",{class:"scale"}, top.length + " livres, classés du plus conseillé au moins conseillé" + (match.length > top.length ? " (" + (match.length - top.length) + " autres en réserve)" : "") + "."));
+        kids.push(el("div",{class:"scale"}, top.length + " livres, triés par note de recommandation" + (match.length > top.length ? " (" + (match.length - top.length) + " autres en réserve)" : "") + "."));
         kids.push(top.length ? el("div",{class:"list"}, top.map(recoCard)) : el("div",{class:"empty"}, act.length ? "Aucune reco active avec ces filtres." : "Pas de reco ici pour l'instant."));
         const snoozed = items.filter(isSnoozed);
         for (const [lab, arr] of [["En pause", snoozed], ["Historique", items.filter(r => DONE_RECO.has(r.status))]]){
@@ -646,7 +648,7 @@ function render(){
           el("button",{type:"button",class:"chip","aria-pressed":String(!filt.dispo),onclick:()=>setFilt("dispo", false)},"Tous ("+act.length+")"),
           el("button",{type:"button",class:"chip","aria-pressed":String(!!filt.dispo),onclick:()=>setFilt("dispo", !filt.dispo)},"Sur Canal+ ou Prime ("+nSub+")")));
         if (filt.dispo) shown = items.filter(onMySubs);
-        shown = [...shown].sort((a,b) => (a.status === "en_cours" ? 0 : 1) - (b.status === "en_cours" ? 0 : 1) || (onMySubs(b)?1:0) - (onMySubs(a)?1:0));
+        shown = [...shown].sort((a,b) => (a.status === "en_cours" ? 0 : 1) - (b.status === "en_cours" ? 0 : 1) || scoreOf(b) - scoreOf(a) || (onMySubs(b)?1:0) - (onMySubs(a)?1:0) || (a.order||999)-(b.order||999));
       }
       if (shown) kids.push(...section(shown, recoCard, r => DONE_RECO.has(r.status),
         shown.length < items.length ? "Aucune reco active avec ces filtres." : "Pas de reco ici pour l'instant. Demande à Claude dans le projet Livrabox.", "Historique"));
