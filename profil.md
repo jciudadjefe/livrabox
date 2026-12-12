@@ -96,7 +96,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Revisionnages** : je revois souvent mes favoris. *Dark* 4 ou 5 fois, *Lastman* et *The Office* plusieurs fois.
 - **Visionnage** : je donne leur chance à beaucoup de séries mais j'abandonne vite (162 abandons). Un format court ou une fin écrite d'avance m'aide à aller au bout.
 - **YouTube** : je regarde pas mal de vidéos YouTube sur mon temps perso. Je note celles à voir dans le carnet (vu, skippé, pas fini, avis), qui sert à cerner mes goûts YouTube. Mes chaînes préférées sont listées dans « Ce que j'aime ».
-- **Plateformes** : ma formule est **Canal+ Sport** (12/12/2026). En théorie elle inclut CANAL+, Canal+ Séries et Paramount+, mais l'appli m'a demandé de souscrire pour *Les Revenants* : ce que j'ai vraiment est à vérifier. J'ai **Canal+** et **Amazon Prime Video**, je n'ai pas Netflix : c'est ma chérie qui l'a, on y regarde des séries ensemble (décembre 2026). Privilégier Canal+ et Prime pour les recos et indiquer clairement la dispo (sinon dire où c'est).
+- **Plateformes** : ma formule est **Canal+ Sport Premium** (12/12/2026). *Hippocrate* se lance, mais pas *Engrenages* ni *Les Revenants* : je n'ai pas le catalogue Canal+ Séries. Vérifier chaque série avant de la recommander. J'ai **Canal+** et **Amazon Prime Video**, je n'ai pas Netflix : c'est ma chérie qui l'a, on y regarde des séries ensemble (décembre 2026). Privilégier Canal+ et Prime pour les recos et indiquer clairement la dispo (sinon dire où c'est).
 - **En couple** : certaines séries se regardent avec ma chérie (Loups Garous, Outreau) : je les garde pour quand on est tous les deux.
 - **Infos pratiques sur les recos** : je veux voir le nombre de pages d'un livre, la durée d'un film, et pour une série son statut (en cours ou terminée), le nombre de saisons, le nombre total d'épisodes et la durée d'un épisode.
 - **Recos de livres** (28/11/2026) : je veux une longue liste (50 livres affichés, classés du plus conseillé au moins conseillé), en piochant beaucoup dans ce que j'ai déjà acheté sur Kindle et dans mes envies Livraddict. La première sélection de 20 ne m'inspirait pas vraiment. *Les Secrets de la femme de ménage* : pas en ce moment, à reproposer fin février 2027.
@@ -120,7 +120,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 
 - *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : en cours depuis le 29/11/2026, j'apprécie beaucoup (12/12/2026).
 - *Atomka* (Thilliez) me tente pour la suite.
-- *Les Revenants* (Canal+) : commencée le 12/12/2026, première de la liste des séries Canal+.
+- *Les Revenants* : voulais la commencer le 12/12/2026, mais elle n'est pas dans ma formule Canal+.
 - *Outreau, un cauchemar français* (Netflix, true crime) : en cours avec ma chérie, 2 épisodes vus sur 4 (12/12/2026).
 - *Loups Garous* saison 3 (Canal+) : très envie de la voir, mais j'attends de la regarder avec ma chérie (les saisons 1 et 2 notées 18).
 - *Dark* : énième revisionnage, épisode 1x09 vu (carnet, 07/12/2026).

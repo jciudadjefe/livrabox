@@ -1519,7 +1519,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Nouveau
 - lot : 2026-12-12
 - ordre : 7
-- plateformes : Canal+
+- plateformes : Canal+ Séries (pas dans ta formule Canal+ Sport Premium)
 - statut : terminée
 - nombre de saisons : 8
 - épisodes : 86
@@ -2025,7 +2025,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-12-12
 - ordre : 1
-- plateformes : Canal+
+- plateformes : Canal+ Séries (pas dans ta formule Canal+ Sport Premium)
 - statut : terminée
 - nombre de saisons : 2
 - épisodes : 16
@@ -2097,7 +2097,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-12-12
 - ordre : 11
-- plateformes : Canal+
+- plateformes : Canal+ (vérifié dans ta formule)
 - nombre de saisons : 3
 - épisodes : 22
 - durée épisode : 52
