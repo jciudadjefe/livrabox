@@ -184,10 +184,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - lot : 2026-11-28
 - ordre : 11
 - moyenne : 17,4
-- stats : Livraddict (ta liste d'envies)
+- stats : Livraddict
 - livraddict : https://www.livraddict.com/biblio/livre/j-irai-tuer-pour-vous.html
 - kindle : https://www.amazon.fr/s?k=J%27irai+tuer+pour+vous+Henri+Loevenbruck&i=digital-text
 - pages : 640
+- votes : 197
+- lecteurs : 266
 - pourquoi : Moyenne de 17,4, pour un fan de Thilliez et de Carrisi.
 
 ### La Colline
@@ -217,6 +219,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Shutter+Island+Dennis+Lehane&i=digital-text
 - pages : 357
+- votes : 1016
+- lecteurs : 1626
+- livraddict : https://www.livraddict.com/biblio/livre/shutter-island.html
 - pourquoi : Dans tes envies Livraddict. Tu aimes lire le livre d'un film que tu as vu (Le Prestige, Fight Club, Misery).
 
 ### Atomka
@@ -314,6 +319,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Surface+Olivier+Norek&i=digital-text
 - pages : 424
+- votes : 1104
+- lecteurs : 1541
+- livraddict : https://www.livraddict.com/biblio/livre/surface.html
 - pourquoi : Dans tes envies Livraddict. Norek : 16 pour Code 93 et Entre deux mondes. Un livre seul.
 
 ### Upgrade
@@ -346,6 +354,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le+Retour+de+Carrie+Soto+Taylor+Jenkins+Reid&i=digital-text
 - pages : 426
+- votes : 160
+- lecteurs : 229
+- livraddict : https://www.livraddict.com/biblio/livre/le-retour-de-carrie-soto.html
 - pourquoi : Dans tes envies Livraddict. De l'autrice d'Evelyn Hugo, livre seul.
 
 ### La Vérité sur l'affaire Harry Quebert
@@ -397,6 +408,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=November+9+Colleen+Hoover&i=digital-text
 - pages : 380
+- votes : 1331
+- lecteurs : 1836
+- livraddict : https://www.livraddict.com/biblio/livre/november-9.html
 - pourquoi : Dans tes envies Livraddict. Hoover : 17 pour Verity et Maybe Someday.
 
 ### Le Chant du loup (Le Clan Bennett, tome 1)
@@ -412,6 +426,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le+Chant+du+loup+TJ+Klune&i=digital-text
 - pages : 592
+- votes : 707
+- lecteurs : 981
+- livraddict : https://www.livraddict.com/biblio/livre/le-clan-bennett-tome-1-le-chant-du-loup.html
 - pourquoi : Dans tes envies Livraddict, noté 17,7. Plus d'intrigue que La Maison au milieu de la mer céruléenne (13).
 
 ### Katie
@@ -511,6 +528,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Les+Apparences+Gillian+Flynn&i=digital-text
 - pages : 573
+- votes : 942
+- lecteurs : 1393
+- livraddict : https://www.livraddict.com/biblio/livre/les-apparences.html
 - pourquoi : Dans tes envies Livraddict. Le livre du Gone Girl de Fincher, que tu as vu.
 
 ### Dans son silence
@@ -578,6 +598,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Vertige+Franck+Thilliez&i=digital-text
 - pages : 292
+- votes : 1011
+- lecteurs : 1568
+- livraddict : https://www.livraddict.com/biblio/livre/vertige.html
 - pourquoi : Dans tes envies Livraddict. Thilliez hors série, court (292 pages).
 
 ### Puzzle
@@ -608,6 +631,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=La+Maison+des+voix+Donato+Carrisi&i=digital-text
 - pages : 299
+- votes : 479
+- lecteurs : 667
+- livraddict : https://www.livraddict.com/biblio/livre/la-maison-des-voix.html
 - pourquoi : Dans tes envies Livraddict. Carrisi : 17 pour Le Chuchoteur. Tome 1 d'une nouvelle série.
 
 ### L'Espace d'un an (Les Voyageurs, tome 1)
@@ -633,6 +659,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Tout+le+bleu+du+ciel+M%C3%A9lissa+Da+Costa&i=digital-text
 - pages : 838
+- votes : 2148
+- lecteurs : 3094
+- livraddict : https://www.livraddict.com/biblio/livre/tout-le-bleu-du-ciel-1.html
 - pourquoi : Dans tes envies Livraddict, noté 17,7. Un roman d'émotion, pour qui a aimé Avant toi.
 
 ### Là où chantent les écrevisses
@@ -644,10 +673,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 40
-- moyenne : 17,2
+- moyenne : 17,1
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=L%C3%A0+o%C3%B9+chantent+les+%C3%A9crevisses+Delia+Owens&i=digital-text
 - pages : 476
+- votes : 1350
+- lecteurs : 1863
+- livraddict : https://www.livraddict.com/biblio/livre/la-ou-chantent-les-ecrevisses.html
 - pourquoi : Dans tes envies Livraddict, noté 17,2. Un livre que tu peux aussi voir en film ensuite.
 
 ### Le Tueur de l'ombre
@@ -697,6 +729,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Les+Fianc%C3%A9s+de+l%27hiver+Christelle+Dabos&i=digital-text
 - pages : 586
+- votes : 7556
+- lecteurs : 11449
+- livraddict : https://www.livraddict.com/biblio/livre/la-passe-miroir-tome-1-les-fiances-de-l-hiver.html
 - pourquoi : Dans tes envies Livraddict, noté 17,3. Une fantasy française, pour qui a aimé Harry Potter.
 
 ### Ready Player One
@@ -708,12 +743,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 44
-- moyenne : 16,7
-- votes : 452
+- moyenne : 16,6
+- votes : 483
 - stats : Livraddict
 - livraddict : https://www.livraddict.com/biblio/livre/ready-player-tome-1-player-one-ready-player-one.html
 - kindle : https://www.amazon.fr/s?k=Ready+Player+One+Ernest+Cline&i=digital-text
 - pages : 404
+- lecteurs : 717
 - pourquoi : Moyenne de 16,6. Pour le fan de JDG et de culture rétro, côté roman.
 
 ### Meurtres pour rédemption
@@ -729,6 +765,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Meurtres+pour+r%C3%A9demption+Karine+Giebel&i=digital-text
 - pages : 999
+- votes : 809
+- lecteurs : 1092
+- livraddict : https://www.livraddict.com/biblio/livre/meurtres-pour-redemption.html
 - pourquoi : Dans tes envies Livraddict, noté 17,6. Un gros pavé (999 pages) : à garder pour les vacances.
 
 ### Mon cœur a déménagé
@@ -776,6 +815,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=L%27Institut+Stephen+King&i=digital-text
 - pages : 601
+- votes : 844
+- lecteurs : 1203
+- livraddict : https://www.livraddict.com/biblio/livre/l-institut.html
 - pourquoi : Dans tes envies Livraddict. King côté enfermement, comme Misery (16) et Charlie.
 
 ### Lui et moi
@@ -791,6 +833,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Lui+et+moi+Alice+Feeney&i=digital-text
 - pages : 362
+- votes : 229
+- lecteurs : 325
+- livraddict : https://www.livraddict.com/biblio/livre/lui-et-moi.html
 - pourquoi : Dans tes envies Livraddict. Un thriller psychologique court, si tu as aimé La psy (16) et Verity (17).
 
 ### Défaillances systèmes (Journal d'un AssaSynth, tome 1)
@@ -806,6 +851,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=D%C3%A9faillances+syst%C3%A8mes+Martha+Wells&i=digital-text
 - pages : 149
+- votes : 316
+- lecteurs : 477
+- livraddict : https://www.livraddict.com/biblio/livre/journal-d-un-assasynth-tome-1-defaillances-systemes.html
 - pourquoi : Dans tes envies Livraddict. Très court (149 pages), pour qui a aimé Nous sommes Bob et Seul sur Mars. Existe en français.
 
 ### Les Rivières pourpres
@@ -821,6 +869,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Les+Rivi%C3%A8res+pourpres+Jean-Christophe+Grang%C3%A9&i=digital-text
 - pages : 405
+- votes : 508
+- lecteurs : 1021
+- livraddict : https://www.livraddict.com/biblio/livre/les-rivieres-pourpres.html
 - pourquoi : Dans tes envies Livraddict. Un classique du thriller français, si tu aimes Thilliez et Chattam.
 
 ### L'Analyste
@@ -836,6 +887,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=L%27Analyste+John+Katzenbach&i=digital-text
 - pages : 492
+- votes : 47
+- lecteurs : 94
+- livraddict : https://www.livraddict.com/biblio/livre/l-analyste.html
 - pourquoi : Dans tes envies Livraddict. Pour qui a aimé Dans son silence et La psy.
 
 ### Le Poète
@@ -851,6 +905,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le+Po%C3%A8te+Michael+Connelly&i=digital-text
 - pages : 485
+- votes : 329
+- lecteurs : 586
+- livraddict : https://www.livraddict.com/biblio/livre/le-poete.html
 - pourquoi : Dans tes envies Livraddict. Un polar américain classique, livre seul.
 
 ### Spin
@@ -866,6 +923,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Spin+Robert+Charles+Wilson&i=digital-text
 - pages : 608
+- votes : 152
+- lecteurs : 216
+- livraddict : https://www.livraddict.com/biblio/livre/spin.html
 - pourquoi : Dans tes envies Livraddict. SF à grand concept, pour qui a aimé Dark Matter (17) et Récursion.
 
 ### La Ballade de Lila K
@@ -881,6 +941,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=La+Ballade+de+Lila+K+Blandine+Le+Callet&i=digital-text
 - pages : 400
+- votes : 296
+- lecteurs : 448
+- livraddict : https://www.livraddict.com/biblio/livre/la-ballade-de-lila-k.html
 - pourquoi : Dans tes envies Livraddict, noté 17. Une SF française intimiste, si tu as aimé Des fleurs pour Algernon.
 
 ### Olympus (Le Prix des étoiles, tome 2)
@@ -892,6 +955,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - lot : 2026-11-28
 - ordre : 56
 - livraddict : https://www.livraddict.com/biblio/livre/le-prix-des-etoiles-tome-2-olympus.html
+- moyenne : 20,0
+- votes : 1
+- lecteurs : 2
+- stats : Livraddict
 - pourquoi : Déjà sur ton Kindle. La suite d'Uluru, que tu as lu (14).
 
 ### Le Guide du voyageur galactique
@@ -933,6 +1000,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le+Crime+de+l%27Orient-Express+Agatha+Christie&i=digital-text
 - pages : 230
+- votes : 1846
+- lecteurs : 3509
+- livraddict : https://www.livraddict.com/biblio/livre/le-crime-de-l-orient-express.html
 - pourquoi : Dans tes envies Livraddict. Court (230 pages), un huis clos à un seul enquêteur.
 
 ### Le Bug humain
@@ -956,6 +1026,9 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - ordre : 61
 - moyenne : 16,0
 - stats : Livraddict
+- votes : 1880
+- lecteurs : 3560
+- livraddict : https://www.livraddict.com/biblio/livre/le-portrait-de-dorian-gray.html
 - pourquoi : Déjà sur ton Kindle et dans tes envies Livraddict. Un classique court.
 
 ### La Fille, seule (Ella Dark, tome 1)
@@ -979,6 +1052,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/la-femme-de-menage-tome-2-les-secrets-de-la-femme-de-menage.html
 - moyenne : 16,2
 - stats : Livraddict
+- votes : 2195
+- lecteurs : 3352
 - pourquoi : Tome 2, après le tome 1 noté 18.
 
 ### Le Sang des innocents
@@ -1014,7 +1089,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 
 ## Séries
 
-### La ville nous appartient (We Own This City)
+### We Own This City
 - id : s-we-own-this-city
 - par : David Simon, minisérie HBO
 - genre : Drame policier
@@ -1026,6 +1101,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 6
 - durée épisode : 60
+- moyenne : 15,3
+- votes : 32
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/we-own-this-city.html
 - pourquoi : Note de reco : 9/10. Par le créateur de The Wire (18). Pour qui a aimé aussi The Shield (17) et Oz (18). Format court et bouclé. 7,6 sur IMDb.
 
 ### The Pitt
@@ -1040,6 +1119,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 2
 - épisodes : 30
 - durée épisode : 48
+- moyenne : 16,9
+- votes : 148
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/the-pitt.html
 - pourquoi : Note de reco : 8,5/10. Pour qui a aimé 24 heures chrono (18) pour le rythme, et Dr House malgré l'abandon. 8,9 sur IMDb, l'une des séries les mieux notées du moment.
 
 ### Time
@@ -1054,6 +1137,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 2
 - épisodes : 6
 - durée épisode : 60
+- moyenne : 15,8
+- votes : 17
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/time.html
 - pourquoi : Note de reco : 8,5/10. Pour qui a aimé Oz (18). Chaque saison se regarde seule, en 3 épisodes. 8,2 sur IMDb.
 
 ### Gangs of London
@@ -1068,6 +1155,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 3
 - épisodes : 25
 - durée épisode : 54
+- moyenne : 16,3
+- votes : 38
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/gangs-of-london.html
 - pourquoi : Note de reco : 8/10. Pour qui a aimé Banshee (17) et Sons of Anarchy (17). 8,0 sur IMDb.
 
 ### Dexter : Les Origines (Original Sin)
@@ -1082,6 +1173,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 10
 - durée épisode : 51
+- moyenne : 15,7
+- votes : 89
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/dexter-original-sin.html
 - pourquoi : Note de reco : 8/10. Tu as mis 17 à Dexter et vu les 96 épisodes. Se regarde sans avoir vu New Blood. 8,1 sur IMDb.
 
 ### Engrenages
@@ -1110,6 +1205,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 5
 - épisodes : 58
 - durée épisode : 47
+- moyenne : 17,0
+- votes : 91
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/gomorra.html
 - pourquoi : Note de reco : 7,5/10. Pour qui a aimé Breaking Bad (19) et The Wire (18). 8,6 sur IMDb.
 
 ### Empathie
@@ -1124,6 +1223,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 10
 - durée épisode : 43
+- moyenne : 17,0
+- votes : 81
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/empathie.html
 - pourquoi : Note de reco : 7,5/10. Pour qui a aimé Unbelievable (16) et Six Feet Under (17). 8,7 sur IMDb, épisodes courts.
 
 ### L'Effondrement
@@ -1138,6 +1241,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 8
 - durée épisode : 21
+- moyenne : 16,5
+- votes : 100
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/l-effondrement.html
 - pourquoi : Note de reco : 7,5/10. Dans ta liste d'envies. Pour qui a aimé Chernobyl (16). 8 épisodes de 20 minutes. 7,7 sur IMDb.
 
 ### ZeroZeroZero
@@ -1152,6 +1259,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 8
 - durée épisode : 55
+- moyenne : 15,6
+- votes : 28
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/zerozerozero.html
 - pourquoi : Note de reco : 7/10. Par un des réalisateurs de Gomorra. Pour qui a aimé The Wire (18), mais tu avais lâché Narcos (15). 8,1 sur IMDb.
 
 ### Yellowjackets
@@ -1166,6 +1277,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 4
 - épisodes : 39
 - durée épisode : 58
+- moyenne : 15,0
+- votes : 101
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/yellowjackets.html
 - pourquoi : Note de reco : 7/10. Pour qui a aimé Lost (17). La 4e saison n'est que sur Paramount+. 7,7 sur IMDb.
 
 ### Blue Lights
@@ -1180,6 +1295,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 4
 - épisodes : 24
 - durée épisode : 55
+- moyenne : 15,9
+- votes : 10
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/blue-lights.html
 - pourquoi : Note de reco : 7/10. Pour qui a aimé Broadchurch (17) et The Wire (18). 8,2 sur IMDb.
 
 ### Babylon Berlin
@@ -1194,6 +1313,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 5
 - épisodes : 48
 - durée épisode : 47
+- moyenne : 15,1
+- votes : 28
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/babylon-berlin.html
 - pourquoi : Note de reco : 7/10. Allemand, comme Dark (19), et le cinéma allemand a tes meilleures moyennes. Mais c'est une fresque d'époque, un genre que tu lâches souvent. 8,4 sur IMDb.
 
 ### This City Is Ours
@@ -1208,6 +1331,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 2
 - épisodes : 16
 - durée épisode : 59
+- moyenne : 16,5
+- votes : 4
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/this-city-is-ours.html
 - pourquoi : Note de reco : 6,5/10. Pour qui a aimé Sons of Anarchy (17). 7,8 sur IMDb.
 
 ### The White Lotus
@@ -1222,6 +1349,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 3
 - épisodes : 21
 - durée épisode : 60
+- moyenne : 14,5
+- votes : 189
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/the-white-lotus.html
 - pourquoi : Note de reco : 6,5/10. Chaque saison se regarde seule. Très primée, mais plus satire que thriller : tu avais lâché Big Little Lies (16). 8,0 sur IMDb.
 
 ### The Agency
@@ -1236,6 +1367,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 2
 - épisodes : 20
 - durée épisode : 50
+- moyenne : 14,8
+- votes : 26
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/the-agency.html
 - pourquoi : Note de reco : 6,5/10. Remake américain du Bureau des légendes (17) : tu connais déjà l'original, d'où la note modérée. 7,5 sur IMDb.
 
 ### Validé
@@ -1250,6 +1385,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 3
 - épisodes : 27
 - durée épisode : 32
+- moyenne : 15,3
+- votes : 129
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/valide.html
 - pourquoi : Note de reco : 6/10. Pour qui a aimé Orelsan : Montre jamais ça à personne (18). Épisodes courts. 7,1 sur IMDb.
 
 ### Sa majesté des mouches
@@ -1264,6 +1403,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 4
 - durée épisode : 58
+- moyenne : 15,7
+- votes : 18
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/lord-of-the-flies.html
 - pourquoi : Note de reco : 6/10. 4 épisodes seulement. Si tu as aimé Dix petits nègres (16) en minisérie. 6,6 sur IMDb.
 
 ### B.R.I.
@@ -1278,6 +1421,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 2
 - épisodes : 16
 - durée épisode : 49
+- moyenne : 14,5
+- votes : 42
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/bri.html
 - pourquoi : Note de reco : 5,5/10. Pour qui a aimé The Shield (17), mais en moins bien noté. 6,6 sur IMDb.
 
 ### Ceci n'est pas un crime
@@ -1306,6 +1453,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 8
 - durée épisode : 27
+- moyenne : 14,5
+- votes : 77
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/desordres.html
 - pourquoi : Note de reco : 5/10. Si tu as aimé Bref. (16). 6,6 sur IMDb.
 
 ### Prisoner
@@ -1320,6 +1471,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 6
 - durée épisode : 45
+- moyenne : 15,2
+- votes : 25
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/prisoner.html
 - pourquoi : Note de reco : 5/10. Pour qui a aimé Banshee (17), mais notes moyennes. 6,5 sur IMDb.
 
 ### Plaine orientale
@@ -1334,6 +1489,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 2
 - épisodes : 16
 - durée épisode : 52
+- moyenne : 15,7
+- votes : 22
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/plaine-orientale.html
 - pourquoi : Note de reco : 5/10. Polar corse de Canal+. Saison 1 seulement sur Canal+. 6,7 sur IMDb.
 
 ### Possessions
@@ -1348,6 +1507,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 6
 - durée épisode : 49
+- moyenne : 11,6
+- votes : 16
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/possessions.html
 - pourquoi : Note de reco : 4,5/10. Minisérie courte, mais mal notée (5,8 sur IMDb). À garder en dernier recours.
 
 ### Dark
@@ -1363,6 +1526,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 3
 - épisodes : 26
 - durée épisode : 56
+- moyenne : 16,4
+- votes : 784
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/dark.html
 - pourquoi : Ta série notée 19, que tu revois régulièrement. Dernière position connue : 1x06 vu.
 
 ### Counterpart
@@ -1376,6 +1543,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 2
 - épisodes : 20
 - durée épisode : 57
+- moyenne : 16,0
+- votes : 68
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/counterpart.html
 - pourquoi : Pour qui a aimé Fringe (18) et Le Bureau des Légendes (17).
 
 ### Midnight Mass
@@ -1390,6 +1561,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 7
 - durée épisode : 64
+- moyenne : 14,5
+- votes : 190
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/midnight-mass.html
 - pourquoi : Après Hill House (17) et Bly Manor (16).
 
 ### Happy Valley
@@ -1404,6 +1579,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 3
 - épisodes : 18
 - durée épisode : 59
+- moyenne : 16,7
+- votes : 71
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/happy-valley.html
 - pourquoi : Pour qui a aimé Broadchurch (17).
 
 ### Mare of Easttown
@@ -1418,6 +1597,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 7
 - durée épisode : 60
+- moyenne : 16,3
+- votes : 160
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/mare-of-easttown.html
 - pourquoi : Pour qui a aimé The Killing (17) et Broadchurch.
 
 ### Slow Horses
@@ -1432,6 +1615,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 6
 - épisodes : 36
 - durée épisode : 46
+- moyenne : 16,6
+- votes : 77
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/slow-horses.html
 - pourquoi : Pour l'amateur du Bureau des Légendes.
 
 ### From
@@ -1446,6 +1633,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 4
 - épisodes : 40
 - durée épisode : 51
+- moyenne : 15,8
+- votes : 164
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/from.html
 - pourquoi : Pour qui a aimé Lost (17).
 
 ### Steins;Gate
@@ -1460,6 +1651,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 24
 - durée épisode : 25
+- moyenne : 17,0
+- votes : 180
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/steins-gate.html
 - pourquoi : Pour qui a aimé Boku dake ga Inai Machi (17) et Dark.
 
 ### Les Revenants
@@ -1474,6 +1669,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 2
 - épisodes : 16
 - durée épisode : 55
+- moyenne : 14,8
+- votes : 304
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/les-revenants.html
 - pourquoi : Note de reco : 9/10. Dans ta liste d'envies, terminée en 2 saisons. Pour qui a aimé The Leftovers (18) et Dark (19). 8,0 sur IMDb.
 
 ### The Devil's Hour
@@ -1488,6 +1687,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 3
 - épisodes : 16
 - durée épisode : 60
+- moyenne : 15,3
+- votes : 39
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/the-devil-s-hour.html
 - pourquoi : Dans ta liste d'envies, saisons courtes (5 ou 6 épisodes). Pour qui a aimé Dark (19) et Broadchurch (17).
 
 ### The Missing
@@ -1516,6 +1719,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 2
 - épisodes : 15
 - durée épisode : 51
+- moyenne : 14,0
+- votes : 31
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/outer-range.html
 - pourquoi : Pour qui a aimé Lost (17) et The Leftovers (18). Courte : 15 épisodes en tout.
 
 ### Hippocrate
@@ -1530,6 +1737,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - épisodes : 22
 - durée épisode : 52
 - statut : terminée
+- moyenne : 16,8
+- votes : 125
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/hippocrate.html
 - pourquoi : Note de reco : 7,5/10. Dans ta liste d'envies. Une création Canal+, comme Le Bureau des légendes (17). 8,0 sur IMDb.
 
 ## Films
@@ -1543,6 +1754,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - ordre : 1
 - durée : 131
 - plateformes : Paramount+
+- moyenne : 15,8
+- votes : 387
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/cine/incendies.html
 - pourquoi : Avant Prisoners et Premier contact (18 tous les deux).
 
 ### Memories of Murder
@@ -1554,6 +1769,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - ordre : 2
 - durée : 131
 - plateformes : OCS, Molotov, SFR Play
+- moyenne : 16,0
+- votes : 402
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/cine/memories-of-murder.html
 - pourquoi : Okja 18, Parasite 17. Pour qui a aimé Zodiac.
 
 ### Gone Baby Gone
@@ -1565,6 +1784,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - ordre : 3
 - durée : 114
 - plateformes : Paramount+
+- moyenne : 14,6
+- votes : 448
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/cine/gone-baby-gone.html
 - pourquoi : Pour qui a aimé Mystic River et Prisoners.
 
 ### L'Accusé (Contratiempo)
@@ -1575,6 +1798,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - lot : 2026-11-28
 - ordre : 4
 - durée : 106
+- moyenne : 15,7
+- votes : 309
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/cine/l-accuse.html
 - pourquoi : Thriller espagnol, pour qui a aimé Usual Suspects et Slevin.
 
 ### Triangle
@@ -1585,6 +1812,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - lot : 2026-11-28
 - ordre : 5
 - durée : 99
+- moyenne : 13,4
+- votes : 203
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/cine/triangle.html
 - pourquoi : Pour qui a aimé Predestination (18) et Coherence.
 
 ### Annihilation
@@ -1596,6 +1827,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - ordre : 6
 - durée : 115
 - plateformes : Prime Video, Molotov
+- moyenne : 12,7
+- votes : 808
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/cine/annihilation.html
 - pourquoi : Par le réalisateur d'Ex Machina. Pour qui a aimé Premier contact.
 
 ### Blade Runner 2049
@@ -1607,6 +1842,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - ordre : 7
 - durée : 164
 - plateformes : Prime Video, HBO Max
+- moyenne : 14,7
+- votes : 1050
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/cine/blade-runner-2049.html
 - pourquoi : Villeneuve encore. Tu as vu le premier Blade Runner, mais pas la suite.
 
 ### Everything Everywhere All at Once
@@ -1618,6 +1857,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - ordre : 8
 - durée : 139
 - plateformes : Prime Video, HBO Max, Paramount+
+- moyenne : 15,5
+- votes : 925
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/cine/everything-everywhere-all-at-once.html
 - pourquoi : Pour qui a aimé Mr. Nobody.
 
 ### Comancheria (Hell or High Water)
@@ -1629,6 +1872,10 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - ordre : 10
 - durée : 102
 - plateformes : Prime Video
+- moyenne : 14,6
+- votes : 292
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/cine/comancheria.html
 - pourquoi : Un polar sec et court. Pour qui a aimé No Country for Old Men (15).
 
 ### Mademoiselle

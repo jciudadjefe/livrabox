@@ -1,4 +1,6 @@
+<!DOCTYPE html>
 <title>Suivi Médias</title>
+<meta name="claude:search" content="Carnet personnel de suivi de lectures, séries, films et vidéos YouTube. On y coche les recommandations, on note sur 20 et on suit l'épisode en cours. Fiches avec icônes par genre, moyennes et votes des sites de critiques, date et vues des vidéos. Ressemble à une liste de lecture ou un tracker de séries.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
@@ -46,6 +48,8 @@ h2{font-family:var(--display);font-weight:500;font-size:1.05rem;margin:10px 0 0;
 .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0}
 .card.done{opacity:.86}
 .top{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.ico{margin-right:6px;font-size:1.05em}
+.views{font-family:var(--mono);font-size:.82rem;color:var(--fg)}
 .title{font-family:var(--display);font-weight:700;font-size:1.08rem;line-height:1.25;margin:0;min-width:0;overflow-wrap:anywhere}
 .by{color:var(--muted);font-size:.88rem}
 .why{margin:0;font-size:.92rem}
@@ -116,10 +120,10 @@ details.hist[open]>summary{margin-bottom:10px}
     <h1>Suivi Médias</h1>
     <p class="sub" id="sub">Coche ce que tu lis et regardes. Claude s'en sert pour mettre ton profil à jour et affiner les prochaines recos.</p>
     <nav id="tabs" aria-label="Catégories">
-      <a href="#youtube" data-tab="youtube" style="--k:var(--yt)">YouTube <span class="n" id="n-youtube">0</span></a>
-      <a href="#livres" data-tab="livres" style="--k:var(--livre)">Livres <span class="n" id="n-livres">0</span></a>
-      <a href="#series" data-tab="series" style="--k:var(--serie)">Séries <span class="n" id="n-series">0</span></a>
-      <a href="#films" data-tab="films" style="--k:var(--film)">Films <span class="n" id="n-films">0</span></a>
+      <a href="#youtube" data-tab="youtube" style="--k:var(--yt)"><span aria-hidden="true">▶️</span> YouTube <span class="n" id="n-youtube">0</span></a>
+      <a href="#livres" data-tab="livres" style="--k:var(--livre)"><span aria-hidden="true">📚</span> Livres <span class="n" id="n-livres">0</span></a>
+      <a href="#series" data-tab="series" style="--k:var(--serie)"><span aria-hidden="true">📺</span> Séries <span class="n" id="n-series">0</span></a>
+      <a href="#films" data-tab="films" style="--k:var(--film)"><span aria-hidden="true">🎬</span> Films <span class="n" id="n-films">0</span></a>
     </nav>
   </div>
 </header>
@@ -352,18 +356,52 @@ function siteLinks(r){
   return el("div",{class:"site-links"}, L);
 }
 
+// Icône : celle du genre si on la reconnaît, sinon celle du type.
+const KIND_ICON = {livre:"📚", serie:"📺", film:"🎬", video:"▶️"};
+const GENRE_ICONS = [
+  [/true crime|crime organis|mafia|gang/i,"🩸"],[/espion/i,"🕵️"],[/thriller|polar|suspense/i,"🔪"],[/policier|enquête|police/i,"🚔"],
+  [/horreur|épouvante|fantastique|surnaturel/i,"👻"],[/science-fiction|sf|space|espace/i,"🚀"],[/fantasy/i,"🐉"],
+  [/romance|amour|sentiment/i,"💕"],[/humour|comédie|drôle/i,"😂"],[/histor/i,"🏛️"],[/jeu vidéo|gaming/i,"🎮"],
+  [/tech|internet|informatique/i,"💻"],[/mystère|énigme/i,"🔍"],[/reportage|immersi|documentaire|témoignage/i,"🎥"],
+  [/cinéma|séries, analyse|analyse/i,"🎞️"],[/vulgarisation|science|psycholog|philo/i,"🧠"],[/médical|hôpital/i,"🩺"],
+  [/feel.?good|contemporain/i,"🌤️"],[/drame|drama/i,"🎭"],[/classique/i,"📜"],[/défi/i,"🏆"]
+];
+function iconOf(kind, genre){
+  for (const [re, ic] of GENRE_ICONS) if (genre && re.test(genre)) return ic;
+  return KIND_ICON[kind] || "✨";
+}
+function icon(kind, genre){ return el("span",{class:"ico","aria-hidden":"true", title:genre||null}, iconOf(kind, genre)); }
+function fmtViews(n){
+  if (n >= 1e6) return (Math.round(n/1e5)/10).toLocaleString("fr-FR") + " M de vues";
+  if (n >= 1e3) return Math.round(n/1e3).toLocaleString("fr-FR") + " k vues";
+  return n + (n > 1 ? " vues" : " vue");
+}
+function ago(iso){
+  const d = Math.round((Date.now() - new Date(iso)) / 864e5);
+  return d < 1 ? "aujourd'hui" : d < 2 ? "hier" : d < 30 ? "il y a " + d + " j" : d < 365 ? "il y a " + Math.round(d/30) + " mois" : "il y a " + Math.round(d/365) + " an" + (d >= 730 ? "s" : "");
+}
+// Sur téléphone, ouvrir YouTube dans son appli plutôt que dans le navigateur.
+const UA = navigator.userAgent || "";
+const IS_ANDROID = /Android/i.test(UA), IS_IOS = /iPhone|iPad|iPod/i.test(UA) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+function ytAppHref(v){
+  const id = v.videoId || ytId(v.url || ""); if (!id) return null;
+  const web = "https://www.youtube.com/watch?v=" + id;
+  if (IS_ANDROID) return "intent://www.youtube.com/watch?v=" + id + "#Intent;scheme=https;package=com.google.android.youtube;S.browser_fallback_url=" + encodeURIComponent(web) + ";end";
+  if (IS_IOS) return "youtube://www.youtube.com/watch?v=" + id;
+  return null;
+}
 function fmtN(n){ return Number(n).toLocaleString("fr-FR"); }
 function statsLine(r){
   if (r.avg == null && !r.genre) return null;
   const who = r.kind === "livre" ? "lecteurs" : "spectateurs";
   const bits = [];
-  if (r.votes != null) bits.push(fmtN(r.votes) + " votes");
-  if (r.readers != null) bits.push(fmtN(r.readers) + " " + who);
+  if (r.votes != null) bits.push("🗳️ " + fmtN(r.votes) + (r.votes > 1 ? " votes" : " vote"));
+  if (r.readers != null) bits.push("👥 " + fmtN(r.readers) + " " + who);
   return el("div",{class:"stats"},
     r.avg != null ? el("span",{class:"avg"}, String(r.avg).replace(".",","), el("small",null,"/20")) : null,
     el("div",{class:"stats-txt"},
       r.genre ? el("span",{class:"genre"}, r.genre) : null,
-      r.avg != null ? el("span",{class:"src"}, "Moyenne " + (r.statsSource || "") + (bits.length ? " · " + bits.join(" · ") : "")) : null));
+      r.avg != null ? el("span",{class:"src"}, "⭐ Moyenne " + (r.statsSource || "") + (bits.length ? " · " + bits.join(" · ") : "")) : null));
 }
 
 function fmtMin(m){ return m >= 60 ? Math.floor(m/60) + " h " + String(m%60).padStart(2,"0") : m + " min"; }
@@ -396,7 +434,7 @@ function recoCard(r){
   const showDetail = NEEDS_NOTE.has(r.status) || open.has("r"+r.id);
   return el("article",{class:"card"+(done?" done":"")},
     el("div",{class:"top"},
-      el("h3",{class:"title"}, r.title),
+      el("h3",{class:"title"}, icon(r.kind, r.genre), r.title),
       r.note != null ? el("span",{class:"score"}, String(r.note).replace(".",",")+" / 20") : null),
     r.by ? el("div",{class:"by"}, r.by) : null,
     statsLine(r),
@@ -437,16 +475,20 @@ function ytCard(v){
   const confirmDel = open.has("del"+v.id);
   return el("article",{class:"card"+(done?" done":"")},
     el("div",{class:"top"},
-      el("h3",{class:"title"}, v.title || (v.videoId ? "Vidéo "+v.videoId : "Vidéo sans titre")),
+      el("h3",{class:"title"}, icon("video", v.genre), v.title || (v.videoId ? "Vidéo "+v.videoId : "Vidéo sans titre")),
       v.note != null ? el("span",{class:"score"}, String(v.note).replace(".",",")+" / 20") : null),
-    (v.channel || v.publishedAt) ? el("div",{class:"by"}, [v.channel, v.publishedAt ? "sortie le "+new Date(v.publishedAt).toLocaleDateString("fr-FR",{day:"numeric",month:"long"}) : null].filter(Boolean).join(" · ")) : null,
+    v.channel ? el("div",{class:"by"}, v.channel) : null,
+    (v.publishedAt || v.views != null) ? el("div",{class:"facts"},
+      v.publishedAt ? el("span",{class:"facts-txt"}, "📅 " + new Date(v.publishedAt).toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"}) + " (" + ago(v.publishedAt) + ")") : null,
+      v.views != null ? el("span",{class:"views",title:fmtN(v.views)+" vues"+(v.statsDate?" au "+frDate(v.statsDate):"")}, "👁️ " + fmtViews(v.views)) : null) : null,
     v.why ? el("p",{class:"why"}, v.why) : null,
     el("div",{class:"meta"},
       v.priorite ? el("span",{class:"tag"+(v.priorite===1?" kindle":"")}, v.priorite===1 ? "À regarder en premier" : v.priorite===2 ? "Priorité normale" : "Si tu as le temps") : null,
       v.from === "claude" ? el("span",{class:"tag claude"},"Reco de Claude") : null,
       v.genre ? el("span",{class:"tag"}, v.genre) : null,
       v.integre ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null,
-      href ? el("a",{class:"yt-link",href,target:"_blank",rel:"noopener"},"Ouvrir sur YouTube ↗") : null),
+      ytAppHref(v) ? el("a",{class:"yt-link",href:ytAppHref(v),target:"_blank",rel:"noopener"},"Ouvrir dans l'appli YouTube ↗") : null,
+      href ? el("a",{class:"yt-link",href,target:"_blank",rel:"noopener"}, ytAppHref(v) ? "Navigateur ↗" : "Ouvrir sur YouTube ↗") : null),
     chips(YT_STATUS, v.status || null, s => write("youtube/"+v.id, () => db.doc("youtube/"+v.id).update({status:s, updatedAt:now(), integre:false})), "Statut"),
     (v.status === "vu" || v.status === "pas_fini") ? chips(AVIS, v.avis || null, a => write("youtube/"+v.id, () => db.doc("youtube/"+v.id).update({avis:a, updatedAt:now(), integre:false})), "Ton avis") : null,
     open.has("y"+v.id) ? noteEditor(v, "youtube") : null,
