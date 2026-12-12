@@ -116,5 +116,6 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 
 - *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : en cours (carnet, 29/11/2026).
 - *Atomka* (Thilliez) me tente pour la suite.
+- *Les Revenants* (Canal+) : commencée le 12/12/2026, première de la liste des séries Canal+.
 - *Dark* : énième revisionnage, épisode 1x09 vu (carnet, 07/12/2026).
 - YouTube : regarde la vidéo de Bazar du Grenier où ils jouent un Jedi (12/12/2026), alors que le JDR *Cyberpunk* de la même chaîne avait été skippé.

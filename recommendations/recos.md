@@ -1659,6 +1659,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 
 ### Les Revenants
 - id : s-les-revenants
+- saisons : 8, 8
 - par : Fabrice Gobert, Canal+
 - genre : Mystère, fantastique
 - source : Ta liste d'envies
