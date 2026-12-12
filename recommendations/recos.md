@@ -9,6 +9,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Manuscrit inachevé
 - id : l-manuscrit-inacheve
 - par : Franck Thilliez
+- année : 2018
 - genre : Thriller
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -25,6 +26,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Boyfriend
 - id : l-le-boyfriend
 - par : Freida McFadden
+- année : 2024
 - genre : Thriller psychologique
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -41,6 +43,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Jurassic Park
 - id : l-jurassic-park
 - par : Michael Crichton
+- année : 1990
 - genre : Faune et flore, thriller, science-fiction
 - possédé : non
 - source : Book club faune et flore
@@ -58,6 +61,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Là où chantent les écrevisses
 - id : l-ecrevisses
 - par : Delia Owens
+- année : 2018
 - genre : Faune et flore, contemporain, drame
 - possédé : non
 - envie livraddict : oui
@@ -76,6 +80,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Toutes les nuances de la nuit
 - id : l-nuances-de-la-nuit
 - par : Chris Whitaker
+- année : 2024
 - genre : Policier, thriller
 - possédé : non
 - envie livraddict : oui
@@ -94,6 +99,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### La Planète des singes
 - id : l-planete-des-singes
 - par : Pierre Boulle
+- année : 1963
 - genre : Faune et flore, science-fiction
 - possédé : non
 - envie livraddict : oui
@@ -112,6 +118,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### L'Espion français
 - id : l-espion-francais
 - par : Jack Beaumont
+- année : 2020
 - genre : Thriller, espionnage
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -128,6 +135,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Vol des cigognes
 - id : l-vol-des-cigognes
 - par : Jean-Christophe Grangé
+- année : 1994
 - genre : Faune et flore, thriller
 - possédé : non
 - source : Book club faune et flore
@@ -145,6 +153,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Surtensions
 - id : l-surtensions
 - par : Olivier Norek
+- année : 2016
 - genre : Policier
 - possédé : non
 - envie livraddict : oui
@@ -163,6 +172,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Wild
 - id : l-wild
 - par : Cheryl Strayed
+- année : 2012
 - genre : Faune et flore, histoire vraie
 - possédé : non
 - source : Book club faune et flore
@@ -180,6 +190,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Vindicta
 - id : l-vindicta
 - par : Cédric Sire
+- année : 2017
 - genre : Thriller
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -196,6 +207,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Les Sept Maris d'Evelyn Hugo
 - id : l-evelyn-hugo
 - par : Taylor Jenkins Reid
+- année : 2017
 - genre : Contemporain, romance
 - possédé : non
 - envie livraddict : oui
@@ -214,6 +226,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### L'Âme du mal
 - id : l-ame-du-mal
 - par : Maxime Chattam
+- année : 2002
 - genre : Thriller, policier
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -230,6 +243,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Dérive sanglante
 - id : l-derive-sanglante
 - par : William G. Tapply
+- année : 2004
 - genre : Faune et flore, policier
 - possédé : non
 - envie livraddict : oui
@@ -248,6 +262,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Dungeon Crawler Carl, tome 1
 - id : l-dungeon-crawler-carl
 - par : Matt Dinniman
+- année : 2020
 - genre : Science-fiction, humour
 - possédé : non
 - envie livraddict : oui
@@ -266,6 +281,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Les Lendemains
 - id : l-les-lendemains
 - par : Mélissa Da Costa
+- année : 2020
 - genre : Contemporain
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -282,6 +298,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### J'irai tuer pour vous
 - id : l-j-irai-tuer-pour-vous
 - par : Henri Loevenbruck
+- année : 2018
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -300,6 +317,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### On était des loups
 - id : l-on-etait-des-loups
 - par : Sandrine Collette
+- année : 2022
 - genre : Faune et flore, drame
 - possédé : non
 - source : Book club faune et flore
@@ -317,6 +335,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### La Colline
 - id : l-la-colline
 - par : Mathilde Beaussault
+- année : 2026
 - genre : Thriller
 - possédé : oui
 - envie livraddict : oui
@@ -331,6 +350,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Shutter Island
 - id : l-shutter-island
 - par : Dennis Lehane
+- année : 2003
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -349,6 +369,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Atomka
 - id : l-atomka
 - par : Franck Thilliez
+- année : 2012
 - genre : Policier, thriller
 - possédé : non
 - source : Nouveau
@@ -366,6 +387,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Les Garennes de Watership Down
 - id : l-watership-down
 - par : Richard Adams
+- année : 1972
 - genre : Faune et flore, aventure
 - possédé : non
 - envie livraddict : oui
@@ -384,6 +406,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### L'Assassin royal, tome 1 (Assassin's Apprentice)
 - id : l-assassin-royal-1
 - par : Robin Hobb
+- année : 1995
 - genre : Fantasy
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais, la trilogie entière)
@@ -400,6 +423,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Ma vie sans gravité
 - id : l-ma-vie-sans-gravite
 - par : Thomas Pesquet
+- année : 2022
 - genre : Histoire vraie
 - possédé : non
 - envie livraddict : oui
@@ -418,6 +442,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Leçons de chimie
 - id : l-lecons-de-chimie
 - par : Bonnie Garmus
+- année : 2022
 - genre : Contemporain
 - possédé : non
 - envie livraddict : oui
@@ -433,6 +458,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Cujo
 - id : l-cujo
 - par : Stephen King
+- année : 1981
 - genre : Faune et flore, horreur
 - possédé : non
 - source : Book club faune et flore
@@ -450,6 +476,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Nous sommes Légion (Nous sommes Bob, tome 1)
 - id : l-nous-sommes-legion
 - par : Dennis E. Taylor
+- année : 2016
 - genre : Science-fiction
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -466,6 +493,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Surface
 - id : l-surface
 - par : Olivier Norek
+- année : 2019
 - genre : Policier
 - possédé : non
 - envie livraddict : oui
@@ -484,6 +512,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Upgrade
 - id : l-upgrade
 - par : Blake Crouch
+- année : 2022
 - genre : Science-fiction, thriller
 - possédé : non
 - source : Nouveau
@@ -501,6 +530,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Grand Bordel de l'évolution
 - id : l-grand-bordel-evolution
 - par : Léo Grasset
+- année : 2021
 - genre : Faune et flore, vulgarisation
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -517,6 +547,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Retour de Carrie Soto
 - id : l-carrie-soto
 - par : Taylor Jenkins Reid
+- année : 2022
 - genre : Contemporain
 - possédé : non
 - envie livraddict : oui
@@ -535,6 +566,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### La Vérité sur l'affaire Harry Quebert
 - id : l-harry-quebert
 - par : Joël Dicker
+- année : 2012
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -553,6 +585,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Juste une ombre
 - id : l-juste-une-ombre
 - par : Karine Giebel
+- année : 2012
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -571,6 +604,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Into the Wild (Voyage au bout de la solitude)
 - id : l-into-the-wild
 - par : Jon Krakauer
+- année : 1996
 - genre : Faune et flore, histoire vraie
 - possédé : non
 - source : Book club faune et flore
@@ -588,6 +622,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### November 9
 - id : l-november-9
 - par : Colleen Hoover
+- année : 2015
 - genre : Romance
 - possédé : non
 - envie livraddict : oui
@@ -606,6 +641,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Chant du loup (Le Clan Bennett, tome 1)
 - id : l-clan-bennett-1
 - par : TJ Klune
+- année : 2016
 - genre : Fantasy, romance
 - possédé : non
 - envie livraddict : oui
@@ -624,6 +660,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Katie
 - id : l-katie
 - par : Michael McDowell
+- année : 1982
 - genre : Thriller, horreur
 - possédé : non
 - envie livraddict : oui
@@ -642,6 +679,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Les Fourmis
 - id : l-les-fourmis
 - par : Bernard Werber
+- année : 1991
 - genre : Faune et flore, science-fiction
 - possédé : non
 - source : Book club faune et flore
@@ -659,6 +697,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Tribunal des âmes
 - id : l-tribunal-des-ames
 - par : Donato Carrisi
+- année : 2011
 - genre : Policier
 - possédé : non
 - envie livraddict : oui
@@ -677,6 +716,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Une belle vie
 - id : l-une-belle-vie
 - par : Virginie Grimaldi
+- année : 2023
 - genre : Contemporain
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -693,6 +733,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Il est grand temps de rallumer les étoiles
 - id : l-rallumer-les-etoiles
 - par : Virginie Grimaldi
+- année : 2018
 - genre : Contemporain
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -709,6 +750,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Et toujours les forêts
 - id : l-et-toujours-les-forets
 - par : Sandrine Collette
+- année : 2020
 - genre : Faune et flore, science-fiction
 - possédé : non
 - source : Book club faune et flore
@@ -726,6 +768,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Meurtre de Roger Ackroyd (The Murder of Roger Ackroyd)
 - id : l-roger-ackroyd
 - par : Agatha Christie
+- année : 1926
 - genre : Policier, classique
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais)
@@ -742,6 +785,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Les Apparences (Gone Girl)
 - id : l-les-apparences
 - par : Gillian Flynn
+- année : 2012
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -760,6 +804,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Dans son silence
 - id : l-dans-son-silence
 - par : Alex Michaelides
+- année : 2019
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -778,6 +823,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Animal
 - id : l-animal-collette
 - par : Sandrine Collette
+- année : 2019
 - genre : Faune et flore, thriller
 - possédé : non
 - source : Book club faune et flore
@@ -795,6 +841,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Replay
 - id : l-replay
 - par : Ken Grimwood
+- année : 1986
 - genre : Science-fiction
 - possédé : non
 - envie livraddict : oui
@@ -813,6 +860,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Celle qui sait
 - id : l-celle-qui-sait
 - par : Riley Sager
+- année : 2023
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -829,6 +877,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Vertige
 - id : l-vertige
 - par : Franck Thilliez
+- année : 2011
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -847,6 +896,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Puzzle
 - id : l-puzzle
 - par : Franck Thilliez
+- année : 2013
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -862,6 +912,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### La Maison des voix
 - id : l-maison-des-voix
 - par : Donato Carrisi
+- année : 2019
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -880,6 +931,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### L'Espace d'un an (Les Voyageurs, tome 1)
 - id : l-espace-d-un-an
 - par : Becky Chambers
+- année : 2014
 - genre : Science-fiction
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -890,6 +942,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Tout le bleu du ciel
 - id : l-tout-le-bleu-du-ciel
 - par : Mélissa Da Costa
+- année : 2019
 - genre : Contemporain
 - possédé : non
 - envie livraddict : oui
@@ -908,6 +961,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Tueur de l'ombre
 - id : l-tueur-de-l-ombre
 - par : Claire Favan
+- année : 2011
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -926,6 +980,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Fourth Wing
 - id : l-fourth-wing
 - par : Rebecca Yarros
+- année : 2023
 - genre : Fantasy, romance
 - possédé : non
 - envie livraddict : oui
@@ -942,6 +997,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Les Fiancés de l'hiver (La Passe-miroir, tome 1)
 - id : l-passe-miroir-1
 - par : Christelle Dabos
+- année : 2013
 - genre : Fantasy
 - possédé : non
 - envie livraddict : oui
@@ -960,6 +1016,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Ready Player One
 - id : l-ready-player-one
 - par : Ernest Cline
+- année : 2011
 - genre : Science-fiction
 - possédé : non
 - envie livraddict : oui
@@ -978,6 +1035,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Meurtres pour rédemption
 - id : l-meurtres-pour-redemption
 - par : Karine Giebel
+- année : 2006
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -996,6 +1054,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Mon cœur a déménagé
 - id : l-mon-coeur-a-demenage
 - par : Michel Bussi
+- année : 2024
 - genre : Thriller
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -1012,6 +1071,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### The Night Circus (Le Cirque des rêves)
 - id : l-night-circus
 - par : Erin Morgenstern
+- année : 2011
 - genre : Fantasy
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -1028,6 +1088,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### L'Institut
 - id : l-institut
 - par : Stephen King
+- année : 2019
 - genre : Fantastique, thriller
 - possédé : non
 - envie livraddict : oui
@@ -1046,6 +1107,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Lui et moi
 - id : l-lui-et-moi
 - par : Alice Feeney
+- année : 2020
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -1064,6 +1126,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Défaillances systèmes (Journal d'un AssaSynth, tome 1)
 - id : l-assasynth-1
 - par : Martha Wells
+- année : 2017
 - genre : Science-fiction
 - possédé : non
 - envie livraddict : oui
@@ -1082,6 +1145,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Les Rivières pourpres
 - id : l-rivieres-pourpres
 - par : Jean-Christophe Grangé
+- année : 1998
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -1100,6 +1164,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### L'Analyste
 - id : l-l-analyste
 - par : John Katzenbach
+- année : 2002
 - genre : Thriller
 - possédé : non
 - envie livraddict : oui
@@ -1118,6 +1183,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Poète
 - id : l-le-poete
 - par : Michael Connelly
+- année : 1996
 - genre : Policier
 - possédé : non
 - envie livraddict : oui
@@ -1136,6 +1202,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Spin
 - id : l-spin
 - par : Robert Charles Wilson
+- année : 2005
 - genre : Science-fiction
 - possédé : non
 - envie livraddict : oui
@@ -1154,6 +1221,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### La Ballade de Lila K
 - id : l-lila-k
 - par : Blandine Le Callet
+- année : 2010
 - genre : Science-fiction
 - possédé : non
 - envie livraddict : oui
@@ -1172,6 +1240,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Olympus (Le Prix des étoiles, tome 2)
 - id : l-olympus
 - par : Gabriel Kerguelen
+- année : 2025
 - genre : Science-fiction
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -1187,6 +1256,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Guide du voyageur galactique
 - id : l-h2g2
 - par : Douglas Adams
+- année : 1979
 - genre : Science-fiction, humour
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -1203,6 +1273,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Les Démoniaques
 - id : l-les-demoniaques
 - par : Mattias Köping
+- année : 2016
 - genre : Thriller, noir
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -1213,6 +1284,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Crime de l'Orient-Express
 - id : l-orient-express
 - par : Agatha Christie
+- année : 1934
 - genre : Policier, classique
 - possédé : non
 - envie livraddict : oui
@@ -1231,6 +1303,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Bug humain
 - id : l-le-bug-humain
 - par : Sébastien Bohler
+- année : 2019
 - genre : Essai, sciences
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -1241,6 +1314,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Portrait de Dorian Gray
 - id : l-dorian-gray
 - par : Oscar Wilde
+- année : 1890
 - genre : Classique, fantastique
 - possédé : oui
 - envie livraddict : oui
@@ -1257,6 +1331,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### La Fille, seule (Ella Dark, tome 1)
 - id : l-la-fille-seule
 - par : Blake Pierce
+- année : 2020
 - genre : Thriller
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -1267,6 +1342,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Les Secrets de la femme de ménage
 - id : l-secrets-femme-de-menage
 - par : Freida McFadden
+- année : 2023
 - genre : Thriller psychologique
 - possédé : oui
 - source : Déjà sur ton Kindle
@@ -1282,6 +1358,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Le Sang des innocents
 - id : l-sang-des-innocents
 - par : S. A. Cosby
+- année : 2023
 - genre : Thriller, policier, roman noir
 - possédé : non
 - source : En cours
@@ -1298,6 +1375,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Silo
 - id : l-silo
 - par : Hugh Howey
+- année : 2011
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
@@ -1315,6 +1393,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Outreau, un cauchemar français
 - id : s-outreau
 - par : Série documentaire Netflix
+- années : 2024
 - genre : True crime
 - source : En cours
 - lot : 2026-12-12
@@ -1340,6 +1419,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### We Own This City
 - id : s-we-own-this-city
 - par : David Simon, minisérie HBO
+- années : 2022
 - genre : Drame policier
 - source : Nouveau
 - lot : 2026-12-12
@@ -1358,6 +1438,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### The Pitt
 - id : s-the-pitt
 - par : Série HBO
+- années : 2025–?
 - genre : Drame médical
 - source : Nouveau
 - lot : 2026-12-12
@@ -1376,6 +1457,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Time
 - id : s-time
 - par : Anthologie BBC, Jimmy McGovern
+- années : 2021–2023
 - genre : Drame carcéral
 - source : Nouveau
 - lot : 2026-12-12
@@ -1394,6 +1476,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Gangs of London
 - id : s-gangs-of-london
 - par : Gareth Evans
+- années : 2020–?
 - genre : Action, crime
 - source : Nouveau
 - lot : 2026-12-12
@@ -1412,6 +1495,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Dexter : Les Origines (Original Sin)
 - id : s-dexter-original-sin
 - par : Préquelle de Dexter
+- années : 2024–2025
 - genre : Thriller
 - source : Nouveau
 - lot : 2026-12-12
@@ -1430,6 +1514,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Engrenages
 - id : s-engrenages
 - par : Création Canal+
+- années : 2005–2020
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
@@ -1444,6 +1529,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Gomorra
 - id : s-gomorra
 - par : Série italienne
+- années : 2014–2021
 - genre : Crime
 - source : Nouveau
 - lot : 2026-12-12
@@ -1462,6 +1548,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Empathie
 - id : s-empathie
 - par : Florence Longpré, Québec
+- années : 2025–?
 - genre : Drame psychologique
 - source : Nouveau
 - lot : 2026-12-12
@@ -1480,6 +1567,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### L'Effondrement
 - id : s-leffondrement
 - par : Les Parasites, Canal+
+- années : 2019
 - genre : Anticipation
 - source : Ta liste d'envies
 - lot : 2026-12-12
@@ -1498,6 +1586,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### ZeroZeroZero
 - id : s-zerozerozero
 - par : Stefano Sollima
+- années : 2020
 - genre : Crime
 - source : Nouveau
 - lot : 2026-12-12
@@ -1516,6 +1605,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Yellowjackets
 - id : s-yellowjackets
 - par : Série Showtime
+- années : 2021–2027
 - genre : Mystère, thriller
 - source : Nouveau
 - lot : 2026-12-12
@@ -1534,6 +1624,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Blue Lights
 - id : s-blue-lights
 - par : Série BBC, Belfast
+- années : 2023–?
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
@@ -1552,6 +1643,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Babylon Berlin
 - id : s-babylon-berlin
 - par : Tom Tykwer
+- années : 2017–?
 - genre : Polar historique
 - source : Nouveau
 - lot : 2026-12-12
@@ -1570,6 +1662,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### This City Is Ours
 - id : s-this-city-is-ours
 - par : Série BBC
+- années : 2025–?
 - genre : Crime organisé
 - source : Nouveau
 - lot : 2026-12-12
@@ -1588,6 +1681,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### The White Lotus
 - id : s-the-white-lotus
 - par : Mike White, HBO
+- années : 2021–?
 - genre : Satire, drame
 - source : Nouveau
 - lot : 2026-12-12
@@ -1606,6 +1700,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### The Agency
 - id : s-the-agency
 - par : Remake américain
+- années : 2024–?
 - genre : Espionnage
 - source : Nouveau
 - lot : 2026-12-12
@@ -1624,6 +1719,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Validé
 - id : s-valide
 - par : Franck Gastambide
+- années : 2020–2025
 - genre : Drame, musique
 - source : Nouveau
 - lot : 2026-12-12
@@ -1642,6 +1738,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Sa majesté des mouches
 - id : s-sa-majeste-des-mouches
 - par : Minisérie BBC 2026
+- années : 2026
 - genre : Drame
 - source : Nouveau
 - lot : 2026-12-12
@@ -1660,6 +1757,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### B.R.I.
 - id : s-bri
 - par : Création Canal+
+- années : 2023–?
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
@@ -1678,6 +1776,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Ceci n'est pas un crime
 - id : s-ceci-nest-pas-un-crime
 - par : Belgique, Irlande
+- années : 2026
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
@@ -1692,6 +1791,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Désordres
 - id : s-desordres
 - par : Florence Foresti
+- années : 2022–?
 - genre : Comédie
 - source : Nouveau
 - lot : 2026-12-12
@@ -1710,6 +1810,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Prisoner
 - id : s-prisoner
 - par : Série britannique
+- années : 2026–?
 - genre : Thriller d'action
 - source : Nouveau
 - lot : 2026-12-12
@@ -1728,6 +1829,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Plaine orientale
 - id : s-plaine-orientale
 - par : Création Canal+, Corse
+- années : 2025–?
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
@@ -1746,6 +1848,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Possessions
 - id : s-possessions
 - par : France, Israël
+- années : 2020
 - genre : Thriller
 - source : Nouveau
 - lot : 2026-12-12
@@ -1764,6 +1867,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Dark
 - id : s-dark-revisionnage
 - par : Revisionnage
+- années : 2017–2020
 - genre : Mystère, science-fiction
 - source : En cours
 - lot : 2026-11-28
@@ -1783,6 +1887,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Counterpart
 - id : s-counterpart
 - par : 2 saisons, terminée
+- années : 2017–2019
 - genre : Espionnage, science-fiction
 - source : Ta liste d'envies
 - lot : 2026-11-28
@@ -1800,6 +1905,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Midnight Mass
 - id : s-midnight-mass
 - par : Mike Flanagan, minisérie
+- années : 2021
 - genre : Horreur
 - source : Ta liste d'envies
 - lot : 2026-11-28
@@ -1818,6 +1924,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Happy Valley
 - id : s-happy-valley
 - par : Polar britannique
+- années : 2014–2023
 - genre : Polar britannique
 - source : Ta liste d'envies
 - lot : 2026-11-28
@@ -1836,6 +1943,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Mare of Easttown
 - id : s-mare-of-easttown
 - par : Minisérie
+- années : 2021
 - genre : Polar
 - source : Nouveau
 - lot : 2026-11-28
@@ -1854,6 +1962,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Slow Horses
 - id : s-slow-horses
 - par : Espionnage britannique
+- années : 2022–?
 - genre : Espionnage
 - source : Ta liste d'envies
 - lot : 2026-11-28
@@ -1872,6 +1981,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### From
 - id : s-from
 - par : Série en cours
+- années : 2022–?
 - genre : Horreur, mystère
 - source : Ta liste d'envies
 - lot : 2026-11-28
@@ -1890,6 +2000,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Steins;Gate
 - id : s-steins-gate
 - par : Anime
+- années : 2011
 - genre : Anime, science-fiction
 - source : Ta liste d'envies
 - lot : 2026-11-28
@@ -1909,6 +2020,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - id : s-les-revenants
 - saisons : 8, 8
 - par : Fabrice Gobert, Canal+
+- années : 2012–2015
 - genre : Mystère, fantastique
 - source : Ta liste d'envies
 - lot : 2026-12-12
@@ -1927,6 +2039,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### The Devil's Hour
 - id : s-the-devils-hour
 - par : Tom Moran
+- années : 2022–2026
 - genre : Thriller, mystère
 - source : Ta liste d'envies
 - lot : 2026-11-28
@@ -1945,6 +2058,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### The Missing
 - id : s-the-missing
 - par : Harry et Jack Williams
+- années : 2014–2016
 - genre : Polar, drame
 - source : Ta liste d'envies
 - lot : 2026-11-28
@@ -1959,6 +2073,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Outer Range
 - id : s-outer-range
 - par : Brian Watkins
+- années : 2022–2024
 - genre : Western, mystère, science-fiction
 - source : Nouveau
 - lot : 2026-11-28
@@ -1977,6 +2092,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Hippocrate
 - id : s-hippocrate
 - par : Thomas Lilti, Canal+
+- années : 2018–?
 - genre : Drame médical
 - source : Ta liste d'envies
 - lot : 2026-12-12
@@ -1985,7 +2101,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 3
 - épisodes : 22
 - durée épisode : 52
-- statut : terminée
+- statut : en cours (saison 4 annoncée)
 - moyenne : 16,8
 - votes : 125
 - stats : Seriebox
@@ -1997,6 +2113,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Incendies
 - id : f-incendies
 - par : Denis Villeneuve, 2010
+- année : 2010
 - genre : Drame, mystère
 - source : Nouveau
 - lot : 2026-11-28
@@ -2012,6 +2129,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Memories of Murder
 - id : f-memories-of-murder
 - par : Bong Joon-ho, 2003
+- année : 2003
 - genre : Polar coréen
 - source : Nouveau
 - lot : 2026-11-28
@@ -2027,6 +2145,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Gone Baby Gone
 - id : f-gone-baby-gone
 - par : Ben Affleck, 2007
+- année : 2007
 - genre : Polar, drame
 - source : Nouveau
 - lot : 2026-11-28
@@ -2042,6 +2161,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### L'Accusé (Contratiempo)
 - id : f-contratiempo
 - par : Oriol Paulo, 2016
+- année : 2016
 - genre : Thriller espagnol
 - source : Nouveau
 - lot : 2026-11-28
@@ -2056,6 +2176,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Triangle
 - id : f-triangle
 - par : Christopher Smith, 2009
+- année : 2009
 - genre : Thriller fantastique
 - source : Nouveau
 - lot : 2026-11-28
@@ -2070,6 +2191,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Annihilation
 - id : f-annihilation
 - par : Alex Garland, 2018
+- année : 2018
 - genre : Science-fiction
 - source : Nouveau
 - lot : 2026-11-28
@@ -2085,6 +2207,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Blade Runner 2049
 - id : f-blade-runner-2049
 - par : Denis Villeneuve, 2017
+- année : 2017
 - genre : Science-fiction
 - source : Nouveau
 - lot : 2026-11-28
@@ -2100,6 +2223,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Everything Everywhere All at Once
 - id : f-eeaao
 - par : Daniel Kwan et Daniel Scheinert, 2022
+- année : 2022
 - genre : Science-fiction, comédie
 - source : Nouveau
 - lot : 2026-11-28
@@ -2115,6 +2239,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Comancheria (Hell or High Water)
 - id : f-comancheria
 - par : David Mackenzie, 2016
+- année : 2016
 - genre : Polar, western
 - source : Nouveau
 - lot : 2026-11-28
@@ -2130,6 +2255,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 ### Mademoiselle
 - id : f-mademoiselle
 - par : Park Chan-wook, 2016
+- année : 2016
 - genre : Thriller coréen
 - source : Nouveau
 - lot : 2026-11-28

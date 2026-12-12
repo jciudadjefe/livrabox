@@ -165,9 +165,9 @@ let db = null, files = null, mdRecos = null, mdState = "wait", dbRecos = [], tri
 const open = new Set(); // fiches dont le détail est ouvert
 const MD_PATH = "livrabox/recommendations/recos.md";
 // clé du .md -> champ. Même liste que scripts/recos_md.py.
-const MD_KEYS = {"id":"id","par":"by","genre":"genre","possédé":"owned","envie livraddict":"wish","source":"source","lot":"batch","ordre":"order","moyenne":"avg","votes":"votes","lecteurs":"readers","stats":"statsSource","saisons":"seasons","livraddict":"livraddict","seriebox":"seriebox","kindle":"shop","prix":"price","prix relevé le":"priceDate","pages":"pages","durée":"runtime","plateformes":"platforms","statut":"showStatus","nombre de saisons":"nSeasons","épisodes":"episodes","durée épisode":"epRuntime","pourquoi":"why"};
+const MD_KEYS = {"id":"id","par":"by","genre":"genre","possédé":"owned","envie livraddict":"wish","source":"source","lot":"batch","ordre":"order","moyenne":"avg","votes":"votes","lecteurs":"readers","stats":"statsSource","saisons":"seasons","livraddict":"livraddict","seriebox":"seriebox","kindle":"shop","prix":"price","prix relevé le":"priceDate","année":"year","années":"years","pages":"pages","durée":"runtime","plateformes":"platforms","statut":"showStatus","nombre de saisons":"nSeasons","épisodes":"episodes","durée épisode":"epRuntime","pourquoi":"why"};
 const MY_SUBS = /canal\+|prime video/i; // ses abonnements actuels (profil.md)
-const MD_NUM = new Set(["order","avg","votes","readers","price","pages","runtime","nSeasons","episodes","epRuntime"]);
+const MD_NUM = new Set(["order","year","avg","votes","readers","price","pages","runtime","nSeasons","episodes","epRuntime"]);
 const MD_SECTIONS = {"livres":"livre","séries":"serie","series":"serie","films":"film"};
 let filt = {own:null, genre:null, dispo:false};
 try { filt = Object.assign(filt, JSON.parse(localStorage.getItem("suivi-filtres") || "{}")); } catch(e){}
@@ -408,10 +408,10 @@ function statsLine(r){
   if (r.votes != null) bits.push("🗳️ " + fmtN(r.votes) + (r.votes > 1 ? " votes" : " vote"));
   if (r.readers != null) bits.push("👥 " + fmtN(r.readers) + " " + who);
   return el("div",{class:"stats"},
-    r.avg != null ? el("span",{class:"avg"}, String(r.avg).replace(".",","), el("small",null,"/20")) : null,
+    r.avg != null ? el("span",{class:"avg",title:"Moyenne " + (r.statsSource || "") + " sur 20"}, String(r.avg).replace(".",","), el("small",null,"/20")) : null,
     el("div",{class:"stats-txt"},
       r.genre ? el("span",{class:"genre"}, r.genre) : null,
-      r.avg != null ? el("span",{class:"src"}, "⭐ Moyenne " + (r.statsSource || "") + (bits.length ? " · " + bits.join(" · ") : "")) : null),
+      bits.length ? el("span",{class:"src"}, bits.join(" · ")) : null),
     r._imdb ? el("span",{class:"imdb",title:"Note IMDb sur 10"}, "IMDb " + r._imdb) : null);
 }
 
@@ -420,6 +420,8 @@ function platformsOf(r){ return (r.platforms || "").split(",").map(x => x.trim()
 function onMySubs(r){ return platformsOf(r).some(x => MY_SUBS.test(x)); }
 function factsLine(r){
   const bits = [];
+  const yr = r.years || r.year;
+  if (yr) bits.push("📅 " + String(yr).replace(/\s*[–-]\s*/, "–"));
   if (r.kind === "livre"){ if (r.pages) bits.push(fmtN(r.pages) + " pages"); }
   else if (r.kind === "film"){ if (r.runtime) bits.push(fmtMin(r.runtime)); }
   else {
@@ -448,7 +450,7 @@ function recoCard(r){
     el("div",{class:"top"},
       el("h3",{class:"title"}, icon(r.kind, r.genre), r.title),
       r.note != null ? el("span",{class:"score"}, String(r.note).replace(".",",")+" / 20") : null),
-    r.by ? el("div",{class:"by"}, r.by) : null,
+    r.by ? el("div",{class:"by"}, r.year ? r.by.replace(new RegExp(",\\s*" + r.year + "$"), "") : r.by) : null,
     statsLine(r),
     factsLine(r),
     recoLine(pw.reco),
