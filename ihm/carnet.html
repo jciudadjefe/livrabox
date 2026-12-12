@@ -364,6 +364,7 @@ function siteLinks(r){
 // Icône : celle du genre si on la reconnaît, sinon celle du type.
 const KIND_ICON = {livre:"📚", serie:"📺", film:"🎬", video:"▶️"};
 const GENRE_ICONS = [
+  [/faune|flore|nature/i,"🌿"],
   [/true crime|crime organis|mafia|gang/i,"🩸"],[/espion/i,"🕵️"],[/thriller|polar|suspense/i,"🔪"],[/policier|enquête|police/i,"🚔"],
   [/horreur|épouvante|fantastique|surnaturel/i,"👻"],[/science-fiction|sf|space|espace/i,"🚀"],[/fantasy/i,"🐉"],
   [/romance|amour|sentiment/i,"💕"],[/humour|comédie|drôle/i,"😂"],[/histor/i,"🏛️"],[/jeu vidéo|gaming/i,"🎮"],
