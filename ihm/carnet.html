@@ -113,6 +113,8 @@ form.add h3{margin:0;font-family:var(--display);font-size:1rem;grid-column:1/-1}
 .subs.yes{color:var(--ok);font-weight:600}
 .filters{display:flex;flex-direction:column;gap:8px}
 .filters .chip{min-height:30px;font-size:.8rem}
+.fgroup{border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.fgroup-lab{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700;margin:0 0 6px}
 .empty{color:var(--muted);text-align:center;padding:28px 12px;border:1px dashed var(--line);border-radius:12px}
 details.hist>summary{cursor:pointer;color:var(--muted);font-weight:600;font-size:.85rem;padding:6px 0}
 details.hist[open]>summary{margin-bottom:10px}
@@ -236,16 +238,18 @@ function seriesBar(items, kind){
   const counts = new Map(); for (const r of items) for (const g of genresOf(r)) counts.set(g, (counts.get(g)||0) + 1);
   if (filt.sgenre && !counts.has(filt.sgenre)) filt.sgenre = null;
   const gs = [...counts.entries()].sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0],"fr"));
+  const grp = (lab, kids) => el("div",{class:"fgroup",role:"group","aria-label":lab}, el("div",{class:"fgroup-lab"}, lab), el("div",{class:"chips"}, kids));
+  const plats = ["Canal+","Prime Video","Netflix"].filter(p => cnt(r => platOf(r).includes(p)));
+  const any = filt.splat || filt.sstat || filt.spop || filt.sgenre;
   return el("div",{class:"filters"},
-    el("div",{class:"chips",role:"group","aria-label":"Plateforme"},
-      fchip(!filt.splat && !filt.sstat && !filt.spop && !filt.sgenre, "Tous ("+items.length+")", () => { filt.splat = filt.sstat = filt.spop = filt.sgenre = null; setFilt("dispo", false); }),
-      ["Canal+","Prime Video","Netflix"].map(p => cnt(r => platOf(r).includes(p)) ? fchip(filt.splat === p, p+" ("+cnt(r => platOf(r).includes(p))+")", tog("splat", p)) : null),
-      fchip(!!filt.spop, "Populaires, 100 votes et plus ("+cnt(r => (r.votes||0) >= 100)+")", tog("spop", true))),
-    kind === "serie" ? el("div",{class:"chips",role:"group","aria-label":"Statut"},
-      fchip(filt.sstat === "fin", "Terminées ("+cnt(isEnded)+")", tog("sstat","fin")),
-      fchip(filt.sstat === "cours", "En cours ("+cnt(r => !isEnded(r))+")", tog("sstat","cours"))) : null,
-    gs.length ? el("div",{class:"chips genres",role:"group","aria-label":"Thème"},
-      gs.map(([g,n]) => fchip(filt.sgenre === g, g+" ("+n+")", tog("sgenre", g)))) : null);
+    el("div",{class:"chips"},
+      fchip(!any, "Tous ("+items.length+")", () => { filt.splat = filt.sstat = filt.spop = filt.sgenre = null; setFilt("dispo", false); })),
+    grp(kind === "serie" ? "Statut" : "Popularité", [
+      kind === "serie" ? fchip(filt.sstat === "fin", "Terminées ("+cnt(isEnded)+")", tog("sstat","fin")) : null,
+      kind === "serie" ? fchip(filt.sstat === "cours", "En cours ("+cnt(r => !isEnded(r))+")", tog("sstat","cours")) : null,
+      fchip(!!filt.spop, "Populaires, 100 votes et plus ("+cnt(r => (r.votes||0) >= 100)+")", tog("spop", true))]),
+    plats.length ? grp("Plateforme", plats.map(p => fchip(filt.splat === p, p+" ("+cnt(r => platOf(r).includes(p))+")", tog("splat", p)))) : null,
+    gs.length ? grp("Genre", gs.map(([g,n]) => fchip(filt.sgenre === g, g+" ("+n+")", tog("sgenre", g)))) : null);
 }
 function filterBar(items){
   const counts = new Map();
