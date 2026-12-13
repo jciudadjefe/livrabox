@@ -224,6 +224,29 @@ function saveDoc(coll, item, fields){
 function isOwned(r){ return r.owned != null ? !!r.owned : /kindle/i.test(r.source || ""); }
 function genresOf(r){ return (r.genre || "").split(/[,·\/]/).map(g => g.trim()).filter(g => g && !/^\d/.test(g)).map(g => g[0].toUpperCase() + g.slice(1).toLowerCase()); }
 function setFilt(k, v){ filt[k] = v; try { localStorage.setItem("suivi-filtres", JSON.stringify(filt)); } catch(e){} render(); }
+// Ce qu'il peut voir : Canal+ (formule Sport Premium, sans le catalogue « Canal+ Séries »), Prime Video, Netflix (via sa compagne).
+function canSeeP(x){ return /prime video|netflix/i.test(x) || (/canal\+/i.test(x) && !/canal\+\s*s[ée]ries/i.test(x)); }
+function canSee(r){ return platformsOf(r).some(canSeeP); }
+function platOf(r){ return [...new Set(platformsOf(r).filter(canSeeP).map(x => /prime/i.test(x) ? "Prime Video" : /netflix/i.test(x) ? "Netflix" : "Canal+"))]; }
+function isEnded(r){ const s = r.showStatus || ""; return /termin|arrêt|minisérie/i.test(s) && !/en cours/i.test(s); }
+function seriesBar(items, kind){
+  const fchip = (on, txt, fn) => el("button",{type:"button",class:"chip","aria-pressed":String(on),onclick:fn}, txt);
+  const tog = (k, v) => () => setFilt(k, filt[k] === v ? null : v);
+  const cnt = f => items.filter(f).length;
+  const counts = new Map(); for (const r of items) for (const g of genresOf(r)) counts.set(g, (counts.get(g)||0) + 1);
+  if (filt.sgenre && !counts.has(filt.sgenre)) filt.sgenre = null;
+  const gs = [...counts.entries()].sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0],"fr"));
+  return el("div",{class:"filters"},
+    el("div",{class:"chips",role:"group","aria-label":"Plateforme"},
+      fchip(!filt.splat && !filt.sstat && !filt.spop && !filt.sgenre, "Tous ("+items.length+")", () => { filt.splat = filt.sstat = filt.spop = filt.sgenre = null; setFilt("dispo", false); }),
+      ["Canal+","Prime Video","Netflix"].map(p => cnt(r => platOf(r).includes(p)) ? fchip(filt.splat === p, p+" ("+cnt(r => platOf(r).includes(p))+")", tog("splat", p)) : null),
+      fchip(!!filt.spop, "Populaires, 100 votes et plus ("+cnt(r => (r.votes||0) >= 100)+")", tog("spop", true))),
+    kind === "serie" ? el("div",{class:"chips",role:"group","aria-label":"Statut"},
+      fchip(filt.sstat === "fin", "Terminées ("+cnt(isEnded)+")", tog("sstat","fin")),
+      fchip(filt.sstat === "cours", "En cours ("+cnt(r => !isEnded(r))+")", tog("sstat","cours"))) : null,
+    gs.length ? el("div",{class:"chips genres",role:"group","aria-label":"Thème"},
+      gs.map(([g,n]) => fchip(filt.sgenre === g, g+" ("+n+")", tog("sgenre", g)))) : null);
+}
 function filterBar(items){
   const counts = new Map();
   for (const r of items) if (!filt.own || (filt.own === "oui") === isOwned(r)) for (const g of genresOf(r)) counts.set(g, (counts.get(g)||0) + 1);
@@ -643,12 +666,21 @@ function render(){
         shown = null;
       } else {
         const act = items.filter(r => !DONE_RECO.has(r.status));
-        const nSub = act.filter(onMySubs).length;
-        kids.push(el("div",{class:"chips",role:"group","aria-label":"Disponibilité"},
-          el("button",{type:"button",class:"chip","aria-pressed":String(!filt.dispo),onclick:()=>setFilt("dispo", false)},"Tous ("+act.length+")"),
-          el("button",{type:"button",class:"chip","aria-pressed":String(!!filt.dispo),onclick:()=>setFilt("dispo", !filt.dispo)},"Sur Canal+ ou Prime ("+nSub+")")));
-        if (filt.dispo) shown = items.filter(onMySubs);
-        shown = [...shown].sort((a,b) => (a.status === "en_cours" ? 0 : 1) - (b.status === "en_cours" ? 0 : 1) || scoreOf(b) - scoreOf(a) || (onMySubs(b)?1:0) - (onMySubs(a)?1:0) || (a.order||999)-(b.order||999));
+        const visible = act.filter(r => canSee(r) || r.status === "en_cours");
+        const hidden = act.filter(r => !visible.includes(r));
+        kids.push(seriesBar(visible, kind));
+        shown = visible.filter(r => (kind !== "serie" || !filt.sstat || (filt.sstat === "fin") === isEnded(r))
+          && (!filt.sgenre || genresOf(r).includes(filt.sgenre)) && (!filt.splat || platOf(r).includes(filt.splat))
+          && (!filt.spop || (r.votes||0) >= 100));
+        shown.sort((a,b) => (a.status === "en_cours" ? 0 : 1) - (b.status === "en_cours" ? 0 : 1) || scoreOf(b) - scoreOf(a) || (b.votes||0) - (a.votes||0));
+        shown = shown.concat(items.filter(r => DONE_RECO.has(r.status)));
+        if (hidden.length){
+          const hk = "hid:"+kind;
+          const d = el("details",{class:"hist",open:open.has(hk)||null,ontoggle:()=>{d.open?open.add(hk):open.delete(hk);}},
+            el("summary",null,"Pas dans tes abonnements ("+hidden.length+")"), el("div",{class:"list"}, hidden.map(recoCard)));
+          kids.push(...section(shown, recoCard, r => DONE_RECO.has(r.status), "Aucune reco avec ces filtres.", "Historique"), d);
+          shown = null;
+        }
       }
       if (shown) kids.push(...section(shown, recoCard, r => DONE_RECO.has(r.status),
         shown.length < items.length ? "Aucune reco active avec ces filtres." : "Pas de reco ici pour l'instant. Demande à Claude dans le projet Livrabox.", "Historique"));
