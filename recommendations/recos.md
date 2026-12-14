@@ -2108,6 +2108,177 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - seriebox : https://www.seriebox.com/serie/hippocrate.html
 - pourquoi : Note de reco : 7,5/10. Dans ta liste d'envies. Une création Canal+, comme Le Bureau des légendes (17). 8,0 sur IMDb.
 
+### Black Mirror (fin de la saison 7)
+- id : s-black-mirror
+- par : Charlie Brooker
+- années : 2011–?
+- genre : Science-fiction, anthologie
+- source : Ta liste Seriebox (en attente)
+- lot : 2026-12-14
+- ordre : 27
+- plateformes : Netflix
+- statut : en cours (saison 8 annoncée)
+- nombre de saisons : 7
+- épisodes : 33
+- durée épisode : 60
+- moyenne : 16,8
+- votes : 1326
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/black-mirror.html
+- pourquoi : Note de reco : 9/10. Tu en as vu 28 épisodes et mis 18. Il te reste surtout la saison 7. Épisodes indépendants : parfait à deux, un soir à la fois. 8,7 sur IMDb.
+
+### La Résidence (The Residence)
+- id : s-la-residence
+- par : Paul William Davies (production Shondaland)
+- années : 2025
+- genre : Enquête, comédie
+- source : Nouveau
+- lot : 2026-12-14
+- ordre : 28
+- plateformes : Netflix
+- statut : arrêtée après 1 saison (enquête bouclée)
+- nombre de saisons : 1
+- épisodes : 8
+- durée épisode : 58
+- moyenne : 16,0
+- votes : 179
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/the-residence.html
+- pourquoi : Note de reco : 8,5/10. Une enquête à l'ancienne, drôle, avec plein de suspects. Pour l'amateur de Loups Garous (18) et des jeux de rôle caché. L'enquête se boucle en une saison. 7,7 sur IMDb.
+
+### Adolescence
+- id : s-adolescence
+- par : Jack Thorne et Stephen Graham
+- années : 2025
+- genre : Drame, policier
+- source : Nouveau
+- lot : 2026-12-14
+- ordre : 29
+- plateformes : Netflix
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 4
+- durée épisode : 60
+- moyenne : 15,5
+- votes : 409
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/adolescence.html
+- pourquoi : Note de reco : 8,5/10. Quatre épisodes seulement. Pour qui a aimé Mindhunter (17) et Unbelievable (16). Pas de mafia ni de gangs. 8,1 sur IMDb.
+
+### Fallout
+- id : s-fallout
+- par : Jonathan Nolan et Lisa Joy
+- années : 2024–?
+- genre : Science-fiction, aventure
+- source : Nouveau
+- lot : 2026-12-14
+- ordre : 30
+- plateformes : Prime Video
+- statut : en cours (saison 3 annoncée)
+- nombre de saisons : 2
+- épisodes : 16
+- durée épisode : 57
+- moyenne : 15,9
+- votes : 360
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/fallout.html
+- pourquoi : Note de reco : 8/10. Sur ton Prime Video. La meilleure moyenne Seriebox du lot. Ton, humour noir et aventure, loin du polar. 8,3 sur IMDb.
+
+### 1899
+- id : s-1899
+- par : Baran bo Odar et Jantje Friese
+- années : 2022
+- genre : Mystère, science-fiction
+- source : Ta liste d'envies
+- lot : 2026-12-14
+- ordre : 31
+- plateformes : Netflix
+- statut : arrêtée après 1 saison
+- nombre de saisons : 1
+- épisodes : 8
+- durée épisode : 53
+- moyenne : 14,8
+- votes : 211
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/1899.html
+- pourquoi : Note de reco : 8/10. Par les créateurs de Dark (19). Dans ta liste d'envies. Une seule saison : Netflix n'a pas commandé la suite. 7,3 sur IMDb.
+
+### Bodies
+- id : s-bodies
+- par : Paul Tomalin
+- années : 2023
+- genre : Mystère, science-fiction, polar
+- source : Ta liste d'envies
+- lot : 2026-12-14
+- ordre : 32
+- plateformes : Netflix
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 8
+- durée épisode : 57
+- moyenne : 15,1
+- votes : 224
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/bodies.html
+- pourquoi : Note de reco : 8/10. Dans ta liste d'envies. Minisérie avec une fin écrite. Pour qui a aimé Dark (19) et Fringe (18). 7,3 sur IMDb.
+
+### La Chute de la maison Usher
+- id : s-usher
+- par : Mike Flanagan
+- années : 2023
+- genre : Horreur, drame
+- source : Nouveau
+- lot : 2026-12-14
+- ordre : 33
+- plateformes : Netflix
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 8
+- durée épisode : 62
+- moyenne : 15,1
+- votes : 201
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/the-fall-of-the-house-of-usher.html
+- pourquoi : Note de reco : 7,5/10. Par Mike Flanagan. Pour qui a aimé Hill House (17) et Bly Manor (16). 7,9 sur IMDb.
+
+### Double piège (Fool Me Once)
+- id : s-double-piege
+- par : Harlan Coben (adaptation)
+- années : 2024
+- genre : Thriller
+- source : Nouveau
+- lot : 2026-12-14
+- ordre : 34
+- plateformes : Netflix
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 8
+- durée épisode : 48
+- moyenne : 14,7
+- votes : 155
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/fool-me-once.html
+- pourquoi : Note de reco : 7/10. Thriller à twists, comme les McFadden que tu aimes. Facile à regarder à deux. 6,8 sur IMDb.
+
+### Invincible
+- id : s-invincible
+- par : Robert Kirkman
+- années : 2021–?
+- genre : Animation, super-héros
+- source : Ta liste d'envies
+- lot : 2026-12-14
+- ordre : 35
+- plateformes : Prime Video
+- statut : en cours
+- nombre de saisons : 4
+- épisodes : 32
+- durée épisode : 49
+- moyenne : 16,4
+- votes : 185
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/invincible.html
+- pourquoi : Note de reco : 6,5/10. Sur ton Prime Video, dans ta liste d'envies. Plutôt pour toi seul. Rien à voir avec les super-héros façon CW que tu lâches. 8,7 sur IMDb.
+
 ## Films
 
 ### Incendies
