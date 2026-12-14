@@ -2144,7 +2144,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 179
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/the-residence.html
-- pourquoi : Note de reco : 8,5/10. Une enquête à l'ancienne, drôle, avec plein de suspects. Pour l'amateur de Loups Garous (18) et des jeux de rôle caché. L'enquête se boucle en une saison. 7,7 sur IMDb.
+- pourquoi : Note de reco : 7/10. Une enquête drôle avec plein de suspects, pour l'amateur de Loups Garous (18). Mais À couteaux tirés t'avait laissé mitigé. L'enquête se boucle en une saison. 7,7 sur IMDb.
 
 ### Adolescence
 - id : s-adolescence
