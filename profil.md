@@ -36,7 +36,7 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 ### Films
 - **Twist et structure tordue** : *Usual Suspects* 19, *Seven* 19, *Memento*, *Fight Club*, *Shutter Island*, *Predestination*, *Le Prestige*, *Slevin*, *The Game*, *Who Am I*.
 - **Réalisateurs favoris** : **Christopher Nolan** (*Interstellar*, *Inception*, *Memento*, *Le Prestige*), **David Fincher** (*Seven*, *Fight Club*, *Gone Girl*, *The Game*), **Denis Villeneuve** (*Prisoners*, *Premier contact*), **Tarantino** (*Pulp Fiction*, *Reservoir Dogs*).
-- **Films d'émotion** : *La Vie est belle*, *Hatchi*, *Whiplash*, *La La Land*, *L'Odyssée de Pi*.
+- **Films d'émotion** : *La Vie est belle*, *Hatchi*, *Whiplash*, *La La Land*, *L'Odyssée de Pi*. *Patients* (Grand Corps Malade, vu avec ma chérie le 13/12/2026) : 16, très sympa et très touchant.
 - **Origines** : surtout des films américains, mais mes meilleures moyennes vont aux films allemands (15,9, avec *La Vague*, *Who Am I*, *La Vie des autres*). J'apprécie aussi le cinéma coréen (*Parasite*, *Okja*).
 - **Vu via le carnet** : *Everything Everywhere All at Once* fini (novembre 2026, pas encore noté).
 
