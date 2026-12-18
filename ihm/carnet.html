@@ -167,11 +167,12 @@ const DONE_CH = new Set(["adoptee","bof","pas_pour_moi"]);
 const ACHAT_STATUS = [["achete","Acheté","good"],["plus_tard","Plus tard"],["pas_interesse","Pas intéressé","bad"]];
 const DONE_ACHAT = new Set(["achete","pas_interesse"]);
 // Événements (concerts, sport auto, spectacles) à portée de route de Niort, ajoutés par Claude
-const EVT_STATUS = [["envie","Ça me tente"],["reserve","J'ai mes places","good"],["vu","J'y suis allé","good"],["pas_interesse","Pas intéressé","bad"]];
+const EVT_STATUS = [["envie","Ça me tente"],["reserve","J'ai mes places","good"],["vu","J'y suis allé","good"],["pas_interesse","Pas intéressé","bad"],["trop_loin","Trop loin","bad"],["trop_cher","Trop cher","bad"]];
+const EVT_NOPE = new Set(["pas_interesse","vu","trop_loin","trop_cher"]);
 const EVT_ICONS = {concert:"🖤", festival:"🎪", auto:"🏁", spectacle:"🎭"};
 function evtEnd(e){ return new Date((e.dateEnd || e.date || "2100-01-01") + "T23:59:00"); }
 function evtPast(e){ return evtEnd(e) < new Date(); }
-function evtDone(e){ return e.status === "pas_interesse" || e.status === "vu" || evtPast(e); }
+function evtDone(e){ return EVT_NOPE.has(e.status) || evtPast(e); }
 function evtWhen(e){
   const o = {weekday:"short", day:"numeric", month:"long"}, d = new Date(e.date+"T12:00:00");
   if (!e.dateEnd || e.dateEnd === e.date) return d.toLocaleDateString("fr-FR", Object.assign({year:"numeric"}, o));
@@ -601,6 +602,8 @@ function evtCard(e){
     el("div",{class:"where"}, "📍 ", el("b",null, e.city || ""), e.venue ? ", " + e.venue : "", e.drive ? "  ·  🚗 " + e.drive : ""),
     lines.length ? el("ul",{class:"why"}, lines.map(l => el("li",null,l))) : null,
     el("div",{class:"meta"},
+      e.priorite === 1 ? el("span",{class:"tag ok"}, "⭐ Immanquable") : null,
+      e.decouverte ? el("span",{class:"tag wish"}, "✨ Artiste à découvrir") : null,
       e.tickets ? el("span",{class:"tag kindle"}, e.tickets) : null,
       href ? el("a",{class:"site-link",href,target:"_blank",rel:"noopener"},"Infos et billets ↗") : null),
     chips(EVT_STATUS, e.status || null, v => write("evenements/"+e.id, () => db.doc("evenements/"+e.id).update({status:v, updatedAt:now(), integre:false})), "Ta décision"));
