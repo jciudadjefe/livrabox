@@ -68,6 +68,13 @@ Autres vidéos retirées par moi le 04/12/2026 (lot du vendredi) : Victoria Char
 
 Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épisode de jeu de rôle *Cyberpunk* de Bazar du Grenier (les formats JDR ne m'accrochent pas forcément).
 
+**Historique YouTube (Takeout du 12/12/2026, 90 derniers jours, environ 2 170 vidéos)** :
+- **La musique domine de loin** : coldwave, darkwave et synthpop (Brutalismus 3000, Lebanon Hanover, Boy Harsher, moonvampire, French Police, Twin Tribes, She Past Away, Mareux, Selofan, The Cure), plus Daft Punk, Gorillaz et System of a Down. YouTube me sert beaucoup de radio.
+- **Le sport auto** : F1 (Depielo, LucasParleF1, chaîne officielle F1, RMC Sport, Canal+ Sport) et sim racing (GTWorld).
+- **Les chaînes de vidéos que je regarde le plus** : Depielo et Depielo+, Dryv, Le Règlement (documentaires jeu vidéo, regardée une douzaine de fois depuis octobre), G Milgram, ARTE, JOYCA, Major Mouvement, Bazar du Grenier, Feldup, Aliens, OK Charlotte, Micode, Obscuria. Un peu de course à pied aussi (Running Addict).
+- **Recos testées** : vu dès le 12/12 « Il a t*é pour l'État français pendant 10 ans » (Fracture) et « Le projet troublant derrière ce mystérieux site web » (Ælyn). Les récits d'espionnage en témoignage et les mystères d'Internet marchent.
+- Scilabus et Le Règlement ne sont pas des découvertes pour moi : je les regardais déjà.
+
 **Recos YouTube** : je ne veux pas qu'on me propose les vidéos de mes abonnements, je les vois déjà. Je veux des vidéos de chaînes que je ne suis pas, choisies d'après mes goûts. Pas plus d'environ 25 vidéos à voir en même temps (12/12/2026) : mieux vaut remplacer les moins pertinentes par de meilleures que d'en ajouter.
 
 ## Ce que je n'aime pas

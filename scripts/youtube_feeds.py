@@ -14,11 +14,11 @@ import xml.etree.ElementTree as ET
 CHAINES = {
     "Joueur du Grenier": "UC_yP2DpIgs5Y1uWC0T03Chw",
     "Bazar du Grenier": "UCCMxHHciWRBBouzk-PGzmtQ",
-    "OK Charlotte": "UCdIo52I8rkYknjdoYKbRZIg",
+    "OK Charlotte": "UC4GRK0uZJ-cAoJNBusJE-QQ",
     "Benoît Le Corre": "UCr8f-mCR2qKrJRWJdtmQ-ZQ",
     "Depielo": "UCV4G8eTI0qxMbveC0rL3nkA",
     "Depielo+": "UCeGXJggnRMypSSkSh4I57bA",
-    "Dryv": "UCaG3wZg4JV5-kuv4A9vC5YQ",
+    "Dryv": "UCM4Ye6Lr2Dv765nLWCNTj8A",
     "Eric Flag": "UCPJJkwm48LGt7LC6tUZMWZQ",
     "Feldup": "UCQVaKQcp4OxSg1eC6SF3NTw",
     "Fouloscopie": "UCLXDNUOO3EQ80VmD9nQBHPg",
@@ -26,8 +26,23 @@ CHAINES = {
     "Les Revues du Monde": "UCnf0fDz1vTYW-sl36wbVMbg",
     "Obscuria": "UCiRXPBF5046g88LgXzVMzVQ",
     "Vzion": "UCUIGt6CyzmMMLkLiUlVz91A",
-    "Sylvinq": "UCb6MVtOClXQ5Q7NXMH0M1fg",
-    # "Aliens" (reportages) : chaîne non identifiée
+    "Sylvqin": "UCseGV3amBLISlIOMQodPfVQ",
+    "Aliens": "UC4d4LhJqD2WjRX3wGSM6_cw",
+    # Chaînes adoptées après les recos du 28/11/2026.
+    "Micode": "UCYnvxJ-PKiGXo_tYXpWAC-w",
+    # 18/12/2026 : l'export Takeout du 12/12 ne contient pas la liste des abonnements, seulement l'historique.
+    # IDs de Dryv, OK Charlotte, Sylvqin et Aliens corrigés d'après l'historique. Ajout des chaînes non musicales
+    # qu'il regarde souvent (90 derniers jours) : ce ne sont pas des découvertes.
+    "Le Règlement": "UCcqe1EHmdaLVBwfqk5OtmXw",
+    "LucasParleF1": "UCt25qnVXVq83duXaOZe5B5g",
+    "G Milgram": "UCAoUBng0Mfu0qn4lPimS6MA",
+    "GTWorld": "UC-yHapH6mW1ceZ_5PDUf1_g",
+    "JOYCA": "UCow2IGnug1l3Xazkrc5jM_Q",
+    "Major Mouvement": "UCsnRkRtbTyISkfGTGwM7VfQ",
+    "Running Addict": "UCmCDB-4GipeUL6N9o4gJLqA",
+    "Arthur Fu Bandini": "UCzWl8-BIuBjSdDnRwcMO2JQ",
+    "EGO": "UCxH16958KSxT4Z9yL_9JYtw",
+    "Scilabus": "UCeR8BYZS7IHYjk_9Mh5JgkA",
 }
 
 # Chaînes qu'il ne suit pas, d'où viennent les recos. Nom -> (id, genre).
@@ -49,7 +64,6 @@ DECOUVERTES = {
     "Pierre Croce": ("UCC_r3spMB5i5QKgtdNVO0OQ", "cinéma, humour"),
     "Monsieur Phi": ("UCqA8H22FwgBVcF3GJpp0MQw", "philo et paradoxes"),
     "Max Bird": ("UC-4WUubuVGowG_R7gdgesPA", "mystères et vulgarisation"),
-    "Scilabus": ("UCeR8BYZS7IHYjk_9Mh5JgkA", "psychologie et vulgarisation"),
     "ARTE": ("UCwI-JbGNsojunnHbFAc0M4Q", "reportages et documentaires"),
     # 11/12/2026 : candidates trop maigres en vidéos longues récentes, ajout de chaînes trouvées par recherche YouTube.
     "Ælyn": ("UCVLwqB_2VR2-khCqmV2NByQ", "mystères d'Internet"),
@@ -63,7 +77,7 @@ DECOUVERTES = {
     "Guibar": ("UC3XwDBO3dzyuPlTvRB-cGVg", "reportage immersif"),
     "Tibi Jones": ("UCSDx1E2Z9eDv0pEgW4_yubA", "reportage immersif"),
     "Léonard": ("UCWfxFVx8PSo6PejtcOR_69g", "reportage immersif"),
-    "Le Règlement": ("UCcqe1EHmdaLVBwfqk5OtmXw", "jeu vidéo, documentaires"),
+    # 18/12/2026 : Le Règlement (regardée 12 fois depuis octobre) et Scilabus (30 vidéos vues avant) passent dans CHAINES.
     "Conkerax": ("UCnyXbcCPqBOf_qXjyNF7dlg", "jeu vidéo, documentaires"),
     "Le Sous-Texte": ("UCAQbSQt1oEoEvC3508HgqIw", "cinéma et séries, analyses"),
 }
