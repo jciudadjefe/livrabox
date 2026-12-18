@@ -268,6 +268,23 @@ function seriesBar(items, kind){
     plats.length ? grp("Plateforme", plats.map(p => fchip(filt.splat === p, p+" ("+cnt(r => platOf(r).includes(p))+")", tog("splat", p)))) : null,
     gs.length ? grp("Genre", gs.map(([g,n]) => fchip(filt.sgenre === g, g+" ("+n+")", tog("sgenre", g)))) : null);
 }
+// Durée de route en minutes, lue dans "≈ 1h40 de Niort", "≈ 10 h de route"…
+function evtMin(e){ if (typeof e.driveMin === "number") return e.driveMin; const m = String(e.drive||"").match(/(\d+)\s*h\s*(\d+)?/); return m ? (+m[1])*60 + (+(m[2]||0)) : null; }
+const EVT_DIST = [["proche","Moins de 2 h", n => n != null && n <= 120],["moyen","2 à 4 h 30", n => n != null && n > 120 && n <= 270],["loin","Voyage", n => n == null || n > 270]];
+const EVT_TYPES = [["concert","Concerts", e => e.kind === "concert" || e.kind === "festival"],["auto","Sport auto", e => e.kind === "auto"],["spectacle","Spectacles", e => e.kind === "spectacle"]];
+function evtMatch(e){
+  const d = EVT_DIST.find(x => x[0] === filt.edist), t = EVT_TYPES.find(x => x[0] === filt.etype);
+  return (!d || d[2](evtMin(e))) && (!t || t[2](e));
+}
+function evtBar(items){
+  const fchip = (on, txt, fn) => el("button",{type:"button",class:"chip","aria-pressed":String(on),onclick:fn}, txt);
+  const tog = (k, v) => () => setFilt(k, filt[k] === v ? null : v);
+  const grp = (lab, kids) => el("div",{class:"fgroup",role:"group","aria-label":lab}, el("div",{class:"fgroup-lab"}, lab), el("div",{class:"chips"}, kids));
+  return el("div",{class:"filters"},
+    el("div",{class:"chips"}, fchip(!filt.edist && !filt.etype, "Tous ("+items.length+")", () => { filt.etype = null; setFilt("edist", null); })),
+    grp("Route depuis Niort", EVT_DIST.map(([k,lab,f]) => fchip(filt.edist === k, lab+" ("+items.filter(e => f(evtMin(e))).length+")", tog("edist", k)))),
+    grp("Type", EVT_TYPES.filter(([k,lab,f]) => items.some(f)).map(([k,lab,f]) => fchip(filt.etype === k, lab+" ("+items.filter(f).length+")", tog("etype", k)))));
+}
 function filterBar(items){
   const counts = new Map();
   for (const r of items) if (!filt.own || (filt.own === "oui") === isOwned(r)) for (const g of genresOf(r)) counts.set(g, (counts.get(g)||0) + 1);
@@ -665,6 +682,11 @@ function render(){
   if (t === "youtube"){
     if (loaded.youtube){
       const sorted = videos.filter(v => !HIDDEN_YT.has(v.status)).sort((a,b) => scoreOf(b) - scoreOf(a) || (a.priorite||2)-(b.priorite||2) || (b.publishedAt||b.addedAt||"").localeCompare(a.publishedAt||a.addedAt||""));
+      // Une seule playlist avec toutes les vidéos à voir (50 max), à ouvrir dans l'appli YouTube
+      const ids = sorted.filter(v => !DONE_YT.has(v.status) && /^[\w-]{11}$/.test(v.videoId||"")).map(v => v.videoId).slice(0, 50);
+      if (ids.length) kids.push(el("div",{class:"notice"},
+        el("a",{class:"btn",style:"display:inline-block;text-decoration:none",href:"https://www.youtube.com/watch_videos?video_ids="+ids.join(","),target:"_blank",rel:"noopener"},"▶️ Tout lire dans YouTube ("+ids.length+" vidéos)"),
+        el("div",{class:"scale",style:"margin-top:8px"},"Une playlist avec toutes tes vidéos à voir, dans l'ordre de la note. Si elle s'ouvre dans le navigateur, touche « Ouvrir l'application » en haut de la page YouTube.")));
       kids.push(...section(sorted, ytCard, v => DONE_YT.has(v.status),
         "Aucune vidéo à regarder. Chaque soir, Claude ajoute ici des vidéos de chaînes que tu ne suis pas, choisies d'après tes goûts.", "Vidéos déjà traitées"));
       if (false && chaines.length){
@@ -676,7 +698,9 @@ function render(){
   } else if (t === "evenements"){
     kids.push(el("div",{class:"notice"},"Concerts, sport auto et spectacles qui collent à tes goûts, à 2-4 h de route de Niort (ou plus loin quand ça vaut le coup). Ajoutés par Claude, classés par date. Les durées de route sont approximatives."));
     if (loaded.evenements){
-      const items = [...evenements].sort((a,b) => (a.date||"").localeCompare(b.date||"") || (a.priorite||2)-(b.priorite||2));
+      const all = [...evenements].sort((a,b) => (a.date||"").localeCompare(b.date||"") || (a.priorite||2)-(b.priorite||2));
+      kids.push(evtBar(all.filter(e => !evtDone(e))));
+      const items = all.filter(e => evtDone(e) || evtMatch(e));
       kids.push(...section(items, evtCard, evtDone, "Rien de prévu pour l'instant. Claude ajoutera ici les prochaines dates.", "Passés ou écartés"));
     } else kids.push(el("div",{class:"empty"},"Chargement des événements…"));
   } else if (t === "achats"){
