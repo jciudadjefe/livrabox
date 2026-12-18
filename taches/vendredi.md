@@ -19,6 +19,7 @@ Règles YouTube :
    - Aucune meilleure : n'ajoute rien. Priorités : environ un quart en 1, le reste en 2 et 3.
 7. Crée les nouvelles en un batch "set" sans if_version (doc_id `v-<videoId>`) : {url:"https://www.youtube.com/watch?v=<videoId>", videoId, title, channel, genre, status:"a_voir", avis:null, note:null, comment:"", from:"claude", priorite, why:"Note de reco : X/10. <une ou deux phrases courtes sans spoil>", publishedAt (date exacte du flux, ISO), views (entier), statsDate (AAAA-MM-JJ), addedAt, updatedAt, integre:false}.
 8. Rafraîchis `views` et `statsDate` des vidéos en `a_voir` avec `python3 scripts/youtube_stats.py <videoId> ...` (update, if_version) ; remplace un publishedAt qui finit par T00:00:00Z.
+8 bis. **Vraie playlist YouTube** : si les variables YT_CLIENT_ID, YT_CLIENT_SECRET et YT_REFRESH_TOKEN existent, lance `python3 scripts/youtube_playlist.py sync <videoId des vidéos a_voir, triées par note, 50 max>`. La playlist privée « À voir (Claude) » de son compte contient alors exactement ces vidéos : il la retrouve dans l'appli YouTube (Bibliothèque). Si les variables manquent ou que le script échoue, passe au lien watch_videos de l'étape 10 et dis en une ligne pourquoi.
 9. **Événements** (collection `evenements`, schéma dans CLAUDE.md). Cherche sur le web (WebSearch, WebFetch ; songkick.com, lebanonhanover.com, jds.fr, infoconcert.com, festapp.io sont lisibles ; bandsintown et stereoboard non) les nouvelles dates à venir :
    - concerts de ses artistes (cold wave, darkwave, synthpop : Lebanon Hanover, Boy Harsher, She Past Away, Brutalismus 3000, moonvampire, French Police, Twin Tribes, Mareux, Selofan, Molchat Doma, The Cure, Crystal Castles…, plus ceux de l'historique) ;
    - concerts d'artistes proches qu'il n'écoute pas encore (`decouverte: true`, `why` « Pour toi si tu aimes X ») ;
@@ -27,6 +28,6 @@ Règles YouTube :
 10. **Message final** (c'est son rappel : il ne veut ni agenda ni Todoist, il lit ce fil grâce à la notification). Commence par « Ce qu'il y a à regarder cette semaine », puis, en phrases courtes :
    - les événements ajoutés (titre, date, ville, temps de route) ;
    - les billetteries à surveiller : événements `envie` ou priorité 1 dont la billetterie ouvre ou ferme dans les 3 semaines, ou qui ont lieu dans le mois ;
-   - le lien de la playlist de toutes les vidéos `a_voir` triées par note : `https://www.youtube.com/watch_videos?video_ids=ID1,ID2,…` (50 max), avec le nombre de vidéos et 2 ou 3 titres phares ;
+   - la playlist : si l'étape 8 bis a marché, « Ta playlist « À voir (Claude) » est à jour dans l'appli YouTube (Bibliothèque) » avec son lien `https://www.youtube.com/playlist?list=…` ; sinon le lien `https://www.youtube.com/watch_videos?video_ids=ID1,ID2,…` (50 max). Ajoute le nombre de vidéos et 2 ou 3 titres phares ;
    - en une ligne : historique Takeout lu ou non, vidéos remplacées.
    Termine par un lien vers le Suivi Médias. Pas plus de 12 lignes.
