@@ -47,6 +47,7 @@ h2{font-family:var(--display);font-weight:500;font-size:1.05rem;margin:10px 0 0;
 .list{display:flex;flex-direction:column;gap:10px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .card.done{opacity:.86}
+.card.compact{padding:12px 14px;gap:8px}
 .top{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
 .ico{margin-right:6px;font-size:1.05em}
 .views{font-family:var(--mono);font-size:.82rem;color:var(--fg)}
@@ -358,7 +359,7 @@ function seriesBar(items, kind){
       fchip(!any, "Tous ("+items.length+")", () => { filt.splats = []; filt.sstat = filt.spop = filt.sgenre = null; setFilt("dispo", false); })),
     grp(kind === "serie" ? "Statut" : "Popularité", [
       kind === "serie" ? fchip(filt.sstat === "fin", "Terminées ("+cnt(isEnded)+")", tog("sstat","fin")) : null,
-      kind === "serie" ? fchip(filt.sstat === "cours", "En cours ("+cnt(r => !isEnded(r))+")", tog("sstat","cours")) : null,
+      kind === "serie" ? fchip(filt.sstat === "cours", "Encore en diffusion ("+cnt(r => !isEnded(r))+")", tog("sstat","cours")) : null,
       fchip(!!filt.spop, "Populaires, 100 votes et plus ("+cnt(r => (r.votes||0) >= 100)+")", tog("spop", true))]),
     plats.length ? grp("Plateformes (plusieurs choix possibles)", [
       tv.length === 2 ? fchip(tvOn, "📺 Ma télé : Canal+ et Prime ("+cnt(inSel(tv))+")", () => setFilt("splats", tvOn ? [] : tv.slice())) : null,
@@ -585,7 +586,7 @@ function factsLine(r){
   if (r.kind === "livre"){ if (r.pages) bits.push(fmtN(r.pages) + " pages"); }
   else if (r.kind === "film"){ if (r.runtime) bits.push(fmtMin(r.runtime)); }
   else {
-    if (r.showStatus) bits.push(r.showStatus[0].toUpperCase() + r.showStatus.slice(1));
+    if (r.showStatus) bits.push((isEnded(r) ? "✅ " : "📡 ") + (/^en cours$/i.test(r.showStatus.trim()) ? "Encore en diffusion" : r.showStatus[0].toUpperCase() + r.showStatus.slice(1)));
     if (r.nSeasons) bits.push(r.nSeasons + (r.nSeasons > 1 ? " saisons" : " saison"));
     if (r.episodes) bits.push(r.episodes + " épisodes");
     if (r.epRuntime) bits.push(fmtMin(r.epRuntime) + " par épisode");
@@ -602,6 +603,35 @@ function factsLine(r){
   return kids.length ? el("div",{class:"facts"}, kids) : null;
 }
 
+function statusList(kind){
+  const lab = kind === "serie" ? "Je la regarde" : kind === "film" ? "Je le regarde" : "Je le lis";
+  return RECO_STATUS.map(x => x[0] === "en_cours" ? [x[0], lab, x[2]] : x);
+}
+function airBadge(r){
+  if (r.kind !== "serie" || !r.showStatus) return null;
+  return isEnded(r) ? el("span",{class:"tag muted"},"✅ Série terminée") : el("span",{class:"tag"},"📡 Encore en diffusion");
+}
+// Fiche compacte d'une œuvre que tu es en train de regarder : juste l'épisode suivant et l'essentiel.
+function watchCard(r){
+  const pf = platKeys(r).filter(k => SEEN_BY_ME.has(k)).map(k => PLAT_BY[k].name.replace(/ \(.*/,""));
+  const hk = "w"+r.id;
+  const more = el("details",{class:"hist",open:open.has(hk)||null,ontoggle:()=>{more.open?open.add(hk):open.delete(hk);}},
+    el("summary",null,"Changer le statut ou noter"),
+    el("div",{class:"detail",style:"border:0;padding:0"},
+      chips(statusList(r.kind), r.status || null, v => {
+        if (v && NEEDS_NOTE.has(v)) open.add("r"+r.id);
+        const upd = {status:v, updatedAt:now(), integre:false};
+        upd.snoozeUntil = v === "plus_tard" ? inDays(SNOOZE_DAYS) : null;
+        write("recos/"+r.id, () => saveDoc("recos", r, upd));
+      }, "Où tu en es"),
+      noteEditor(r, "recos")));
+  return el("article",{class:"card compact"},
+    el("div",{class:"top"},
+      el("h3",{class:"title"}, icon(r.kind, r.genre), r.title),
+      el("div",{class:"meta"}, airBadge(r), pf.map(p => el("span",{class:"tag ok"}, p)))),
+    trackerBlock(r),
+    more);
+}
 function recoCard(r){
   const pw = parseWhy(r.why); r = Object.assign({}, r, {_imdb: pw.imdb});
   const done = DONE_RECO.has(r.status);
@@ -622,7 +652,7 @@ function recoCard(r){
       r.integre && r.status ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null),
     siteLinks(r),
     trackerBlock(r),
-    chips(RECO_STATUS, r.status || null, v => {
+    chips(statusList(r.kind), r.status || null, v => {
       if (v && NEEDS_NOTE.has(v)) open.add("r"+r.id);
       const upd = {status:v, updatedAt:now(), integre:false};
       upd.snoozeUntil = v === "plus_tard" ? inDays(SNOOZE_DAYS) : null;
@@ -1206,7 +1236,7 @@ function render(){
       const items = recos.filter(r => r.kind === kind).sort((a,b) => (b.batch||"").localeCompare(a.batch||"") || (a.order||0)-(b.order||0));
       const batch = items[0] && items[0].batch;
       if (mdState === "fail") kids.push(el("div",{class:"notice"},"Le fichier recos.md n'a pas pu être lu ici : la page affiche la copie gardée dans sa base."));
-      if (batch) kids.push(el("div",{class:"notice"},"Recos du "+new Date(batch+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"})+". Zéro spoil : chaque reco est justifiée par tes notes, jamais par l'histoire."));
+      if (false && batch) kids.push(el("div",{class:"notice"},"Recos du "+new Date(batch+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"})+". Zéro spoil : chaque reco est justifiée par tes notes, jamais par l'histoire."));
       let shown = items;
       if (kind === "livre"){
         // Toutes les recos actives sont classées par ordre de préférence ; on en montre BOOKS_SHOWN.
@@ -1227,7 +1257,13 @@ function render(){
         }
         shown = null;
       } else {
-        const act = items.filter(r => !DONE_RECO.has(r.status));
+        const watching = items.filter(r => r.status === "en_cours").sort((a,b) => (b.updatedAt||"").localeCompare(a.updatedAt||""));
+        if (watching.length){
+          kids.push(el("h2",null,"▶️ Je regarde ("+watching.length+")"));
+          kids.push(el("div",{class:"list"}, watching.map(watchCard)));
+          kids.push(el("h2",null, kind === "serie" ? "📋 Séries à voir" : "📋 Films à voir"));
+        }
+        const act = items.filter(r => !DONE_RECO.has(r.status) && r.status !== "en_cours");
         const visible = act;
         const hidden = [];
         kids.push(seriesBar(visible, kind));
