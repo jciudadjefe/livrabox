@@ -122,6 +122,31 @@ details.hist[open]>summary{margin-bottom:10px}
 .when{font-family:var(--mono);font-size:.82rem;font-weight:500;padding:3px 9px;border-radius:8px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
 .where{font-size:.88rem;color:var(--muted)}
 .where b{color:var(--fg);font-weight:600}
+.search{display:flex;gap:8px;align-items:center}
+.search input{font-size:17px;padding:11px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface)}
+.res{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.res .rt{font-family:var(--display);font-weight:700;font-size:1rem;line-height:1.25;margin:0;overflow-wrap:anywhere}
+.res .alt{color:var(--muted);font-weight:400;font-size:.85rem;margin-left:6px}
+.res .rm{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:.84rem;color:var(--muted)}
+.res .rm b{color:var(--fg);font-weight:600}
+.mynote{font-family:var(--mono);font-size:.8rem;padding:1px 8px;border-radius:6px;background:var(--ok-soft);color:var(--ok)}
+.pcard{border-left:5px solid var(--pc,var(--line))}
+.pcard.mine{background:linear-gradient(0deg,var(--surface),var(--surface)),var(--ok-soft)}
+.price{font-family:var(--mono);font-size:1.25rem;font-weight:500;white-space:nowrap}
+.price small{font-size:.72rem;color:var(--muted);margin-left:2px}
+.formules{font-size:.84rem;color:var(--muted);margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 14px}
+.big{display:flex;gap:18px;flex-wrap:wrap}
+.big div{display:flex;flex-direction:column}
+.big b{font-family:var(--mono);font-size:1.5rem;font-weight:500;line-height:1.1}
+.big span{font-size:.78rem;color:var(--muted)}
+.tlist{display:flex;flex-direction:column;gap:4px;margin:0;padding:0;list-style:none}
+.tlist li{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;font-size:.92rem}
+.tlist button{font:inherit;font-weight:600;background:none;border:0;padding:0;color:var(--fg);cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.tlist button:hover{text-decoration-color:var(--accent)}
+.sc{font-family:var(--mono);font-size:.78rem;color:var(--accent)}
+.tag.only{background:var(--warn-soft);color:var(--warn)}
+.plan{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:.92rem;display:flex;flex-direction:column;gap:4px}
+.plan b{font-weight:700}
 @media (prefers-reduced-motion:no-preference){.card{transition:opacity .2s}}
 </style>
 
@@ -135,6 +160,8 @@ details.hist[open]>summary{margin-bottom:10px}
       <a href="#series" data-tab="series" style="--k:var(--serie)"><span aria-hidden="true">📺</span> Séries <span class="n" id="n-series">0</span></a>
       <a href="#films" data-tab="films" style="--k:var(--film)"><span aria-hidden="true">🎬</span> Films <span class="n" id="n-films">0</span></a>
       <a href="#evenements" data-tab="evenements" style="--k:var(--accent)"><span aria-hidden="true">🎟️</span> Événements <span class="n" id="n-evenements">0</span></a>
+      <a href="#plateformes" data-tab="plateformes" style="--k:var(--serie)"><span aria-hidden="true">📡</span> Plateformes</a>
+      <a href="#rechercher" data-tab="rechercher" style="--k:var(--accent)"><span aria-hidden="true">🔎</span> Rechercher</a>
     </nav>
   </div>
 </header>
@@ -186,6 +213,43 @@ const MD_PATH = "livrabox/recommendations/recos.md";
 // clé du .md -> champ. Même liste que scripts/recos_md.py.
 const MD_KEYS = {"id":"id","par":"by","genre":"genre","possédé":"owned","envie livraddict":"wish","source":"source","lot":"batch","ordre":"order","moyenne":"avg","votes":"votes","lecteurs":"readers","stats":"statsSource","saisons":"seasons","livraddict":"livraddict","seriebox":"seriebox","kindle":"shop","prix":"price","prix relevé le":"priceDate","année":"year","années":"years","pages":"pages","durée":"runtime","plateformes":"platforms","statut":"showStatus","nombre de saisons":"nSeasons","épisodes":"episodes","durée épisode":"epRuntime","pourquoi":"why"};
 const MY_SUBS = /canal\+|prime video/i; // ses abonnements actuels (profil.md)
+// Plateformes de streaming en France. Prix relevés le 19/12/2026 (resilier.com 03/12/2026, bbox-mag 07/10/2026), indicatifs.
+// mine : "oui" (son abonnement), "cherie" (Netflix de sa compagne), "gratuit". price : prix mini par mois, null = inconnu.
+const PRICE_DATE = "2026-12-19";
+const PLATFORMS = [
+  {k:"canal", name:"Canal+", ico:"⚫", color:"#111", mine:"oui", price:null, formules:["Ta formule : Canal+ Sport Premium"], note:"Une partie du catalogue rangé « Canal+ » par JustWatch n'est pas dans ta formule.", jw:"canal-plus"},
+  {k:"prime", name:"Prime Video", ico:"📦", color:"#1A98FF", mine:"oui", price:6.99, formules:["Avec pub 6,99 € (ou 69,90 €/an, livraisons Amazon incluses)","Sans pub : 1,99 € de plus"], note:"Ton abonnement Prime arrive bientôt à échéance.", jw:"amazon-prime-video"},
+  {k:"netflix", name:"Netflix", ico:"🟥", color:"#E50914", mine:"cherie", price:7.99, formules:["Avec pub 7,99 €","Standard 14,99 €"], note:"Celui de ta chérie : pour les séries à deux.", jw:"netflix"},
+  {k:"hbo", name:"HBO Max", ico:"🟪", color:"#5822B4", price:6.99, formules:["Basic avec pub 6,99 €","Standard 10,99 €","Premium 15,99 €"], note:"Existe aussi en option dans Prime Video (HBO Max Amazon Channel).", jw:"hbo-max"},
+  {k:"paramount", name:"Paramount+", ico:"⛰️", color:"#0064FF", price:7.99, formules:["Standard 7,99 €"], note:"Existe aussi en option dans Prime Video.", jw:"paramount-plus"},
+  {k:"apple", name:"Apple TV", ico:"🍎", color:"#555", price:9.99, formules:["Formule unique 9,99 €, sans pub"], jw:"apple-tv-plus"},
+  {k:"disney", name:"Disney+", ico:"🏰", color:"#113CCF", price:6.99, formules:["Avec pub 6,99 €","Standard 10,99 €","Premium 15,99 €"], jw:"disney-plus"},
+  {k:"canalseries", name:"Canal+ Séries / Ciné Séries", ico:"⚪", color:"#888", price:null, formules:["Bouquet Ciné Séries 34,99 € sans engagement (24,99 € la 1re année avec 24 mois d'engagement)","Inclut Netflix, HBO Max, Apple TV et Paramount+"], note:"Le catalogue Canal+ qui manque à ta formule (Engrenages, Les Revenants, L'Effondrement…).", jw:"canal-plus-series", bundle:["canalseries","netflix","hbo","apple","paramount"]},
+  {k:"free", name:"Gratuit (Arte, TF1+, france.tv, M6+)", ico:"🆓", color:"var(--ok)", mine:"gratuit", price:0, formules:["Gratuit, avec pub sur TF1+ et M6+"]},
+  {k:"vod", name:"Location ou achat (VOD)", ico:"🎟️", color:"var(--muted)", price:null, formules:["À l'acte : Canal VOD, Apple, Google, Prime Video…"], note:"Pratique pour un film ou une saison isolée."},
+  {k:"autre", name:"Autres (Molotov, SFR Play, OCS…)", ico:"📺", color:"var(--line)", price:null, formules:["Prix non relevés"]}
+];
+const PLAT_BY = Object.fromEntries(PLATFORMS.map(p => [p.k, p]));
+// Texte libre du .md (« Canal+ (2 saisons) », « HBO Max (ou option HBO Max sur Prime Video) »…) -> clé de plateforme.
+function platKey(x){
+  if (/location|achat|vod/i.test(x)) return "vod";
+  if (/canal\+\s*s[ée]ries|pas dans ta formule/i.test(x)) return "canalseries";
+  if (/canal\+/i.test(x)) return "canal";
+  if (/^\s*hbo/i.test(x)) return "hbo";
+  if (/prime/i.test(x)) return "prime";
+  if (/netflix/i.test(x)) return "netflix";
+  if (/paramount/i.test(x)) return "paramount";
+  if (/apple/i.test(x)) return "apple";
+  if (/disney/i.test(x)) return "disney";
+  if (/arte|tf1|france\.?tv|m6/i.test(x)) return "free";
+  return "autre";
+}
+function platKeys(r){ return [...new Set(platformsOf(r).map(platKey))]; }
+const SEEN_BY_ME = new Set(["canal","prime","netflix","free"]);
+function fmtEur(n){ return n === 0 ? "Gratuit" : n.toFixed(2).replace(".",",") + " €"; }
+function norm(s){ return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+let bib = null, bibState = "wait", query = "", sfilt = {kind:null, from:null};
+const BIB_PATH = "livrabox/data/bibliotheque.json";
 const MD_NUM = new Set(["order","year","avg","votes","readers","price","pages","runtime","nSeasons","episodes","epRuntime"]);
 const MD_SECTIONS = {"livres":"livre","séries":"serie","series":"serie","films":"film"};
 let filt = {own:null, genre:null, dispo:false};
@@ -204,7 +268,7 @@ function el(tag, attrs, ...kids){
   for (const k of kids.flat()) if (k != null && k !== false) e.append(k.nodeType ? k : document.createTextNode(String(k)));
   return e;
 }
-function tab(){ const h = location.hash.slice(1); return ["youtube","livres","series","films","evenements"].includes(h) ? h : "youtube"; }
+function tab(){ const h = location.hash.slice(1); return ["youtube","livres","series","films","evenements","plateformes","rechercher"].includes(h) ? h : "youtube"; }
 function now(){ return new Date().toISOString(); }
 
 function parseMd(text){
@@ -664,6 +728,171 @@ function section(items, cardFn, isDone, emptyText, histLabel){
   return out;
 }
 
+// ---------- Plateformes : ce qui t'intéresse sur chaque abonnement, et à quel prix ----------
+function wantedScreen(){ return recos.filter(r => (r.kind === "serie" || r.kind === "film") && !DONE_RECO.has(r.status) && !isSnoozed(r) && platformsOf(r).length); }
+function goSearch(q){ query = q; sfilt = {kind:null, from:null}; if (location.hash === "#rechercher") render(); else location.hash = "rechercher"; window.scrollTo(0,0); }
+function titleList(items, pk){
+  const SHOW = 8, row = r => {
+    const others = platKeys(r).filter(k => k !== pk);
+    const only = !SEEN_BY_ME.has(pk) && !others.some(k => SEEN_BY_ME.has(k));
+    const sc = scoreOf(r);
+    return el("li",null,
+      el("span",{"aria-hidden":"true"}, r.kind === "film" ? "🎬" : "📺"),
+      el("button",{type:"button",onclick:() => goSearch(r.title)}, r.title),
+      sc >= 0 ? el("span",{class:"sc"}, String(sc).replace(".",",")+"/10") : null,
+      r.status === "en_cours" ? el("span",{class:"tag ok"},"En cours") : null,
+      only ? el("span",{class:"tag only"},"Pas chez toi") : null);
+  };
+  const ul = el("ul",{class:"tlist"}, items.slice(0, SHOW).map(row));
+  if (items.length <= SHOW) return ul;
+  const hk = "pl:"+pk;
+  const d = el("details",{class:"hist",open:open.has(hk)||null,ontoggle:()=>{d.open?open.add(hk):open.delete(hk);}},
+    el("summary",null,"Voir les "+(items.length - SHOW)+" autres"), el("ul",{class:"tlist"}, items.slice(SHOW).map(row)));
+  return el("div",null, ul, d);
+}
+function platformsView(){
+  const out = [];
+  out.push(el("div",{class:"notice"},"Tes séries et films conseillés, rangés par plateforme, avec le prix de chaque abonnement. Dispos vérifiées sur JustWatch au moment de la reco. Prix relevés le "+frDate(PRICE_DATE)+", indicatifs."));
+  if (!loaded.recos){ out.push(el("div",{class:"empty"},"Chargement de tes recos…")); return out; }
+  const wanted = wantedScreen();
+  const by = new Map(PLATFORMS.map(p => [p.k, []]));
+  for (const r of wanted) for (const k of platKeys(r)) by.get(k).push(r);
+  for (const arr of by.values()) arr.sort((a,b) => (a.status === "en_cours" ? 0 : 1) - (b.status === "en_cours" ? 0 : 1) || scoreOf(b) - scoreOf(a));
+  const outside = r => !platKeys(r).some(k => SEEN_BY_ME.has(k));
+  const stat = k => { const arr = by.get(k); return {n: arr.length, only: arr.filter(outside).length, avg: arr.length ? arr.reduce((s,r) => s + Math.max(0, scoreOf(r)), 0) / arr.length : 0}; };
+  // Le bon plan : l'abonnement payant hors des tiens qui débloque le plus de titres introuvables ailleurs, par euro.
+  const cands = PLATFORMS.filter(p => !p.mine && p.price && stat(p.k).only).map(p => ({p, s: stat(p.k)})).sort((a,b) => b.s.only / b.p.price - a.s.only / a.p.price);
+  const nOut = wanted.filter(outside).length;
+  const plan = [el("div",null, el("b",null, wanted.length+" séries et films")," te sont conseillés avec une plateforme connue. ", el("b",null, (wanted.length - nOut)+""), " sont déjà dans tes abonnements (Canal+, Prime Video, Netflix de ta chérie, gratuits).")];
+  if (cands.length){
+    const c = cands[0];
+    plan.push(el("div",null,"💡 Le bon plan : ", el("b",null, c.p.name), " dès "+fmtEur(c.p.price)+"/mois débloquerait "+c.s.only+" titre"+(c.s.only>1?"s":"")+" introuvable"+(c.s.only>1?"s":"")+" chez toi, soit ≈ "+fmtEur(c.p.price / c.s.only)+" par titre pour un mois."));
+  }
+  const b = PLAT_BY.canalseries;
+  const bundleSet = new Set(wanted.filter(r => outside(r) && platKeys(r).some(k => b.bundle.includes(k))));
+  if (bundleSet.size) plan.push(el("div",null,"📦 Le bouquet Canal+ Ciné Séries (34,99 €/mois sans engagement) couvrirait "+bundleSet.size+" de ces "+nOut+" titres."));
+  out.push(el("div",{class:"plan"}, plan));
+  const rank = p => (p.mine === "oui" ? 0 : p.mine === "cherie" ? 1 : p.mine === "gratuit" ? 2 : 3);
+  const list = [...PLATFORMS].sort((a,b) => rank(a) - rank(b) || stat(b.k).n - stat(a.k).n);
+  const shownP = list.filter(p => p.mine || stat(p.k).n || p.price);
+  out.push(el("div",{class:"list"}, shownP.map(p => {
+    const st = stat(p.k), arr = by.get(p.k);
+    const badge = p.mine === "oui" ? el("span",{class:"tag ok"},"✓ Ton abonnement") : p.mine === "cherie" ? el("span",{class:"tag ok"},"Via ta chérie") : p.mine === "gratuit" ? el("span",{class:"tag ok"},"Gratuit") : el("span",{class:"tag muted"},"Pas abonné");
+    const big = [el("div",null, el("b",null, String(st.n)), el("span",null, "titre"+(st.n>1?"s":"")+" pour toi"))];
+    if (!p.mine) big.push(el("div",null, el("b",null, String(st.only)), el("span",null,"introuvable"+(st.only>1?"s":"")+" chez toi")));
+    if (st.n) big.push(el("div",null, el("b",null, st.avg.toFixed(1).replace(".",",")), el("span",null,"note de reco moyenne")));
+    if (!p.mine && p.price && st.only) big.push(el("div",null, el("b",null, fmtEur(p.price / st.only)), el("span",null,"par titre (1 mois)")));
+    return el("article",{class:"card pcard"+(p.mine?" mine":""), style:"--pc:"+p.color},
+      el("div",{class:"top"},
+        el("h3",{class:"title"}, el("span",{class:"ico","aria-hidden":"true"}, p.ico), p.name),
+        el("span",{class:"price"}, p.price != null ? (p.price ? "dès "+fmtEur(p.price) : "Gratuit") : p.mine === "oui" ? "Abonné" : "voir le prix", p.price ? el("small",null,"/mois") : null)),
+      el("div",{class:"meta"}, badge),
+      p.formules ? el("ul",{class:"formules"}, p.formules.map(f => el("li",null,f))) : null,
+      p.note ? el("div",{class:"scale"}, p.note) : null,
+      el("div",{class:"big"}, big),
+      arr.length ? titleList(arr, p.k) : el("div",{class:"scale"},"Aucune de tes recos actuelles n'y est référencée."),
+      p.jw ? el("div",{class:"site-links"}, el("a",{class:"site-link",href:"https://www.justwatch.com/fr/plateforme/"+p.jw,target:"_blank",rel:"noopener"},"Catalogue sur JustWatch ↗")) : null);
+  })));
+  out.push(el("div",{class:"scale"},"Les titres sans plateforme renseignée n'apparaissent pas ici. Demande à Claude de compléter les dispos, ou cherche un titre dans l'onglet Rechercher."));
+  return out;
+}
+
+// ---------- Rechercher : recos, déjà vus et lus, envies Livraddict ----------
+function searchItems(){
+  const items = [];
+  for (const r of recos) items.push({src:"reco", kind:r.kind, t:r.title, alt:null, by:r.by, year:r.years || r.year, r});
+  if (bib){
+    for (const x of bib.series || []) items.push({src:"deja", kind:"serie", t:x.t, alt:x.fr, note:x.note, x, year:null});
+    for (const x of bib.films || []) items.push({src:"deja", kind:"film", t:x.fr || x.t, alt:x.fr ? x.t : null, note:x.note, x, year:x.an});
+    for (const x of bib.livres || []) items.push({src:"deja", kind:"livre", t:x.t, alt:x.vo, by:x.par, note:x.note, x, year:x.an});
+    for (const x of bib.wishlist || []) items.push({src:"envie", kind:"livre", t:x.t, alt:x.vo, by:x.par, x, year:x.an});
+  }
+  for (const it of items) it.key = norm([it.t, it.alt, it.by, it.r && it.r.genre, it.x && it.x.genre].filter(Boolean).join(" "));
+  return items;
+}
+const SRC_LAB = {reco:"Conseillé par Claude", deja:"Déjà vu ou lu", envie:"Dans tes envies Livraddict"};
+function resRow(it){
+  const r = it.r, x = it.x || {};
+  if (r && open.has("s"+r.id)) return el("div",null, recoCard(r), el("button",{type:"button",class:"btn ghost small",style:"margin-top:6px",onclick:()=>{open.delete("s"+r.id); render();}},"Replier la fiche"));
+  const meta = [];
+  meta.push(el("span",{class:"tag"+(it.src === "deja" ? " muted" : it.src === "envie" ? " wish" : "")}, SRC_LAB[it.src]));
+  if (it.year) meta.push(el("span",null,"📅 "+it.year));
+  if (it.by) meta.push(el("span",null, it.by));
+  if (it.note != null) meta.push(el("span",{class:"mynote"},"Ta note "+String(it.note).replace(".",",")+"/20"));
+  if (r){
+    const sc = scoreOf(r); if (sc >= 0) meta.push(el("span",{class:"sc"},"🎯 "+String(sc).replace(".",",")+"/10"));
+    const st = RECO_STATUS.find(s => s[0] === r.status); if (st) meta.push(el("b",null, st[1]));
+    for (const k of platKeys(r)) meta.push(el("span",{class:"tag"+(SEEN_BY_ME.has(k)?" ok":" muted")}, PLAT_BY[k].name.replace(/ \(.*/,"")));
+  }
+  if (it.kind === "serie" && x.total) meta.push(el("span",null, x.vus >= x.total ? "Tout vu ("+x.total+" ép.)" : x.vus+"/"+x.total+" épisodes vus"));
+  if (x.statut && it.kind === "serie") meta.push(el("span",null, x.statut));
+  if (x.vu) meta.push(el("span",null,"Vu le "+frDate(x.vu)+(x.fois > 1 ? " ("+x.fois+" fois)" : "")));
+  if (x.lu) meta.push(el("span",null,"Lu le "+frDate(x.lu)));
+  if (x.genre) meta.push(el("span",null, x.genre));
+  if (x.moy) meta.push(el("span",null,"Moyenne "+String(x.moy).replace(".",",")+"/20"));
+  const lnk = (href, txt) => el("a",{class:"site-link",href,target:"_blank",rel:"noopener"}, txt + " ↗");
+  const q = it.alt && it.kind !== "livre" ? (x.t || it.t) : it.t;
+  const links = [];
+  if (r) links.push(el("button",{type:"button",class:"site-link",style:"background:none;cursor:pointer;font:inherit;font-size:.8rem;font-weight:600",onclick:()=>{open.add("s"+r.id); render();}},"Voir la fiche"));
+  if (it.kind !== "livre") links.push(lnk("https://www.justwatch.com/fr/recherche?q="+encodeURIComponent(q), "Où le voir (JustWatch)"));
+  if (it.kind === "livre"){ links.push(lnk("https://www.amazon.fr/s?k="+encodeURIComponent(it.t+(it.by?" "+it.by:""))+"&i=digital-text","Kindle")); links.push(lnk(safeHref(r && r.livraddict) || gsite("livraddict.com", it.t), "Livraddict")); }
+  else links.push(lnk(safeHref(r && r.seriebox) || gsite("seriebox.com", q), "Seriebox"));
+  if (/^tt\d+$/.test(x.imdb || "")) links.push(lnk("https://www.imdb.com/title/"+x.imdb+"/","IMDb"));
+  return el("div",{class:"res"},
+    el("h3",{class:"rt"}, icon(it.kind, (r && r.genre) || x.genre), it.t, it.alt ? el("span",{class:"alt"}, it.alt) : null),
+    el("div",{class:"rm"}, meta),
+    el("div",{class:"site-links"}, links));
+}
+function searchResults(){
+  const box = el("div",{id:"sres",class:"list"});
+  const terms = norm(query).split(/\s+/).filter(Boolean);
+  const all = searchItems().filter(it => (!sfilt.kind || it.kind === sfilt.kind) && (!sfilt.from || it.src === sfilt.from));
+  if (!terms.length && !sfilt.kind && !sfilt.from){
+    const n = k => (bib && bib[k] || []).length;
+    box.append(el("div",{class:"empty"}, bib ? "Tape un titre, un auteur ou un genre. Ta bibliothèque : "+recos.length+" recos, "+n("series")+" séries et "+n("films")+" films vus, "+n("livres")+" livres lus, "+n("wishlist")+" envies Livraddict." : bibState === "fail" ? "Ton historique Seriebox et Livraddict n'a pas pu être lu ici : la recherche porte sur tes recos." : "Chargement de ton historique…"));
+    return box;
+  }
+  let hits = all.filter(it => terms.every(w => it.key.includes(w)));
+  const ord = {reco:0, envie:1, deja:2};
+  const tq = norm(query).trim();
+  hits.sort((a,b) => (norm(b.t) === tq) - (norm(a.t) === tq) || (norm(b.t).startsWith(tq)) - (norm(a.t).startsWith(tq)) || ord[a.src] - ord[b.src] || (b.note||0) - (a.note||0) || scoreOf(b.r) - scoreOf(a.r));
+  const MAX = 60;
+  box.append(el("div",{class:"scale"}, hits.length ? hits.length+" résultat"+(hits.length>1?"s":"")+(hits.length > MAX ? ", les "+MAX+" premiers affichés" : "")+"." : "Rien dans ta bibliothèque."));
+  for (const it of hits.slice(0, MAX)) box.append(resRow(it));
+  if (terms.length){
+    const lnk = (href, txt) => el("a",{class:"site-link",href,target:"_blank",rel:"noopener"}, txt + " ↗");
+    box.append(el("div",{class:"notice"}, "Pas ce que tu cherches ? Cherche « "+query.trim()+" » ailleurs :",
+      el("div",{class:"site-links",style:"margin-top:8px"},
+        lnk("https://www.justwatch.com/fr/recherche?q="+encodeURIComponent(query.trim()), "JustWatch (où le voir)"),
+        lnk(gsite("seriebox.com", query.trim()), "Seriebox"),
+        lnk(gsite("livraddict.com", query.trim()), "Livraddict"),
+        lnk("https://www.amazon.fr/s?k="+encodeURIComponent(query.trim())+"&i=digital-text", "Kindle"))));
+  }
+  return box;
+}
+function searchView(){
+  const fchip = (on, txt, fn) => el("button",{type:"button",class:"chip","aria-pressed":String(on),onclick:fn}, txt);
+  const inp = el("input",{type:"search",id:"q",placeholder:"Titre, auteur, genre…","aria-label":"Rechercher",value:query,autocomplete:"off",
+    oninput:e => { query = e.target.value; const old = document.getElementById("sres"); if (old) old.replaceWith(searchResults()); }});
+  const grp = (lab, kids) => el("div",{class:"fgroup",role:"group","aria-label":lab}, el("div",{class:"fgroup-lab"}, lab), el("div",{class:"chips"}, kids));
+  const set = (k, v) => () => { sfilt[k] = sfilt[k] === v ? null : v; render(); };
+  return [
+    el("div",{class:"search"}, inp),
+    el("div",{class:"filters"},
+      grp("Type", [["serie","📺 Séries"],["film","🎬 Films"],["livre","📚 Livres"]].map(([k,l]) => fchip(sfilt.kind === k, l, set("kind", k)))),
+      grp("Dans", [["reco","Conseillés par Claude"],["deja","Déjà vus ou lus"],["envie","Envies Livraddict"]].map(([k,l]) => fchip(sfilt.from === k, l, set("from", k))))),
+    searchResults()];
+}
+async function loadBib(){
+  for (let i = 0; i < 50 && files === null && mdState === "wait"; i++) await new Promise(r => setTimeout(r, 200));
+  if (!files){ bibState = "fail"; return; }
+  for (let i = 0; i < 2; i++){
+    try { const res = await files.read(BIB_PATH); bib = JSON.parse(new TextDecoder().decode(res.bytes)); bibState = "ok"; break; }
+    catch(e){ if (e && (e.code === "rate_limited" || e.code === "changed")){ await new Promise(r => setTimeout(r, e.retryAfterMs || 2500)); continue; } bibState = "fail"; break; }
+  }
+  if (tab() === "rechercher"){ const old = document.getElementById("sres"); if (old) old.replaceWith(searchResults()); }
+}
+
 function render(){
   const t = tab();
   document.querySelectorAll("#tabs a").forEach(a => a.setAttribute("aria-current", a.dataset.tab === t ? "page" : "false"));
@@ -679,7 +908,9 @@ function render(){
   else if (offline){ kids.push(el("div",{class:"notice warn"},"Tes données ne répondent pas encore. Ce qui s'affiche peut ne pas être à jour.")); }
   if (readOnly) kids.push(el("div",{class:"notice"},"Lecture seule : seul le propriétaire peut cocher."));
 
-  if (t === "youtube"){
+  if (t === "plateformes") kids.push(...platformsView());
+  else if (t === "rechercher") kids.push(...searchView());
+  else if (t === "youtube"){
     if (loaded.youtube){
       const sorted = videos.filter(v => !HIDDEN_YT.has(v.status)).sort((a,b) => scoreOf(b) - scoreOf(a) || (a.priorite||2)-(b.priorite||2) || (b.publishedAt||b.addedAt||"").localeCompare(a.publishedAt||a.addedAt||""));
       // Une seule playlist avec toutes les vidéos à voir (50 max), à ouvrir dans l'appli YouTube
@@ -760,7 +991,7 @@ function render(){
   // Garder le focus et le défilement lors d'un nouveau rendu
   const f = document.activeElement && document.activeElement.id;
   view.replaceChildren(...kids);
-  if (f){ const n = document.getElementById(f); if (n) n.focus(); }
+  if (f){ const n = document.getElementById(f); if (n){ n.focus(); if (f === "q") n.setSelectionRange(n.value.length, n.value.length); } }
 }
 
 async function loadMd(){
@@ -800,7 +1031,7 @@ render();
   tried = true;
   if (!db){ loaded.recos = loaded.youtube = loaded.chaines = loaded.achats = loaded.evenements = true; render(); return; }
   listen("recos","recos"); listen("youtube","youtube"); listen("chaines","chaines"); listen("evenements","evenements");
-  loadMd();
+  loadMd().then(loadBib);
 })();
 })();
 </script>
