@@ -335,9 +335,11 @@ function isOwned(r){ return r.owned != null ? !!r.owned : /kindle/i.test(r.sourc
 function genresOf(r){ return (r.genre || "").split(/[,·\/]/).map(g => g.trim()).filter(g => g && !/^\d/.test(g)).map(g => g[0].toUpperCase() + g.slice(1).toLowerCase()); }
 function setFilt(k, v){ filt[k] = v; try { localStorage.setItem("suivi-filtres", JSON.stringify(filt)); } catch(e){} render(); }
 // Ce qu'il peut voir : Canal+ (formule Sport Premium, sans le catalogue « Canal+ Séries »), Prime Video, Netflix (via sa compagne).
-function canSeeP(x){ return /prime video|netflix/i.test(x) || (/canal\+/i.test(x) && !/canal\+\s*s[ée]ries/i.test(x)); }
+// La plateforme se lit avant la parenthèse : « HBO Max (ou option HBO Max sur Prime Video) » est HBO Max, pas Prime.
+const MY_KEYS = {canal:"Canal+", prime:"Prime Video", netflix:"Netflix"};
+function canSeeP(x){ return platKey(x) in MY_KEYS || platKey(x) === "free"; }
 function canSee(r){ return platformsOf(r).some(canSeeP); }
-function platOf(r){ return [...new Set(platformsOf(r).filter(canSeeP).map(x => /prime/i.test(x) ? "Prime Video" : /netflix/i.test(x) ? "Netflix" : "Canal+"))]; }
+function platOf(r){ return [...new Set(platformsOf(r).map(platKey).filter(k => k in MY_KEYS).map(k => MY_KEYS[k]))]; }
 function isEnded(r){ const s = r.showStatus || ""; return /termin|arrêt|minisérie/i.test(s) && !/en cours/i.test(s); }
 function seriesBar(items, kind){
   const fchip = (on, txt, fn) => el("button",{type:"button",class:"chip","aria-pressed":String(on),onclick:fn}, txt);
@@ -578,7 +580,7 @@ function statsLine(r){
 
 function fmtMin(m){ return m >= 60 ? Math.floor(m/60) + " h " + String(m%60).padStart(2,"0") : m + " min"; }
 function platformsOf(r){ return (r.platforms || "").split(",").map(x => x.trim()).filter(Boolean); }
-function onMySubs(r){ return platformsOf(r).some(x => MY_SUBS.test(x)); }
+function onMySubs(r){ return platformsOf(r).some(x => ["canal","prime","free"].includes(platKey(x))); }
 function factsLine(r){
   const bits = [];
   const yr = r.years || r.year;
@@ -593,14 +595,16 @@ function factsLine(r){
   }
   const pf = platformsOf(r);
   if (!bits.length && !pf.length && r.kind === "livre") return null;
-  const kids = [];
-  if (bits.length) kids.push(el("span",{class:"facts-txt"}, bits.join(" · ")));
+  const out = [];
+  if (bits.length) out.push(el("div",{class:"facts"}, el("span",{class:"facts-txt"}, bits.join(" · "))));
   if (r.kind !== "livre"){
-    if (pf.length) for (const x of pf) kids.push(el("span",{class:"tag"+(MY_SUBS.test(x)?" ok":" muted")}, x));
-    else if ("platforms" in r) kids.push(el("span",{class:"tag muted"},"Pas en streaming en France"));
+    const kids = [el("span",{class:"facts-txt"},"📺 Où :")];
+    if (pf.length) for (const x of pf) kids.push(el("span",{class:"tag"+(["canal","prime","free"].includes(platKey(x))?" ok":platKey(x)==="netflix"?"":" muted")}, x));
+    else kids.push(el("span",{class:"tag muted"}, "platforms" in r ? "Pas en streaming en France" : "Plateforme pas encore relevée"));
     if (pf.length || "platforms" in r) kids.push(onMySubs(r) ? el("span",{class:"subs yes"},"✓ Dans tes abonnements") : el("span",{class:"subs"},"Pas sur Canal+ ni Prime"));
+    out.push(el("div",{class:"facts"}, kids));
   }
-  return kids.length ? el("div",{class:"facts"}, kids) : null;
+  return out.length ? out : null;
 }
 
 function statusList(kind){
