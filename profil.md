@@ -140,6 +140,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Les Revenants* : voulais la commencer le 12/12/2026, mais elle n'est pas dans ma formule Canal+.
 - *Outreau, un cauchemar français* (Netflix, true crime) : en cours avec ma chérie, 2 épisodes vus sur 4 (12/12/2026).
 - *Le Chant du loup* (2019, François Civil) : prévu avec ma chérie le soir du 24/12/2026. J'avais vu une émission *Legend* avec une « oreille d'or » de la Marine : super intéressant (19/12/2026).
+- *Sirât* (Oliver Laxe, 2025, Canal+) : vu le 19/12/2026, pas encore noté. « Pas détestable, surprenant. » Je l'avais noté 3,5/10 en reco à cause de mes rejets du cinéma d'auteur provocant (Only God Forgives, The Substance) : c'était trop sévère, un film d'auteur sensoriel peut me surprendre.
 - *Changer l'eau des fleurs* (Jeunet, 2026, au CGR Niort) : ma chérie veut vraiment le voir ; je le note moins haut mais on ira voir (19/12/2026). Elle emprunte aussi des livres et des DVD à la bibliothèque.
 - **Au ciné** : je vais au CGR Niort et au Moulin du Roc ; je veux l'affiche notée pour moi, filtrable par jour, heure et VF/VOSTFR (19/12/2026). Dans Suivi Médias, je ne veux pas de compteur à côté des onglets, et le menu ne doit pas bouger quand je change d'onglet.
 - *Loups Garous* saison 3 (Canal+) : commencée avec ma chérie, épisode 1 vu (14/12/2026). J'ai « giga envie » de la binge-watcher (saisons 1 et 2 notées 18).
