@@ -2296,7 +2296,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 514
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/fargo.html
-- pourquoi : Note de reco : 9,5/10. Tu lui as mis 18 et tu en es à 36 épisodes sur 51. Il te reste 15 épisodes. Chaque saison se regarde seule : la 5 aussi. 17 de moyenne sur 514 votes. 8,8 sur IMDb.
+- pourquoi : Note de reco : 9/10. Tu lui as mis 18. Tu avais lâché la saison 4 après 6 épisodes sur 11. Chaque saison se regarde seule : tu peux passer directement à la 5 (10 épisodes). 17 de moyenne sur 514 votes. 8,8 sur IMDb.
 
 ### Fleabag
 - id : s-fleabag
@@ -2334,7 +2334,45 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 82
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/the-day-of-the-jackal.html
-- pourquoi : Note de reco : 8/10. Pour qui a aimé 24 heures chrono (18) et Le Bureau des légendes (17). La saison 1 forme un tout. 8,1 sur IMDb.
+- pourquoi : Note de reco : 6,5/10. Thriller d'espionnage britannique avec Eddie Redmayne. Pour qui a aimé 24 heures chrono (18) et Le Bureau des légendes (17). La saison 1 forme un tout, mais la série continue. 8,1 sur IMDb.
+
+### Sharp Objects
+- id : s-sharp-objects
+- par : Marti Noxon, d'après Gillian Flynn
+- années : 2018
+- genre : Thriller, polar
+- source : Ta liste d'envies
+- lot : 2026-12-19
+- ordre : 39
+- plateformes : HBO Max (ou option HBO Max sur Prime Video), achat Canal VOD
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 8
+- durée épisode : 55
+- moyenne : 16,1
+- votes : 144
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/sharp-objects.html
+- pourquoi : Note de reco : 8/10. Dans ta liste d'envies. Minisérie terminée. D'après l'autrice de Gone Girl, que tu as aimé chez Fincher. Pour qui a aimé True Detective (17) et Les Apparences en film. 8,0 sur IMDb.
+
+### Watchmen
+- id : s-watchmen
+- par : Damon Lindelof
+- années : 2019
+- genre : Science-fiction, mystère
+- source : Ta liste d'envies
+- lot : 2026-12-19
+- ordre : 40
+- plateformes : HBO Max (ou option HBO Max sur Prime Video), location Canal VOD
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 9
+- durée épisode : 59
+- moyenne : 16,0
+- votes : 195
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/watchmen.html
+- pourquoi : Note de reco : 8/10. Dans ta liste d'envies. Minisérie terminée. Par le créateur de Lost (17) et The Leftovers (18). 8,2 sur IMDb.
 
 ## Films
 

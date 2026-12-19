@@ -26,6 +26,7 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 ### Séries
 - **Mystères à mythologie et récits sur le temps** : *Dark* 19, *Sense8* 19, *Utopia* 19, *Fringe*, *Lost*, *The Leftovers*, *The OA*, *Boku dake ga Inai Machi*.
 - **Grands drames criminels** : *Breaking Bad* 19, *The Wire*, *Oz*, *The Shield*, *Better Call Saul*, *Banshee*.
+- ***Fargo*** : 18. J'ai énormément aimé la saison 1, avec Martin Freeman, dont le jeu est incroyable. Un peu moins la saison 2, je ne me souviens plus de la 3, et j'ai lâché la 4 en cours (6 épisodes sur 11). Je vais peut-être tenter la 5 (19/12/2026).
 - **Polars d'enquête** : *Broadchurch*, *Mindhunter*, *The Killing*, *Le Bureau des Légendes*.
 - **Jeux d'enquête et de rôles cachés** : *Loups Garous* (Canal+) 18 aux saisons 1 et 2. J'adore le côté enquête et rôle caché : ce sont les jeux de société que j'aime (type Loup-garou). Je trouve l'émission drôle et super intéressante (14/12/2026). Les séries d'enquête à suspects multiples, avec de l'humour, sont une bonne piste. Je ne regarde pas du tout la télévision : les autres jeux télé (Les Traîtres, The Mole…) ne me parlent pas. *À couteaux tirés* : vu, sympa sans plus (le whodunit comique n'est pas un genre fort pour moi).
 - **True crime documentaire** : *Making a Murderer* 19, *Grégory*, *Don't F**k with Cats*, *The Keepers*, *13 Novembre*.
@@ -93,6 +94,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **La SF classique, lente ou contemplative** : *1984* 10, *Fondation* 14, *Histoires de moine et de robot* 12, *Des milliards de tapis de cheveux* 12. Mes notes de SF chutent dès qu'il n'y a pas de tension. *L'Espace d'un an* (Becky Chambers, Les Voyageurs tome 1) abandonné (carnet, novembre 2026) : la SF « cosy » sans enjeu fort ne me retient pas non plus.
 - **La fantasy poétique ou onirique** : *L'Océan au bout du chemin* (Gaiman) 11, *La Maison au milieu de la mer céruléenne* 13.
 - **Les films d'auteur esthétisants ou provocants** : *Only God Forgives* 9, *Spring Breakers* 8, *The Substance* 8, *L'Échelle de Jacob* 8.
+- ***Fleabag*** : essayé vite fait, ça ne m'a rien dit (19/12/2026).
 - **Les parodies et les comédies lourdes** : *Spartatouille* 8, *Big Movie* 8, *Bachelorette* 6, *Les Bronzés 3* 9. Les comédies horrifiques et policières sont mes genres de films les moins bien notés.
 - **Le crime organisé et les sagas mafieuses** : les recos *Gomorra* (et ce genre-là) ne me tentent vraiment pas (14/12/2026), même avec de bonnes notes. *Dexter : Les Origines* : pas pour moi (carnet, 12/12/2026).
 - **Les séries procédurales qui s'étirent** : je décroche des longues séries de network (*Castle*, *The Mentalist*, *Blindspot*, *The Blacklist*, *Suits*, *Designated Survivor*).
@@ -124,7 +126,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 
 
 1. Je préfère un thriller ou une SF avec un concept fort et un twist à une œuvre « importante » mais lente.
-2. Une minisérie ou une série terminée passe avant une série en cours de diffusion à 8 saisons.
+2. Une minisérie ou une série terminée passe avant une série en cours de diffusion. Je n'aime pas attendre un an entre deux saisons : une série en cours comme *The Pitt* m'intéresse, mais je préfère attendre qu'elle soit finie (19/12/2026).
 3. Ma liste d'envies Livraddict et mes « Envie de voir » Seriebox sont un bon point de départ.
 4. Ne pas proposer ce qui est déjà vu ou lu. Les exports dans `data/` font foi.
 5. **Zéro spoil** : pas de résumé ni de prémisse. Justifier une reco par mes notes, des comparaisons (« si tu as aimé X ») et la note moyenne, jamais par l'intrigue.
