@@ -1214,7 +1214,8 @@ function render(){
         const act = recos.filter(r => r.kind === "livre" && isActive(r)).sort((a,b) => scoreOf(b) - scoreOf(a) || (a.order||999)-(b.order||999));
         kids.push(filterBar(act));
         const match = act.filter(r => (!filt.own || (filt.own === "oui") === isOwned(r)) && (!filt.genre || genresOf(r).includes(filt.genre)));
-        const top = match.slice(0, BOOKS_SHOWN);
+        // Les livres trouvés par la recherche sont toujours affichés, même hors des 50 premiers.
+        const top = match.filter((r, i) => i < BOOKS_SHOWN || r.origin === "recherche");
         kids.push(el("div",{class:"scale"}, top.length + " livres, triés par note de recommandation" + (match.length > top.length ? " (" + (match.length - top.length) + " autres en réserve)" : "") + "."));
         kids.push(top.length ? el("div",{class:"list"}, top.map(recoCard)) : el("div",{class:"empty"}, act.length ? "Aucune reco active avec ces filtres." : "Pas de reco ici pour l'instant."));
         const snoozed = items.filter(isSnoozed);
