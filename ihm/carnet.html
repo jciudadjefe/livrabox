@@ -131,6 +131,15 @@ details.hist[open]>summary{margin-bottom:10px}
 .shead .wrap{padding-block:12px}
 .search input{flex:1;min-width:0}
 .sbody{padding-block:14px 48px;display:flex;flex-direction:column;gap:12px}
+.seances{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);padding-top:10px}
+.sday{display:flex;gap:10px;align-items:baseline}
+.sdl{flex:0 0 86px;font-size:.8rem;font-weight:700;color:var(--muted)}
+.slist{display:flex;gap:6px;flex-wrap:wrap}
+.seance{display:inline-flex;gap:4px;align-items:baseline;border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:var(--bg)}
+.seance b{font-family:var(--mono);font-weight:500;font-size:.88rem}
+.seance small{font-size:.68rem;font-weight:700;color:var(--accent)}
+.seance small.cin{color:var(--muted);font-weight:600}
+.seance.ice{border-color:var(--accent)}
 .webbox{display:flex;flex-direction:column;gap:10px}
 .search input{font-size:17px;padding:11px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface)}
 .res{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
@@ -170,6 +179,7 @@ details.hist[open]>summary{margin-bottom:10px}
       <a href="#series" data-tab="series" style="--k:var(--serie)"><span aria-hidden="true">📺</span> Séries <span class="n" id="n-series">0</span></a>
       <a href="#films" data-tab="films" style="--k:var(--film)"><span aria-hidden="true">🎬</span> Films <span class="n" id="n-films">0</span></a>
       <a href="#evenements" data-tab="evenements" style="--k:var(--accent)"><span aria-hidden="true">🎟️</span> Événements <span class="n" id="n-evenements">0</span></a>
+      <a href="#cine" data-tab="cine" style="--k:var(--film)"><span aria-hidden="true">🍿</span> Au ciné <span class="n" id="n-cine">0</span></a>
       <a href="#plateformes" data-tab="plateformes" style="--k:var(--serie)"><span aria-hidden="true">📡</span> Plateformes</a>
     </nav>
   </div>
@@ -284,7 +294,7 @@ function el(tag, attrs, ...kids){
   for (const k of kids.flat()) if (k != null && k !== false) e.append(k.nodeType ? k : document.createTextNode(String(k)));
   return e;
 }
-function tab(){ const h = location.hash.slice(1); return ["youtube","livres","series","films","evenements","plateformes"].includes(h) ? h : "youtube"; }
+function tab(){ const h = location.hash.slice(1); return ["youtube","livres","series","films","evenements","plateformes","cine"].includes(h) ? h : "youtube"; }
 function now(){ return new Date().toISOString(); }
 
 function parseMd(text){
@@ -314,6 +324,7 @@ function mergeRecos(){
   for (const d of dbRecos) if (!seen.has(d.id)) recos.push(Object.assign({inDb:true}, d));
 }
 function saveDoc(coll, item, fields){
+  if (coll === "cine" && !item.inDb) return db.doc("cine/"+item.id).set(Object.assign({title:item.title}, fields));
   if (coll === "recos" && item.inDb === false){
     const doc = {}; for (const [k,v] of Object.entries(item)) if (k !== "id" && k !== "inDb" && k[0] !== "_" && v !== undefined) doc[k] = v;
     return db.doc("recos/"+item.id).set(Object.assign(doc, fields));
@@ -829,10 +840,11 @@ function searchItems(){
     for (const x of bib.livres || []) items.push({src:"deja", kind:"livre", t:x.t, alt:x.vo, by:x.par, note:x.note, x, year:x.an});
     for (const x of bib.wishlist || []) items.push({src:"envie", kind:"livre", t:x.t, alt:x.vo, by:x.par, x, year:x.an});
   }
+  for (const f of cineFilms()) if (f.seances.some(upcoming)) items.push({src:"cine", kind:"film", t:f.title, by:f.by, year:null, cine:f});
   for (const it of items) it.key = norm([it.t, it.alt, it.by, it.r && it.r.genre, it.r && it.r.query, it.r && it.r.originalTitle, it.x && it.x.genre].filter(Boolean).join(" "));
   return items;
 }
-const SRC_LAB = {reco:"Dans ta base", deja:"Déjà vu ou lu", envie:"Dans tes envies Livraddict"};
+const SRC_LAB = {reco:"Dans ta base", deja:"Déjà vu ou lu", envie:"Dans tes envies Livraddict", cine:"🍿 À l'affiche à Niort"};
 function resRow(it){
   const r = it.r, x = it.x || {};
   if (r && open.has("s"+r.id)) return el("div",null, recoCard(r), el("button",{type:"button",class:"btn ghost small",style:"margin-top:6px",onclick:()=>{open.delete("s"+r.id); renderSearch();}},"Replier la fiche"));
@@ -856,6 +868,7 @@ function resRow(it){
   const q = it.alt && it.kind !== "livre" ? (x.t || it.t) : it.t;
   const links = [];
   if (r) links.push(el("button",{type:"button",class:"site-link",style:"background:none;cursor:pointer;font:inherit;font-size:.8rem;font-weight:600",onclick:()=>{open.add("s"+r.id); renderSearch();}},"Voir la fiche"));
+  if (it.cine){ const sc = it.cine.reco; if (sc != null) meta.push(el("span",{class:"sc"},"🎯 "+String(sc).replace(".",",")+"/10")); links.push(el("button",{type:"button",class:"site-link",style:"background:none;cursor:pointer;font:inherit;font-size:.8rem;font-weight:600",onclick:()=>{ closeSearch(); location.hash = "cine"; }},"Voir les séances")); }
   if (it.kind === "livre"){ links.push(lnk("https://www.amazon.fr/s?k="+encodeURIComponent(it.t+(it.by?" "+it.by:""))+"&i=digital-text","Kindle")); links.push(lnk(safeHref(r && r.livraddict) || gsite("livraddict.com", it.t), "Livraddict")); }
   else links.push(lnk(safeHref(r && r.seriebox) || gsite("seriebox.com", q), "Seriebox"));
   if (/^tt\d+$/.test(x.imdb || "")) links.push(lnk("https://www.imdb.com/title/"+x.imdb+"/","IMDb"));
@@ -896,7 +909,7 @@ function searchResults(){
     return box;
   }
   const hits = all.filter(it => terms.every(w => it.key.includes(w)));
-  const ord = {reco:0, envie:1, deja:2};
+  const ord = {cine:0, reco:1, envie:2, deja:3};
   const tq = norm(query).trim();
   hits.sort((a,b) => (norm(b.t) === tq) - (norm(a.t) === tq) || (norm(b.t).startsWith(tq)) - (norm(a.t).startsWith(tq)) || ord[a.src] - ord[b.src] || (b.note||0) - (a.note||0) || scoreOf(b.r) - scoreOf(a.r));
   const MAX = 40;
@@ -1019,6 +1032,117 @@ async function webSearch(){
   }
   renderSearch();
 }
+// ---------- Au ciné : affiche du CGR et du Moulin du Roc (fichier data/cine/affiche.json, état dans la collection `cine`) ----------
+const CINE_PATH = "livrabox/data/cine/affiche.json";
+const CINE_STATUS = [["envie","Ça me tente"],["reserve","J'ai mes places","good"],["vu","Vu","good"],["pas_interesse","Pas intéressé","bad"]];
+const CINE_DONE = new Set(["vu","pas_interesse"]);
+const MOMENTS = [["matin","Matin", h => h < "12:00"],["aprem","Après-midi", h => h >= "12:00" && h < "18:00"],["soir","Soir", h => h >= "18:00"],["tard","Après 20 h", h => h >= "20:00"]];
+const VERSIONS = [["VF","VF", v => /\bVF\b/.test(v)],["VO","VO / VOSTFR", v => /\bVO\b/.test(v)],["3D","3D", v => /3D/.test(v)],["ICE","Salle ICE", v => /ICE/.test(v)]];
+let affiche = null, cineState = [], cineLoadState = "wait";
+function todayIso(){ const d = new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+function nowHm(){ const d = new Date(); return String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0"); }
+function upcoming(s){ const t = todayIso(); return s.d > t || (s.d === t && s.h >= nowHm()); }
+function dayLab(iso){
+  const t = todayIso(), dm = new Date(iso+"T12:00:00"), tm = new Date(t+"T12:00:00");
+  const diff = Math.round((dm - tm) / 864e5);
+  const base = dm.toLocaleDateString("fr-FR",{weekday:"short", day:"numeric", month:"short"});
+  return diff === 0 ? "Aujourd'hui" : diff === 1 ? "Demain" : base[0].toUpperCase() + base.slice(1);
+}
+function cineFilms(){
+  if (!affiche) return [];
+  const st = new Map(cineState.map(d => [d.id, d]));
+  return (affiche.films || []).map(f => Object.assign({}, f, st.get(f.id) || {}, {inDb: st.has(f.id), kind:"film"}));
+}
+function seanceMatch(s){
+  const m = MOMENTS.find(x => x[0] === filt.cmom), v = VERSIONS.find(x => x[0] === filt.cver);
+  return upcoming(s) && (!filt.cjour || s.d === filt.cjour) && (!m || m[2](s.h)) && (!v || v[2](s.v)) && (!filt.ccin || s.c === filt.ccin);
+}
+function cineBar(films){
+  const fchip = (on, txt, fn) => el("button",{type:"button",class:"chip","aria-pressed":String(on),onclick:fn}, txt);
+  const tog = (k, v) => () => setFilt(k, filt[k] === v ? null : v);
+  const grp = (lab, kids) => el("div",{class:"fgroup",role:"group","aria-label":lab}, el("div",{class:"fgroup-lab"}, lab), el("div",{class:"chips"}, kids));
+  const all = films.flatMap(f => f.seances.filter(upcoming));
+  const days = [...new Set(all.map(s => s.d))].sort();
+  if (filt.cjour && !days.includes(filt.cjour)) filt.cjour = null;
+  const cnt = f => films.filter(x => x.seances.some(s => upcoming(s) && f(s))).length;
+  return el("div",{class:"filters"},
+    el("div",{class:"chips"},
+      fchip(filt.csort !== "heure", "Trier par note de reco", () => setFilt("csort", null)),
+      fchip(filt.csort === "heure", "Trier par prochaine séance", () => setFilt("csort", "heure")),
+      fchip(filt.cjeune !== false, "Masquer les films jeunesse", () => setFilt("cjeune", filt.cjeune === false))),
+    grp("Jour", days.map(d => fchip(filt.cjour === d, dayLab(d)+" ("+cnt(s => s.d === d)+")", tog("cjour", d)))),
+    grp("Heure", MOMENTS.map(([k,l,f]) => fchip(filt.cmom === k, l, tog("cmom", k)))),
+    grp("Cinéma", Object.entries(affiche.cinemas || {}).map(([k,c]) => fchip(filt.ccin === k, c.name+" ("+cnt(s => s.c === k)+")", tog("ccin", k)))),
+    grp("Version", VERSIONS.filter(([k,l,f]) => all.some(s => f(s.v))).map(([k,l,f]) => fchip(filt.cver === k, l, tog("cver", k)))));
+}
+function seanceChip(s, both){
+  const vs = s.v.split(/\s+/).filter(x => x && x !== "VF");
+  return el("span",{class:"seance"+(/ICE/.test(s.v)?" ice":"")}, el("b",null, s.h.replace(":","h")), vs.length ? el("small",null, vs.join(" ")) : null, both ? el("small",{class:"cin"}, s.c === "roc" ? "Roc" : "CGR") : null);
+}
+function cineCard(f){
+  const ss = f.seances.filter(seanceMatch);
+  const both = new Set(f.seances.map(s => s.c)).size > 1;
+  const byDay = new Map(); for (const s of ss){ if (!byDay.has(s.d)) byDay.set(s.d, []); byDay.get(s.d).push(s); }
+  const done = CINE_DONE.has(f.status);
+  const bits = [];
+  if (f.sortie) bits.push(/^\d{4}$/.test(f.sortie) ? "📅 " + f.sortie : "📅 Sorti le " + new Date(f.sortie+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"short"}));
+  if (f.runtime) bits.push(fmtMin(f.runtime));
+  const notes = [];
+  if (f.spect != null) notes.push(el("span",{class:"avg",title:"Note des spectateurs AlloCiné"}, String(f.spect).replace(".",","), el("small",null,"/5")));
+  const cins = [...new Set(f.seances.map(s => (affiche.cinemas[s.c]||{}).name))].filter(Boolean);
+  const lnk = (href, txt) => el("a",{class:"site-link",href,target:"_blank",rel:"noopener"}, txt + " ↗");
+  return el("article",{class:"card"+(done?" done":"")},
+    el("div",{class:"top"},
+      el("h3",{class:"title"}, icon("film", f.genre), f.title),
+      f.note != null ? el("span",{class:"score"}, String(f.note).replace(".",",")+" / 20") : null),
+    f.by ? el("div",{class:"by"}, f.by) : null,
+    el("div",{class:"stats"}, notes, el("div",{class:"stats-txt"},
+      f.genre ? el("span",{class:"genre"}, f.genre) : null,
+      el("span",{class:"src"}, [f.spect != null ? "Spectateurs AlloCiné" : null, f.presse != null ? "presse " + String(f.presse).replace(".",",") + "/5" : null].filter(Boolean).join(" · ") || "Pas encore de notes"))),
+    bits.length ? el("div",{class:"facts"}, el("span",{class:"facts-txt"}, bits.join(" · ")), cins.map(c => el("span",{class:"tag"}, c))) : null,
+    f.vu != null ? el("div",{class:"meta"}, el("span",{class:"tag ok"},"Déjà vu · ta note "+f.vu+"/20")) : recoLine(f.reco),
+    whyList(Array.isArray(f.why) ? f.why : []),
+    byDay.size ? el("div",{class:"seances"}, (() => {
+      const row = ([d, arr]) => el("div",{class:"sday"}, el("span",{class:"sdl"}, dayLab(d)), el("div",{class:"slist"}, arr.map(s => seanceChip(s, both))));
+      const days = [...byDay], hk = "cj:"+f.id;
+      if (days.length <= 2) return days.map(row);
+      const d = el("details",{class:"hist",open:open.has(hk)||null,ontoggle:()=>{d.open?open.add(hk):open.delete(hk);}}, el("summary",null,"Les "+(days.length-2)+" jours suivants"), el("div",{class:"seances",style:"border:0;padding:0"}, days.slice(2).map(row)));
+      return [...days.slice(0,2).map(row), d];
+    })()) : el("div",{class:"scale"},"Plus de séance avec ces filtres."),
+    el("div",{class:"site-links"},
+      safeHref(f.allocine) ? lnk(f.allocine, "AlloCiné") : null,
+      lnk(gsite("seriebox.com", f.title), "Seriebox"),
+      cins.length ? lnk((affiche.cinemas[f.seances[0].c]||{}).url || "https://www.cinefil.com/seances-cinema/niort", "Programme et réservation") : null),
+    chips(CINE_STATUS, f.status || null, v => {
+      if (v === "vu") open.add("c"+f.id);
+      write("cine/"+f.id, () => saveDoc("cine", f, {status:v, title:f.title, updatedAt:now(), integre:false}));
+    }, "Ton choix"),
+    (f.status === "vu" || open.has("c"+f.id)) ? noteEditor(f, "cine") : null);
+}
+function cineView(){
+  const out = [];
+  if (!affiche){ out.push(el("div",{class:"empty"}, cineLoadState === "fail" ? "L'affiche n'a pas pu être lue ici. Ouvre la page depuis claude.ai." : "Chargement de l'affiche…")); return out; }
+  out.push(el("div",{class:"notice"},"À l'affiche au CGR et au Moulin du Roc à Niort, notés pour toi. Horaires relevés le "+frDate(affiche.updated)+" sur cinefil.com, mis à jour chaque vendredi : vérifie avant de partir."));
+  const films = cineFilms();
+  out.push(cineBar(films));
+  let list = films.filter(f => (filt.cjeune === false || !f.jeunesse) && f.seances.some(seanceMatch));
+  const next = f => (f.seances.find(seanceMatch) || {d:"9", h:""});
+  const sc = f => f.vu != null ? -1 : (f.reco ?? -1);
+  list.sort((a,b) => (CINE_DONE.has(a.status) ? 1 : 0) - (CINE_DONE.has(b.status) ? 1 : 0)
+    || (filt.csort === "heure" ? (next(a).d + next(a).h).localeCompare(next(b).d + next(b).h) : sc(b) - sc(a)));
+  out.push(el("div",{class:"scale"}, list.length + " film" + (list.length > 1 ? "s" : "") + (filt.cjeune !== false ? " (films jeunesse masqués)" : "") + "."));
+  out.push(list.length ? el("div",{class:"list"}, list.map(cineCard)) : el("div",{class:"empty"},"Aucune séance avec ces filtres."));
+  return out;
+}
+async function loadCine(){
+  if (!files){ cineLoadState = "fail"; return; }
+  for (let i = 0; i < 2; i++){
+    try { const res = await files.read(CINE_PATH); affiche = JSON.parse(new TextDecoder().decode(res.bytes)); cineLoadState = "ok"; break; }
+    catch(e){ if (e && (e.code === "rate_limited" || e.code === "changed")){ await new Promise(r => setTimeout(r, e.retryAfterMs || 2500)); continue; } cineLoadState = "fail"; break; }
+  }
+  if (!isTyping()) render(); else pending = true;
+}
+
 async function loadBib(){
   for (let i = 0; i < 50 && files === null && mdState === "wait"; i++) await new Promise(r => setTimeout(r, 200));
   if (!files){ bibState = "fail"; return; }
@@ -1037,6 +1161,7 @@ function render(){
   for (const [k,kind] of Object.entries(KINDS)) document.getElementById("n-"+k).textContent = Math.min(kind === "livre" ? BOOKS_SHOWN : 1e9, recos.filter(r => r.kind === kind && isActive(r)).length);
   document.getElementById("n-youtube").textContent = videos.filter(v => !DONE_YT.has(v.status) && !HIDDEN_YT.has(v.status)).length + chaines.filter(c => !DONE_CH.has(c.status)).length;
 
+  document.getElementById("n-cine").textContent = affiche ? cineFilms().filter(f => !f.jeunesse && !CINE_DONE.has(f.status) && f.seances.some(upcoming)).length : 0;
   document.getElementById("n-evenements").textContent = evenements.filter(e => !evtDone(e)).length;
 
   const kids = [];
@@ -1045,6 +1170,7 @@ function render(){
   if (readOnly) kids.push(el("div",{class:"notice"},"Lecture seule : seul le propriétaire peut cocher."));
 
   if (t === "plateformes") kids.push(...platformsView());
+  else if (t === "cine") kids.push(...cineView());
   else if (t === "youtube"){
     if (loaded.youtube){
       const sorted = videos.filter(v => !HIDDEN_YT.has(v.status)).sort((a,b) => scoreOf(b) - scoreOf(a) || (a.priorite||2)-(b.priorite||2) || (b.publishedAt||b.addedAt||"").localeCompare(a.publishedAt||a.addedAt||""));
@@ -1150,7 +1276,7 @@ function listen(coll, key){
   const timer = setTimeout(()=>{ offline = true; render(); }, 10000);
   db.collection(coll).onSnapshot(snap => {
     const arr = snap.docs.map(d => Object.assign({id:d.id}, d.data()));
-    if (key === "recos"){ dbRecos = arr; mergeRecos(); } else if (key === "chaines") chaines = arr; else if (key === "achats") achats = arr; else if (key === "evenements") evenements = arr; else videos = arr;
+    if (key === "recos"){ dbRecos = arr; mergeRecos(); } else if (key === "chaines") chaines = arr; else if (key === "achats") achats = arr; else if (key === "evenements") evenements = arr; else if (key === "cine") cineState = arr; else videos = arr;
     loaded[key] = true;
     if (!snap.metadata.fromCache){ clearTimeout(timer); offline = false; }
     if (!isTyping()) render(); else pending = true;
@@ -1166,8 +1292,8 @@ render();
   try { db = window.claude ? await window.claude.use("db") : null; } catch(e){ db = null; }
   tried = true;
   if (!db){ loaded.recos = loaded.youtube = loaded.chaines = loaded.achats = loaded.evenements = true; render(); return; }
-  listen("recos","recos"); listen("youtube","youtube"); listen("chaines","chaines"); listen("evenements","evenements");
-  loadMd().then(loadBib);
+  listen("recos","recos"); listen("youtube","youtube"); listen("chaines","chaines"); listen("evenements","evenements"); listen("cine","cine");
+  loadMd().then(() => Promise.all([loadBib(), loadCine()]));
 })();
 })();
 </script>
