@@ -1572,7 +1572,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Ta liste d'envies
 - lot : 2026-12-12
 - ordre : 10
-- plateformes : Canal+
+- plateformes : Canal+ (pas dans ta formule Canal+ Sport Premium)
 - statut : minisérie terminée
 - nombre de saisons : 1
 - épisodes : 8
@@ -2278,6 +2278,63 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/invincible.html
 - pourquoi : Note de reco : 6,5/10. Sur ton Prime Video, dans ta liste d'envies. Plutôt pour toi seul. Rien à voir avec les super-héros façon CW que tu lâches. 8,7 sur IMDb.
+
+### Fargo (fin de la saison 4 et saison 5)
+- id : s-fargo
+- par : Noah Hawley
+- années : 2014–?
+- genre : Polar, humour noir, anthologie
+- source : Ta liste Seriebox (en attente)
+- lot : 2026-12-19
+- ordre : 36
+- plateformes : Prime Video, Netflix, Canal+ (à vérifier dans ta formule)
+- statut : anthologie, 5 saisons indépendantes
+- nombre de saisons : 5
+- épisodes : 51
+- durée épisode : 55
+- moyenne : 17,0
+- votes : 514
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/fargo.html
+- pourquoi : Note de reco : 9,5/10. Tu lui as mis 18 et tu en es à 36 épisodes sur 51. Il te reste 15 épisodes. Chaque saison se regarde seule : la 5 aussi. 17 de moyenne sur 514 votes. 8,8 sur IMDb.
+
+### Fleabag
+- id : s-fleabag
+- par : Phoebe Waller-Bridge
+- années : 2016–2019
+- genre : Comédie, drame
+- source : Ta liste d'envies
+- lot : 2026-12-19
+- ordre : 37
+- plateformes : Prime Video
+- statut : terminée
+- nombre de saisons : 2
+- épisodes : 12
+- durée épisode : 25
+- moyenne : 16,7
+- votes : 327
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/fleabag.html
+- pourquoi : Note de reco : 8/10. Dans ta liste d'envies. Seulement 12 épisodes de 25 minutes, fin écrite. Pour qui a aimé The Office et Bref. 8,7 sur IMDb.
+
+### The Day of the Jackal
+- id : s-day-of-the-jackal
+- par : Ronan Bennett
+- années : 2024–?
+- genre : Thriller, espionnage
+- source : Nouveau
+- lot : 2026-12-19
+- ordre : 38
+- plateformes : Prime Video
+- statut : en cours (saison 2 en diffusion)
+- nombre de saisons : 2
+- épisodes : 15
+- durée épisode : 51
+- moyenne : 16,3
+- votes : 82
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/the-day-of-the-jackal.html
+- pourquoi : Note de reco : 8/10. Pour qui a aimé 24 heures chrono (18) et Le Bureau des légendes (17). La saison 1 forme un tout. 8,1 sur IMDb.
 
 ## Films
 
