@@ -2279,7 +2279,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - seriebox : https://www.seriebox.com/serie/invincible.html
 - pourquoi : Note de reco : 6,5/10. Sur ton Prime Video, dans ta liste d'envies. Plutôt pour toi seul. Rien à voir avec les super-héros façon CW que tu lâches. 8,7 sur IMDb.
 
-### Fargo (fin de la saison 4 et saison 5)
+### Fargo (fin de la saison 5, puis saison 4)
 - id : s-fargo
 - par : Noah Hawley
 - années : 2014–?
@@ -2296,7 +2296,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 514
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/fargo.html
-- pourquoi : Note de reco : 9/10. Tu lui as mis 18. Tu avais lâché la saison 4 après 6 épisodes sur 11. Chaque saison se regarde seule : tu peux passer directement à la 5 (10 épisodes). 17 de moyenne sur 514 votes. 8,8 sur IMDb.
+- pourquoi : Note de reco : 9/10. Tu lui as mis 18. Tu as vu les saisons 1 à 3 et 6 épisodes de la 5 : il te reste les 4 derniers. La saison 4 (11 épisodes), tu ne l'as jamais vue. Chaque saison se regarde seule. 17 de moyenne sur 514 votes. 8,8 sur IMDb.
 
 ### Fleabag
 - id : s-fleabag
@@ -2373,6 +2373,101 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/watchmen.html
 - pourquoi : Note de reco : 8/10. Dans ta liste d'envies. Minisérie terminée. Par le créateur de Lost (17) et The Leftovers (18). 8,2 sur IMDb.
+
+### Daisy Jones & The Six
+- id : s-daisy-jones
+- par : Scott Neustadter et Michael H. Weber, d'après Taylor Jenkins Reid
+- années : 2023
+- genre : Drame, musique
+- source : Nouveau
+- lot : 2026-12-19
+- ordre : 41
+- plateformes : Prime Video
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 10
+- durée épisode : 50
+- moyenne : 16,4
+- votes : 82
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/daisy-jones-and-the-six.html
+- pourquoi : Note de reco : 7,5/10. Minisérie terminée. D'après l'autrice des Sept Maris d'Evelyn Hugo, dans tes envies. Pour qui a aimé Whiplash et La La Land. 8,1 sur IMDb.
+
+### Goliath
+- id : s-goliath
+- par : David E. Kelley, avec Billy Bob Thornton
+- années : 2016–2021
+- genre : Drame judiciaire, thriller
+- source : Nouveau
+- lot : 2026-12-19
+- ordre : 42
+- plateformes : Prime Video
+- statut : terminée
+- nombre de saisons : 4
+- épisodes : 32
+- durée épisode : 52
+- moyenne : 16,3
+- votes : 23
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/goliath.html
+- pourquoi : Note de reco : 7/10. Terminée, 4 saisons de 8 épisodes. Une affaire par saison, pas un procédural à rallonge comme Suits. Peu de votes sur Seriebox. 8,1 sur IMDb.
+
+### Pagan Peak (Der Pass)
+- id : s-pagan-peak
+- par : Cyrill Boss et Philipp Stennert
+- années : 2019–2023
+- genre : Polar
+- source : Nouveau
+- lot : 2026-12-19
+- ordre : 43
+- plateformes : Prime Video
+- statut : terminée
+- nombre de saisons : 3
+- épisodes : 24
+- durée épisode : 51
+- moyenne : 16,6
+- votes : 16
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/der-pass.html
+- pourquoi : Note de reco : 7/10. Polar germano-autrichien terminé. Le cinéma allemand a tes meilleures moyennes. Pour qui a aimé The Killing (17) et True Detective (17). Très peu de votes sur Seriebox. 8,0 sur IMDb.
+
+### Le Maître du Haut Château (fin)
+- id : s-high-castle
+- par : Frank Spotnitz, d'après Philip K. Dick
+- années : 2015–2019
+- genre : Science-fiction, uchronie
+- source : Ta liste Seriebox (abandonnée)
+- lot : 2026-12-19
+- ordre : 44
+- plateformes : Prime Video
+- statut : terminée
+- nombre de saisons : 4
+- épisodes : 40
+- durée épisode : 55
+- moyenne : 16,1
+- votes : 323
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/the-man-in-the-high-castle.html
+- pourquoi : Note de reco : 6,5/10. Tu l'avais lâchée à 7 épisodes de la fin (33 sur 40), avec un 15. La série est terminée : de quoi boucler.
+
+### Killing Eve
+- id : s-killing-eve
+- par : Phoebe Waller-Bridge, puis d'autres
+- années : 2018–2022
+- genre : Thriller, espionnage
+- source : Ta liste d'envies
+- lot : 2026-12-19
+- ordre : 45
+- plateformes : Netflix
+- statut : terminée
+- nombre de saisons : 4
+- épisodes : 32
+- durée épisode : 42
+- moyenne : 16,1
+- votes : 268
+- stats : Seriebox
+- seriebox : https://www.seriebox.com/serie/killing-eve.html
+- pourquoi : Note de reco : 6,5/10. Dans ta liste d'envies. Terminée. Sur le Netflix de ta chérie. 8,0 sur IMDb.
 
 ## Films
 

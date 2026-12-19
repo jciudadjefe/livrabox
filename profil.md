@@ -26,7 +26,7 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 ### Séries
 - **Mystères à mythologie et récits sur le temps** : *Dark* 19, *Sense8* 19, *Utopia* 19, *Fringe*, *Lost*, *The Leftovers*, *The OA*, *Boku dake ga Inai Machi*.
 - **Grands drames criminels** : *Breaking Bad* 19, *The Wire*, *Oz*, *The Shield*, *Better Call Saul*, *Banshee*.
-- ***Fargo*** : 18. J'ai énormément aimé la saison 1, avec Martin Freeman, dont le jeu est incroyable. Un peu moins la saison 2, je ne me souviens plus de la 3, et j'ai lâché la 4 en cours (6 épisodes sur 11). Je vais peut-être tenter la 5 (19/12/2026).
+- ***Fargo*** : 18. J'ai énormément aimé la saison 1, avec Martin Freeman, dont le jeu est incroyable. Un peu moins la saison 2, je ne me souviens plus de la 3. Je n'ai jamais vu la 4 : c'est la 5 que j'avais commencée (6 épisodes vus), je l'ai reconnue en relançant l'épisode 1 (19/12/2026).
 - **Polars d'enquête** : *Broadchurch*, *Mindhunter*, *The Killing*, *Le Bureau des Légendes*.
 - **Jeux d'enquête et de rôles cachés** : *Loups Garous* (Canal+) 18 aux saisons 1 et 2. J'adore le côté enquête et rôle caché : ce sont les jeux de société que j'aime (type Loup-garou). Je trouve l'émission drôle et super intéressante (14/12/2026). Les séries d'enquête à suspects multiples, avec de l'humour, sont une bonne piste. Je ne regarde pas du tout la télévision : les autres jeux télé (Les Traîtres, The Mole…) ne me parlent pas. *À couteaux tirés* : vu, sympa sans plus (le whodunit comique n'est pas un genre fort pour moi).
 - **True crime documentaire** : *Making a Murderer* 19, *Grégory*, *Don't F**k with Cats*, *The Keepers*, *13 Novembre*.
