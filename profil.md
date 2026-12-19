@@ -141,7 +141,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Outreau, un cauchemar français* (Netflix, true crime) : en cours avec ma chérie, 2 épisodes vus sur 4 (12/12/2026).
 - *Le Chant du loup* (2019, François Civil) : prévu avec ma chérie le soir du 24/12/2026. J'avais vu une émission *Legend* avec une « oreille d'or » de la Marine : super intéressant (19/12/2026).
 - *Changer l'eau des fleurs* (Jeunet, 2026, au CGR Niort) : ma chérie veut vraiment le voir ; je le note moins haut mais on ira voir (19/12/2026). Elle emprunte aussi des livres et des DVD à la bibliothèque.
-- **Au ciné** : je vais au CGR Niort et au Moulin du Roc ; je veux l'affiche notée pour moi, filtrable par jour, heure et VF/VOSTFR (19/12/2026).
+- **Au ciné** : je vais au CGR Niort et au Moulin du Roc ; je veux l'affiche notée pour moi, filtrable par jour, heure et VF/VOSTFR (19/12/2026). Dans Suivi Médias, je ne veux pas de compteur à côté des onglets, et le menu ne doit pas bouger quand je change d'onglet.
 - *Loups Garous* saison 3 (Canal+) : commencée avec ma chérie, épisode 1 vu (14/12/2026). J'ai « giga envie » de la binge-watcher (saisons 1 et 2 notées 18).
 - *Dark* : énième revisionnage, épisode 1x09 vu (carnet, 07/12/2026).
 - YouTube : regarde la vidéo de Bazar du Grenier où ils jouent un Jedi (12/12/2026), alors que le JDR *Cyberpunk* de la même chaîne avait été skippé.

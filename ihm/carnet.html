@@ -39,7 +39,7 @@ nav{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
 nav a{flex:0 0 auto;text-decoration:none;color:var(--muted);font-weight:600;font-size:.88rem;padding:8px 6px 10px;border-bottom:3px solid transparent;display:flex;gap:6px;align-items:center}
 nav a[aria-current="page"]{color:var(--fg);border-color:var(--k,var(--accent))}
 nav a:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
-nav .n{font-family:var(--mono);font-size:.72rem;background:var(--line);color:var(--fg);border-radius:99px;padding:0 6px}
+nav .n{display:none!important;font-family:var(--mono);font-size:.72rem;background:var(--line);color:var(--fg);border-radius:99px;padding:0 6px}
 main .wrap{padding-block:18px 48px;display:flex;flex-direction:column;gap:14px}
 .notice{font-size:.85rem;color:var(--muted);padding:10px 12px;border:1px dashed var(--line);border-radius:10px}
 .notice.warn{color:var(--warn);background:var(--warn-soft);border-style:solid;border-color:transparent}
@@ -619,6 +619,7 @@ function recoCard(r){
     el("div",{class:"meta"},
       r.source ? el("span",{class:"tag"+(isOwned(r)?" kindle":"")}, r.source) : null,
       r.wish ? el("span",{class:"tag wish"},"Dans tes envies Livraddict") : null,
+      r.kind === "film" && affiche && (affiche.films||[]).some(f => norm(f.title) === norm(r.title) && f.seances.some(upcoming)) ? el("a",{class:"tag ok",href:"#cine",style:"text-decoration:none"},"🍿 À l'affiche à Niort : voir les séances") : null,
       r.integre && r.status ? el("span",{class:"tag ok"},"Pris en compte dans ton profil") : null),
     siteLinks(r),
     trackerBlock(r),
@@ -1156,8 +1157,6 @@ async function loadBib(){
 function render(){
   const t = tab();
   document.querySelectorAll("#tabs a").forEach(a => a.setAttribute("aria-current", a.dataset.tab === t ? "page" : "false"));
-  const act = document.querySelector('#tabs a[aria-current="page"]');
-  if (act){ const nv = act.parentElement; if (act.offsetLeft + act.offsetWidth > nv.scrollLeft + nv.clientWidth || act.offsetLeft < nv.scrollLeft) nv.scrollLeft = act.offsetLeft - 8; }
   for (const [k,kind] of Object.entries(KINDS)) document.getElementById("n-"+k).textContent = Math.min(kind === "livre" ? BOOKS_SHOWN : 1e9, recos.filter(r => r.kind === kind && isActive(r)).length);
   document.getElementById("n-youtube").textContent = videos.filter(v => !DONE_YT.has(v.status) && !HIDDEN_YT.has(v.status)).length + chaines.filter(c => !DONE_CH.has(c.status)).length;
 
@@ -1229,8 +1228,8 @@ function render(){
         shown = null;
       } else {
         const act = items.filter(r => !DONE_RECO.has(r.status));
-        const visible = act.filter(r => canSee(r) || r.status === "en_cours");
-        const hidden = act.filter(r => !visible.includes(r));
+        const visible = act;
+        const hidden = [];
         kids.push(seriesBar(visible, kind));
         shown = visible.filter(r => (kind !== "serie" || !filt.sstat || (filt.sstat === "fin") === isEnded(r))
           && (!filt.sgenre || genresOf(r).includes(filt.sgenre)) && (!(filt.splats||[]).length || platOf(r).some(p => filt.splats.includes(p)))
@@ -1286,6 +1285,10 @@ function isTyping(){ const a = document.activeElement; return a && (a.tagName ==
 document.addEventListener("focusout", () => setTimeout(()=>{ if (pending && !isTyping()){ pending = false; render(); } }, 400));
 
 window.addEventListener("hashchange", render);
+// Le menu garde sa position quand on change d'onglet (et après un rechargement de la page)
+(() => { const nv = document.getElementById("tabs");
+  try { const x = Number(sessionStorage.getItem("suivi-nav-x")); if (x) nv.scrollLeft = x; } catch(e){}
+  nv.addEventListener("scroll", () => { try { sessionStorage.setItem("suivi-nav-x", String(nv.scrollLeft)); } catch(e){} }, {passive:true}); })();
 render();
 (async () => {
   for (let i = 0; i < 30 && !window.claude; i++) await new Promise(r => setTimeout(r, 100));

@@ -46,10 +46,10 @@
   "presse": 3.3,
   "spect": 4.1,
   "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html",
-  "reco": 7,
+  "reco": 5.5,
   "why": [
-   "Ta chérie veut le voir : bonne sortie à deux.",
-   "Si tu as aimé La Vie est belle (18) ou Hatchi (18), les films d'émotion te réussissent.",
+   "Ta chérie tient à le voir : bonne sortie à deux.",
+   "Les films d'émotion te réussissent (La Vie est belle 18, Hatchi 18), surtout quand ils ont du rythme.",
    "4,1/5 chez les spectateurs AlloCiné."
   ],
   "jeunesse": false,
