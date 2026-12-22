@@ -76,6 +76,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Musique et concerts** (18/12/2026) : j'apprécie beaucoup la cold wave en ce moment. Je ne cherche pas de recos musicales (YouTube et la radio me sortent déjà des artistes dans ce style). Je veux plutôt être prévenu quand mes artistes passent en concert à 2-4 h de route de Niort (ou plus loin si ça vaut le coup). Voir Lebanon Hanover serait un vrai plaisir. Plus largement, les événements liés à mes goûts (concerts, F1 et sport auto, spectacles) vont dans l'onglet « Événements » du Suivi Médias. Je veux plus de propositions, y compris des artistes proches que je ne connais pas encore, et je ferai des retours (boutons « Trop loin » et « Trop cher » pour calibrer). J'aime qu'on soit force de proposition, y compris pour de nouvelles fonctionnalités (18/12/2026).
 - **Événements cochés** (18/12/2026) : *24 Heures du Mans* 2027 (9-13 juin, ≈ 2h50 de Niort) marqué « envie ». Le sport auto en vrai m'intéresse.
 - **Festivals** (18/12/2026) : pas de gros festival où il faut dormir sur place, avec trop de monde : le Hellfest, c'est non (même pour Lebanon Hanover). Je préfère les concerts en salle, faisables dans la soirée ou avec un aller-retour simple.
+- **Comptes rendus** (22/12/2026) : pas de fenêtre à remplir quand je coche quelque chose. Je préfère que Claude me demande de détailler ce que j'ai aimé, abandonné ou pas aimé, et je réponds par un vocal.
 - **Rappels** (18/12/2026) : pas de notifications dans Google Agenda ni de tâches Todoist (je ne les regarde pas). Les rappels passent par le projet Medias (la tâche du vendredi poste un message avec ce qu'il y a à regarder).
 - **Liens YouTube** (18/12/2026) : sur mon téléphone, les liens du Suivi Médias ouvrent YouTube dans le navigateur, où je ne suis pas connecté à mon compte YouTube Premium, au lieu de l'appli. Du coup je ne regardais pas les vidéos conseillées. Il faut que ce soit pratique à ouvrir.
 - **Le sport auto** : F1 (Depielo, LucasParleF1, chaîne officielle F1, RMC Sport, Canal+ Sport) et sim racing (GTWorld).
@@ -151,14 +152,14 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 
 ## En cours
 
-- *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : fini (Suivi Médias, décembre 2026), j'appréciais beaucoup en cours de lecture. Pas encore noté.
-- *Là où chantent les écrevisses* (Delia Owens) : abandonné (Suivi Médias, 22/12/2026).
+- *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : fini, **17** (22/12/2026). Beaucoup aimé. Je m'attendais au style du film *Hostel*. Comme d'habitude, je n'ai pas vu venir la fin.
+- *Là où chantent les écrevisses* (Delia Owens) : abandonné (22/12/2026). Je n'arrivais pas à accrocher au drame familial du début.
 - *On était des loups* (Sandrine Collette) : en cours de lecture (Suivi Médias, 22/12/2026).
 - *Jurassic Park* (Crichton) : « pas pour moi » (Suivi Médias, décembre 2026).
 - *Incendies* (Villeneuve) : envie de le voir (Suivi Médias, décembre 2026).
 - *The Devil's Hour* (Prime Video) : je la commence le soir du 22/12/2026. *The Missing* me tentait aussi.
 - *Steins;Gate* : peut-être un jour, mais pas envie d'un animé en ce moment (22/12/2026). Mise de côté jusqu'au 22/03/2027.
-- *Atomka* (Thilliez) me tente pour la suite.
+- *Atomka* et *Vertige* (Thilliez) : je veux les acheter, mais j'attends une promo Kindle (22/12/2026).
 - *Les Revenants* : voulais la commencer le 12/12/2026, mais elle n'est pas dans ma formule Canal+.
 - *Outreau, un cauchemar français* (Netflix, true crime) : en cours avec ma chérie, 2 épisodes vus sur 4 (12/12/2026).
 - *Le Chant du loup* (2019, François Civil) : prévu avec ma chérie le soir du 24/12/2026. J'avais vu une émission *Legend* avec une « oreille d'or » de la Marine : super intéressant (19/12/2026).

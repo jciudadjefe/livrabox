@@ -32,11 +32,13 @@ Règles YouTube :
    - ajoute les critères des fiches « Sans critères » que tu peux renseigner, et relance ;
    - envoie `.dbpush/ops.json` avec db_write_files (50 fiches max par appel, un appel à la fois), puis efface `.dbpush` ;
    - commit et push sur main, copie `recos.md`, `profil.md` et `criteres.md` dans `/mnt/project-files/livrabox/`.
+9 quater. **Comptes rendus** (demande de Jérémy du 22/12/2026 : pas de fenêtre à remplir dans la page, c'est Claude qui lui demande de détailler ce qu'il a coché, et il répond par un vocal). `db_list` (`as_file: true`) des collections `recos`, `youtube` et `cine`, puis `python3 scripts/a_detailler.py <les 3 fichiers> --max 5`. Pose ces questions dans le message final, puis passe `compteRendu` à "demande" sur ces fiches (update, ifVersion) : une question ne se pose qu'une fois. Écarte les titres sur lesquels profil.md a déjà son avis et passe-les à "fait". Quand il répond : note et avis dans la fiche (`note`, `comment` en quelques mots, `compteRendu: "fait"`, `integre: true`), goût dans profil.md, ajustement si besoin, puis étape 9 ter.
 10. **Message final** (c'est son rappel : il ne veut ni agenda ni Todoist, il lit ce fil grâce à la notification). Commence par « Ce qu'il y a à regarder cette semaine », puis, en phrases courtes :
    - les événements ajoutés (titre, date, ville, temps de route) ;
    - les billetteries à surveiller : événements `envie` ou priorité 1 dont la billetterie ouvre ou ferme dans les 3 semaines, ou qui ont lieu dans le mois ;
    - la playlist : si l'étape 8 bis a marché, « Ta playlist « À voir (Claude) » est à jour dans l'appli YouTube (Bibliothèque) » avec son lien `https://www.youtube.com/playlist?list=…` ; sinon le lien `https://www.youtube.com/watch_videos?video_ids=ID1,ID2,…` (50 max). Ajoute le nombre de vidéos et 2 ou 3 titres phares ;
    - recos recalculées : les 3 plus gros changements de note et la raison en quelques mots (rien si aucune note n'a bougé d'au moins 1 point) ;
    - au ciné : les 2 ou 3 films à l'affiche les mieux notés pour lui cette semaine (note de reco) ;
+   - « À me raconter, en vocal si tu veux » : 5 titres au plus, numérotés, avec la question de l'étape 9 quater (rien s'il n'y a rien à détailler) ;
    - en une ligne : historique Takeout lu ou non, vidéos remplacées.
-   Termine par un lien vers le Suivi Médias. Pas plus de 13 lignes.
+   Termine par un lien vers le Suivi Médias. Pas plus de 18 lignes.

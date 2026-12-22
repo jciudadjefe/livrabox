@@ -31,7 +31,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 5
+- ordre : 6
 - livraddict : https://www.livraddict.com/biblio/livre/le-boyfriend.html
 - moyenne : 16,1
 - stats : Livraddict
@@ -67,7 +67,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 6
+- ordre : 7
 - moyenne : 17,1
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=L%C3%A0+o%C3%B9+chantent+les+%C3%A9crevisses+Delia+Owens&i=digital-text
@@ -276,7 +276,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/dungeon-crawler-carl-tome-1.html
 - kindle : https://www.amazon.fr/s?k=Dungeon+Crawler+Carl%2C+tome+1+Matt+Dinniman&i=digital-text
 - pages : 508
-- pourquoi : Note de reco : 7/10. Moyenne de 17,3. De la SF qui se dévore, pour alterner après un polar.
+- pourquoi : Note de reco : 7,5/10. Moyenne de 17,3. De la SF qui se dévore, pour alterner après un polar.
 
 ### Les Lendemains
 - id : l-les-lendemains
@@ -411,7 +411,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais, la trilogie entière)
 - lot : 2026-11-28
-- ordre : 61
+- ordre : 62
 - livraddict : https://www.livraddict.com/biblio/livre/l-assassin-royal-tome-01-l-apprenti-assassin.html
 - moyenne : 17,2
 - stats : Livraddict
@@ -628,7 +628,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 7
+- ordre : 8
 - moyenne : 17,2
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=November+9+Colleen+Hoover&i=digital-text
@@ -755,7 +755,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 62
+- ordre : 63
 - moyenne : 16,0
 - stats : Livraddict
 - votes : 202
@@ -902,12 +902,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 8
+- ordre : 5
 - moyenne : 16,4
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Puzzle+Franck+Thilliez&i=digital-text
 - pages : 378
-- pourquoi : Note de reco : 8,5/10. Dans tes envies Livraddict. Thilliez hors série, livre seul.
+- pourquoi : Note de reco : 9/10. Dans tes envies Livraddict. Thilliez hors série, livre seul.
 
 ### La Maison des voix
 - id : l-maison-des-voix
@@ -1003,7 +1003,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 63
+- ordre : 61
 - moyenne : 17,3
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Les+Fianc%C3%A9s+de+l%27hiver+Christelle+Dabos&i=digital-text
@@ -1011,7 +1011,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 7556
 - lecteurs : 11449
 - livraddict : https://www.livraddict.com/biblio/livre/la-passe-miroir-tome-1-les-fiances-de-l-hiver.html
-- pourquoi : Note de reco : 6/10. Dans tes envies Livraddict, noté 17,3. Une fantasy française, pour qui a aimé Harry Potter.
+- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict, noté 17,3. Une fantasy française, pour qui a aimé Harry Potter.
 
 ### Ready Player One
 - id : l-ready-player-one
