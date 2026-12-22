@@ -41,7 +41,7 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 - **Réalisateurs favoris** : **Christopher Nolan** (*Interstellar*, *Inception*, *Memento*, *Le Prestige*), **David Fincher** (*Seven*, *Fight Club*, *Gone Girl*, *The Game*), **Denis Villeneuve** (*Prisoners*, *Premier contact*), **Tarantino** (*Pulp Fiction*, *Reservoir Dogs*).
 - **Films d'émotion** : *La Vie est belle*, *Hatchi*, *Whiplash*, *La La Land*, *L'Odyssée de Pi*. *Patients* (Grand Corps Malade, vu avec ma chérie le 13/12/2026) : 16, très sympa et très touchant.
 - **Origines** : surtout des films américains, mais mes meilleures moyennes vont aux films allemands (15,9, avec *La Vague*, *Who Am I*, *La Vie des autres*). J'apprécie aussi le cinéma coréen (*Parasite*, *Okja*).
-- **Vu via le carnet** : *Everything Everywhere All at Once* fini (novembre 2026, pas encore noté).
+- ***Everything Everywhere All at Once*** : abandonné (22/12/2026). J'adore ce thème (un peu voyage temporel), mais c'était trop « what the fuck ».
 
 ### YouTube
 Mes chaînes préférées (liste donnée le 28/11/2026) : Aliens, Bazar du Grenier, Joueur du Grenier (JDG), OK Charlotte, Benoît Le Corre, Depielo et Depielo+, Dryv, Eric Flag, Feldup, Fouloscopie, Fabien Olicard, Revues du Monde, Obscuria, Vzion, Sylvinq.
@@ -91,7 +91,8 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 ## Ce que je n'aime pas
 
 - **Les livres avec trop de personnages** : j'ai mis 16 au *Sang des innocents* (S. A. Cosby, fini fin novembre 2026, book club « USA »). Je l'ai bien aimé, mais il y avait beaucoup trop de personnages secondaires nommés (le fleuriste, la voisine, le boucher…) et j'étais perdu sur qui était qui, au point d'avoir oublié le dénouement deux semaines après. Éviter les romans chorals ou à très grande distribution.
-- **Silo** (Hugh Howey) : abandonné (novembre 2026).
+- **Silo** (Hugh Howey) : abandonné (novembre 2026). Trop long, l'histoire n'avançait pas, je m'ennuyais et je me forçais à lire.
+- **Becky Chambers** : je n'aime pas. Ne plus me la proposer (22/12/2026). *L'Espace d'un an* ne m'a laissé aucun souvenir.
 - ***Dans la forêt*** (Jean Hegland, a priori ; acheté sur Kindle) : abandonné (décembre 2026), je ne compte pas le retenter (ma chérie l'a lu). Pour le thème faune et flore, je pense plutôt à du nature writing (« The Wild », titre à confirmer).
 - **Les suites sans le tome 1** : ne jamais me recommander un tome 2 ou plus si je n'ai pas lu le premier (remarque du 28/11/2026 sur *Il était deux fois*, tome 2 de la série Caleb Traskman de Thilliez). Recommander le tome 1 à la place.
 
@@ -100,7 +101,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Les films d'auteur esthétisants ou provocants** : *Only God Forgives* 9, *Spring Breakers* 8, *The Substance* 8, *L'Échelle de Jacob* 8.
 - ***Fleabag*** : essayé vite fait, ça ne m'a rien dit (19/12/2026).
 - **Les parodies et les comédies lourdes** : *Spartatouille* 8, *Big Movie* 8, *Bachelorette* 6, *Les Bronzés 3* 9. Les comédies horrifiques et policières sont mes genres de films les moins bien notés.
-- **Le crime organisé et les sagas mafieuses** : les recos *Gomorra* (et ce genre-là) ne me tentent vraiment pas (14/12/2026), même avec de bonnes notes. *Dexter : Les Origines* : pas pour moi (carnet, 12/12/2026).
+- **Le crime organisé et les sagas mafieuses** : les recos *Gomorra* (et ce genre-là) ne me tentent vraiment pas (14/12/2026), même avec de bonnes notes. *Dexter : Les Origines* : essayé, bof, toujours la même sauce que *Dexter*, vu plus jeune (22/12/2026).
 - **Les séries procédurales qui s'étirent** : je décroche des longues séries de network (*Castle*, *The Mentalist*, *Blindspot*, *The Blacklist*, *Suits*, *Designated Survivor*).
 - **Ce que je lâche en 5 épisodes ou moins** (analyse du 22/12/2026) : le costume (40 %), la fantasy (38 %), les fictions sur des faits réels (une sur trois, petit échantillon) et les drames (31 %). L'horreur dépasse rarement 16, sauf *Hill House*.
 - ***Le Maître du Haut Château*** : pas envie de la finir (Suivi Médias, « pas pour moi »).
@@ -155,11 +156,12 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : fini, **17** (22/12/2026). Beaucoup aimé. Je m'attendais au style du film *Hostel*. Comme d'habitude, je n'ai pas vu venir la fin.
 - *Là où chantent les écrevisses* (Delia Owens) : abandonné (22/12/2026). Je n'arrivais pas à accrocher au drame familial du début.
 - *On était des loups* (Sandrine Collette) : en cours de lecture (Suivi Médias, 22/12/2026).
-- *Jurassic Park* (Crichton) : « pas pour moi » (Suivi Médias, décembre 2026).
+- *Jurassic Park* (Crichton) : pas envie du livre, le film m'a beaucoup ennuyé (22/12/2026). Je préfère lire un livre qui a donné un film, plutôt qu'un livre tiré d'un film.
 - *Incendies* (Villeneuve) : envie de le voir (Suivi Médias, décembre 2026).
 - *The Devil's Hour* (Prime Video) : je la commence le soir du 22/12/2026. *The Missing* me tentait aussi.
 - *Steins;Gate* : peut-être un jour, mais pas envie d'un animé en ce moment (22/12/2026). Mise de côté jusqu'au 22/03/2027.
-- *Atomka* et *Vertige* (Thilliez) : je veux les acheter, mais j'attends une promo Kindle (22/12/2026).
+- *Atomka* (Thilliez) : je veux l'acheter, mais j'attends une promo Kindle. *Vertige* : déjà acheté (22/12/2026).
+- *Memories of Murder* et *Comancheria* : je ne les connais pas, donc pas d'avis (22/12/2026).
 - *Les Revenants* : voulais la commencer le 12/12/2026, mais elle n'est pas dans ma formule Canal+.
 - *Outreau, un cauchemar français* (Netflix, true crime) : en cours avec ma chérie, 2 épisodes vus sur 4 (12/12/2026).
 - *Le Chant du loup* (2019, François Civil) : prévu avec ma chérie le soir du 24/12/2026. J'avais vu une émission *Legend* avec une « oreille d'or » de la Marine : super intéressant (19/12/2026).

@@ -2,7 +2,7 @@
  "f-eeaao": {
   "kind": "film",
   "title": "Everything Everywhere All at Once",
-  "status": "fini"
+  "status": "abandonne"
  },
  "f-incendies": {
   "kind": "film",
@@ -60,11 +60,6 @@
   "kind": "livre",
   "title": "Silo",
   "status": "abandonne"
- },
- "l-vertige": {
-  "kind": "livre",
-  "title": "Vertige",
-  "status": "envie"
  },
  "s-dark-revisionnage": {
   "kind": "serie",

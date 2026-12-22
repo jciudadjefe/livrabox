@@ -18,7 +18,7 @@ from suivi import closes, suivi
 
 MOY_LIVRE = 16.8  # moyenne Livraddict par défaut : absente, ou moins de 30 votes
 # Points sur 10 qui viennent de ce qu'il a dit, pas du calcul.
-AJUST = {"twist": .5, "thriller": .5, "polar": .5, "concept": .5, "espace": .5, "contemplatif": -1.5, "personnages": -1.5, "classique": -1, "onirique": -1.5, "fantasy": -1}
+AJUST = {"twist": .5, "thriller": .5, "polar": .5, "concept": .5, "espace": .5, "adapte": .5, "contemplatif": -1.5, "personnages": -1.5, "classique": -1, "onirique": -1.5, "fantasy": -1}
 
 
 def biblio():

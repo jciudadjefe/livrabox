@@ -83,7 +83,8 @@ Tirés de 82 livres notés (22/12/2026) : *Harry Potter*, *Lastman* et *Ramirez*
 
 - **L'auteur compte plus que la moyenne Livraddict.** Tous mes Thilliez ont 15 ou plus, Carrisi 16 ou 17, McFadden 16 et 18, Hoover 17 et 17.
 - **La moyenne Livraddict aide peu** : *Vous n'aurez pas ma haine* 18 chez les autres, 12 chez moi.
-- **Le genre n'a pas amélioré la prédiction**, faute de livres. Ces réglages viennent donc de ce que j'ai dit ou de quelques livres, sans test : thriller et polar +0,5 ; SF à concept fort +0,5 ; espace +0,5 ; fantasy -1 ; onirique ou contemplatif -1,5 ; trop de personnages -1,5 ; classique -1 ; pas de moyenne fiable -1.
+- **Autrice à ne plus proposer** : Becky Chambers.
+- **Le genre n'a pas amélioré la prédiction**, faute de livres. Ces réglages viennent donc de ce que j'ai dit ou de quelques livres, sans test : thriller et polar +0,5 ; SF à concept fort +0,5 ; espace +0,5 ; livre qui a donné un film +0,5 ; fantasy -1 ; onirique ou contemplatif -1,5 ; trop de personnages -1,5 ; classique -1 ; pas de moyenne fiable -1.
 - **Test à l'aveugle** (auteur et moyenne seulement) : 43 % de 17 et plus dans le quart le mieux classé, 5 % dans le dernier. Les deux quarts du milieu ne se distinguent pas, et l'erreur moyenne est presque la même qu'en donnant toujours ma moyenne (1,40 contre 1,43). La grille est donc **fragile** : elle repère surtout les auteurs sûrs et les livres à éviter.
 
 Les notes sur 10 suivent la même échelle que les séries : 14/20 donne 5, chaque point en plus ajoute 1,6, plafond à 9.
