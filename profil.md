@@ -32,7 +32,8 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 - **True crime documentaire** : *Making a Murderer* 19, *Grégory*, *Don't F**k with Cats*, *The Keepers*, *13 Novembre*.
 - **Horreur de Mike Flanagan** : *The Haunting of Hill House* 17, *Bly Manor* 16.
 - **Comédies « malaise »** : *The Office (US)* 19, *Parks and Recreation*, *Psychoville*, *The League of Gentlemen*.
-- **Séries bouclées** : je finis bien plus souvent les minis séries et les séries terminées en peu de saisons.
+- **Séries bouclées** : je finis 87 % des séries de 8 épisodes ou moins, contre environ un tiers au-delà de 50. Mais finir n'est pas aimer : seules 13 % des très courtes ont 17 ou plus (analyse du 22/12/2026, voir `criteres.md`).
+- **Ce qui me réussit le mieux** (analyse du 22/12/2026) : le mystère, le true crime documentaire et le drame criminel (environ 16 de moyenne, 40 à 45 % de notes à 17 et plus).
 
 ### Films
 - **Twist et structure tordue** : *Usual Suspects* 19, *Seven* 19, *Memento*, *Fight Club*, *Shutter Island*, *Predestination*, *Le Prestige*, *Slevin*, *The Game*, *Who Am I*.
@@ -98,6 +99,8 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Les parodies et les comédies lourdes** : *Spartatouille* 8, *Big Movie* 8, *Bachelorette* 6, *Les Bronzés 3* 9. Les comédies horrifiques et policières sont mes genres de films les moins bien notés.
 - **Le crime organisé et les sagas mafieuses** : les recos *Gomorra* (et ce genre-là) ne me tentent vraiment pas (14/12/2026), même avec de bonnes notes. *Dexter : Les Origines* : pas pour moi (carnet, 12/12/2026).
 - **Les séries procédurales qui s'étirent** : je décroche des longues séries de network (*Castle*, *The Mentalist*, *Blindspot*, *The Blacklist*, *Suits*, *Designated Survivor*).
+- **Ce que je lâche en 5 épisodes ou moins** (analyse du 22/12/2026) : le costume (40 %), la fantasy (38 %), les fictions sur des faits réels (une sur trois, petit échantillon) et les drames (31 %). L'horreur dépasse rarement 16, sauf *Hill House*.
+- ***Le Maître du Haut Château*** : pas envie de la finir (Suivi Médias, « pas pour moi »).
 - **Les super-héros façon CW** : *Arrow*, *The Flash*, *Supergirl*, *Legends of Tomorrow*, *Iron Fist* (11 à 14).
 - **Le costume et la fresque historique au long cours** : abandonnés *Outlander*, *Downton Abbey*, *Merlin*, *Versailles*, *Vikings*, *Black Sails*.
 
@@ -117,7 +120,8 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **En couple** : certaines séries se regardent avec ma chérie : en ce moment *Dark*, *Outreau* et *Loups Garous* (14/12/2026). Je les garde pour quand on est tous les deux.
 - **Infos pratiques sur les recos** : je veux voir le nombre de pages d'un livre, la durée d'un film, et pour une série son statut (en cours ou terminée), le nombre de saisons, le nombre total d'épisodes et la durée d'un épisode.
 - **Recos de livres** (28/11/2026) : je veux une longue liste (50 livres affichés, classés du plus conseillé au moins conseillé), en piochant beaucoup dans ce que j'ai déjà acheté sur Kindle et dans mes envies Livraddict. La première sélection de 20 ne m'inspirait pas vraiment. *Les Secrets de la femme de ménage* : pas en ce moment, à reproposer fin février 2027.
-- **Recos de proches** (22/12/2026) : on m'a conseillé *Jour polaire* et *Maison close* (Canal+) et *Little Bird* (minisérie Arte). Ajoutées au Suivi Médias, pas encore vues.
+- **Recos de proches** (22/12/2026) : on m'a conseillé *Jour polaire* et *Maison close* (Canal+) et *Little Bird* (minisérie Arte). Ajoutées au Suivi Médias, pas encore vues. Aucune des trois n'est disponible chez moi, même si JustWatch annonce les deux premières sur Canal+ (22/12/2026).
+- **Critères de reco** (22/12/2026) : je veux des recos fondées sur tout mon profil, pas sur une ou deux séries proches. Grille et chiffres dans `criteres.md`.
 - **Recos de séries** (12/12/2026) : je voulais une longue liste de séries dispo sur Canal+, avec une note de recommandation sur 10 et classées de la plus à la moins conseillée. Je ne me souvenais plus avoir donné mes séries vues : l'export Seriebox du 28/11/2026 fait foi. Mon offre Canal+ donne accès à des séries HBO (The Pitt, The White Lotus) mais pas à tout HBO Max.
 - **Croisements** : j'aime lire le livre et voir l'adaptation (*Harry Potter*, *Le Prestige*, *Misery*, *Fight Club*, *Seul sur Mars*, *Projet Dernière Chance*, *La Ligne verte*).
 
@@ -136,7 +140,11 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 
 ## En cours
 
-- *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : en cours depuis le 29/11/2026, j'apprécie beaucoup (12/12/2026).
+- *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : fini (Suivi Médias, décembre 2026), j'appréciais beaucoup en cours de lecture. Pas encore noté.
+- *Là où chantent les écrevisses* (Delia Owens) : en cours de lecture (Suivi Médias, décembre 2026).
+- *Jurassic Park* (Crichton) : « pas pour moi » (Suivi Médias, décembre 2026).
+- *Incendies* (Villeneuve) : envie de le voir (Suivi Médias, décembre 2026).
+- Séries envisagées sur Prime Video le soir du 22/12/2026 : *The Missing*, *The Devil's Hour* ou *Le Suspect* (sans offre en France selon JustWatch).
 - *Atomka* (Thilliez) me tente pour la suite.
 - *Les Revenants* : voulais la commencer le 12/12/2026, mais elle n'est pas dans ma formule Canal+.
 - *Outreau, un cauchemar français* (Netflix, true crime) : en cours avec ma chérie, 2 épisodes vus sur 4 (12/12/2026).
@@ -144,6 +152,6 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Sirât* (Oliver Laxe, 2025, Canal+) : vu le 19/12/2026, pas encore noté. « Pas détestable, surprenant. » Je l'avais noté 3,5/10 en reco à cause de mes rejets du cinéma d'auteur provocant (Only God Forgives, The Substance) : c'était trop sévère, un film d'auteur sensoriel peut me surprendre.
 - *Changer l'eau des fleurs* (Jeunet, 2026, au CGR Niort) : ma chérie veut vraiment le voir ; je le note moins haut mais on ira voir (19/12/2026). Elle emprunte aussi des livres et des DVD à la bibliothèque.
 - **Au ciné** : je vais au CGR Niort et au Moulin du Roc ; je veux l'affiche notée pour moi, filtrable par jour, heure et VF/VOSTFR (19/12/2026). Dans Suivi Médias, je ne veux pas de compteur à côté des onglets, et le menu ne doit pas bouger quand je change d'onglet.
-- *Loups Garous* saison 3 (Canal+) : commencée avec ma chérie, épisode 1 vu (14/12/2026). J'ai « giga envie » de la binge-watcher (saisons 1 et 2 notées 18).
+- *Loups Garous* saison 3 (Canal+) : finie (Suivi Médias, décembre 2026). J'ai « giga envie » de la binge-watcher (saisons 1 et 2 notées 18).
 - *Dark* : énième revisionnage, épisode 1x09 vu (carnet, 07/12/2026).
 - YouTube : regarde la vidéo de Bazar du Grenier où ils jouent un Jedi (12/12/2026), alors que le JDR *Cyberpunk* de la même chaîne avait été skippé.

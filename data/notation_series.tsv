@@ -1,0 +1,53 @@
+# id	familles	ajustements (voir criteres.md)
+s-we-own-this-city	crime	reel court
+s-the-pitt	med	encours
+s-time	crime	court
+s-gangs-of-london	crime	mafia encours
+s-engrenages	enq,crime	long
+s-empathie	drame	encours
+s-leffondrement	sf	court
+s-zerozerozero	crime	mafia court
+s-yellowjackets	myst,horreur	coupee_offre
+s-blue-lights	enq	encours
+s-babylon-berlin	enq,costume	coupee_offre
+s-this-city-is-ours	crime	mafia encours
+s-the-white-lotus	drame,com	
+s-the-agency	espion	encours
+s-valide	drame	
+s-sa-majeste-des-mouches	drame	court
+s-bri	enq	
+s-ceci-nest-pas-un-crime	enq	court
+s-desordres	com	
+s-prisoner	thriller	
+s-plaine-orientale	enq	mafia encours
+s-possessions	thriller	court
+s-counterpart	espion,myst	court
+s-midnight-mass	horreur	court createur+
+s-usher	horreur	court createur+
+s-happy-valley	enq	court
+s-mare-of-easttown	enq	court
+s-slow-horses	espion	encours
+s-from	myst,horreur	encours
+s-steins-gate	myst,anim	court
+s-les-revenants	myst	court
+s-the-devils-hour	myst,enq	court
+s-the-missing	enq	court
+s-outer-range	myst,sf	sansfin
+s-hippocrate	med	encours
+s-la-residence	enq,com	court
+s-adolescence	drame,enq	court
+s-fallout	sf	encours
+s-1899	myst	createur+ sansfin
+s-bodies	myst,enq	court
+s-double-piege	thriller	court createur-
+s-invincible	anim,super	encours
+s-day-of-the-jackal	espion	encours
+s-sharp-objects	enq,thriller	court
+s-watchmen	myst,sf,super	court createur+
+s-daisy-jones	drame	court
+s-goliath	jur	
+s-pagan-peak	enq	court
+s-killing-eve	espion,thriller	
+s-little-bird	drame	reel court proche
+s-jour-polaire	enq,thriller	court proche
+s-maison-close	costume	sansfin proche
