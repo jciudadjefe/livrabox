@@ -1,5 +1,7 @@
 # Mes critères de reco
 
+**Recalcul automatique** : `python3 scripts/recalculer.py` réapprend les poids à partir des exports et de ce que je saisis dans le Suivi Médias (`data/suivi_notes.json`), puis renote tout. Un abandon sans note compte pour 13/20. La tâche du vendredi soir le lance chaque semaine. Un goût que j'exprime en mots n'est pas lu par le calcul : Claude le traduit en ajustement dans `data/notation_*.tsv`.
+
 Séries d'abord, puis [films](#films) et [livres](#livres).
 
 # Séries
@@ -35,7 +37,7 @@ Tirés le 22/12/2026 de mes 286 séries commencées (export Seriebox du 28/11/20
 
 ## La grille
 
-1. **Note attendue sur 20**, calculée sur mes 277 séries notées qui ont une note IMDb (relevé du 22/12/2026, `data/seriebox/imdb_notes.tsv`). Effets, tous les autres critères égaux par ailleurs :
+1. **Note attendue sur 20**, calculée sur mes 275 séries notées qui ont une note IMDb (relevé du 22/12/2026, `data/seriebox/imdb_notes.tsv`). Effets, tous les autres critères égaux par ailleurs :
    - +0,7 par demi-point de plus sur IMDb ;
    - true crime documentaire +1,3 ; mystère +0,9 ; série française +0,5 ; drame criminel +0,4 ; enquête, thriller et espionnage +0,3 ;
    - costume -0,7 ; fantasy -0,7 ; animation -0,6 ; faits réels, comédie et judiciaire -0,2. Les autres familles comptent peu.
@@ -56,9 +58,9 @@ Test sur les séries déjà notées, en cachant chaque fois la note à deviner :
 
 | Quart prédit | 17 et plus | 14 et moins |
 |---|---|---|
-| Le mieux classé | 46 % | 13 % |
-| Deuxième | 22 % | 26 % |
-| Troisième | 6 % | 33 % |
+| Le mieux classé | 45 % | 14 % |
+| Deuxième | 22 % | 25 % |
+| Troisième | 6 % | 35 % |
 | Le moins bien classé | 3 % | 62 % |
 
 - La grille trie bien les paris, mais ne devine pas une note exacte : elle se trompe en moyenne de 1,1 point sur 20, contre 1,3 en répondant toujours ma moyenne.
@@ -72,7 +74,7 @@ Tirés de 701 films notés (22/12/2026), avec leur note IMDb et leur réalisateu
 - **La note IMDb compte plus que le genre.** Sous 6,5, presque jamais de coup de cœur ; à 8,5 et plus, 38 % de notes à 17 et plus.
 - **Genres** : policier et biographie un peu au-dessus ; comédies policières et horrifiques, animation et comédies dramatiques en dessous.
 - **Réalisateur** : on ajoute l'écart habituel entre mes notes pour ses films et la note attendue.
-- **Non testé** : +0,5 pour les films à twist, parce que je les aime.
+- **Non testé** : +0,5 pour les films à twist et +0,5 pour les polars, parce que je les aime.
 - **Test à l'aveugle** : 30 % de 17 et plus dans le quart le mieux classé, 2 % dans le dernier. Erreur moyenne de 1,3 point sur 20, contre 1,5 en donnant toujours ma moyenne.
 
 # Livres

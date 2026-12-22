@@ -12,16 +12,13 @@ import sys
 
 import numpy as np
 
-from noter_series import PLAFOND, RIDGE, fr, note_actuelle
+from noter_series import PLAFOND, RIDGE, fr, lignes, note_actuelle
 from recos_md import MD, parse
+from suivi import closes, suivi
 
 MOY_LIVRE = 16.8  # moyenne Livraddict par défaut : absente, ou moins de 30 votes
 # Points sur 10 qui viennent de ce qu'il a dit, pas du calcul.
-AJUST = {"twist": .5, "thriller": .5, "concept": .5, "espace": .5, "contemplatif": -1.5, "personnages": -1.5, "classique": -1, "onirique": -1.5, "fantasy": -1}
-
-
-def lignes(chemin):
-    return [l.rstrip("\n").split("\t") for l in open(chemin, encoding="utf-8") if l.strip() and not l.startswith("#")]
+AJUST = {"twist": .5, "thriller": .5, "polar": .5, "concept": .5, "espace": .5, "contemplatif": -1.5, "personnages": -1.5, "classique": -1, "onirique": -1.5, "fantasy": -1}
 
 
 def biblio():
@@ -35,8 +32,13 @@ def imdb_films():
 def films():
     """(genres, note publique, créateurs, note) de chaque film noté."""
     im = imdb_films()
-    return [((f.get("genre") or "").split(", "), *im[f["imdb"]], f["note"]) for f in biblio()["films"]
-            if "note" in f and f["imdb"] in im and f.get("genre") not in ("Making-of", "Émission spéciale")]
+    lot = {f["imdb"]: ((f.get("genre") or "").split(", "), *im[f["imdb"]], f["note"]) for f in biblio()["films"]
+           if "note" in f and f["imdb"] in im and f.get("genre") not in ("Making-of", "Émission spéciale")}
+    fiches = {l[0]: l for l in lignes("data/notation_films.tsv")}
+    for rid, note in suivi("film").items():  # notes saisies depuis dans Suivi Médias
+        if rid in fiches and fiches[rid][2] in im:
+            lot[fiches[rid][2]] = (fiches[rid][1].split(","), *im[fiches[rid][2]], note)
+    return list(lot.values())
 
 
 def livres():
@@ -47,7 +49,24 @@ def livres():
         saga = next((s for s in ("Harry Potter", "Lastman", "Il faut flinguer Ramirez") if t.startswith(s)), t)
         if "note" in x and "moy" in x:
             lots[saga].append(x)
-    return [([], np.mean([x["moy"] for x in v]), [str(v[0].get("par"))], np.mean([x["note"] for x in v])) for v in lots.values()]
+    lot = {t.lower(): ([], np.mean([x["moy"] for x in v]), [str(v[0].get("par"))], np.mean([x["note"] for x in v])) for t, v in lots.items()}
+    fiches = {l[0]: l for l in lignes("data/notation_livres.tsv")}
+    recos = {r["id"]: r for r in parse(MD)}
+    for rid, note in suivi("livre").items():  # notes saisies depuis dans Suivi Médias
+        r = recos.get(rid)
+        if not r:
+            continue
+        auteur = fiches[rid][1] if rid in fiches and fiches[rid][1] != "-" else auteur_export(r.get("by") or "")
+        cle = r["title"].lower()
+        cle = next((k for k in lot if k == cle or k.endswith(" : " + cle)), cle)
+        lot[cle] = ([], r.get("avg") or MOY_LIVRE, [auteur], note)
+    return list(lot.values())
+
+
+def auteur_export(nom):
+    """« Franck Thilliez » -> « Thilliez Franck », comme dans l'export Livraddict."""
+    mots = nom.split()
+    return " ".join(mots[-1:] + mots[:-1])
 
 
 def apprendre(lot, avec_genres):
@@ -90,12 +109,15 @@ def sur_dix(attendue, adj):
 
 def notes():
     recos = {r["id"]: r for r in parse(MD)}
-    im, out = imdb_films(), {}
+    im, out, deja = imdb_films(), {}, closes()
     f = apprendre(films(), True)
     for rid, genres, tt, adj in lignes("data/notation_films.tsv"):
-        out[rid] = sur_dix(f((genres.split(","), *im[tt], None)), adj)
+        if rid not in deja:
+            out[rid] = sur_dix(f((genres.split(","), *im[tt], None)), adj)
     f = apprendre(livres(), False)
     for rid, auteur, adj in lignes("data/notation_livres.tsv"):
+        if rid in deja or rid not in recos:
+            continue
         r = recos[rid]
         fiable = r.get("avg") and (r.get("votes") or 30) >= 30
         n = sur_dix(f(([], r["avg"] if fiable else MOY_LIVRE, [auteur], None)), adj)

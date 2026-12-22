@@ -1,0 +1,114 @@
+{
+ "f-eeaao": {
+  "kind": "film",
+  "title": "Everything Everywhere All at Once",
+  "status": "fini"
+ },
+ "f-incendies": {
+  "kind": "film",
+  "title": "Incendies",
+  "status": "envie"
+ },
+ "l-atomka": {
+  "kind": "livre",
+  "title": "Atomka",
+  "status": "envie"
+ },
+ "l-ecrevisses": {
+  "kind": "livre",
+  "title": "Là où chantent les écrevisses",
+  "status": "abandonne"
+ },
+ "l-espace-d-un-an": {
+  "kind": "livre",
+  "title": "L'Espace d'un an (Les Voyageurs, tome 1)",
+  "status": "abandonne"
+ },
+ "l-grand-bordel-evolution": {
+  "kind": "livre",
+  "title": "Le Grand Bordel de l'évolution",
+  "status": "deja"
+ },
+ "l-jurassic-park": {
+  "kind": "livre",
+  "title": "Jurassic Park",
+  "status": "pas_pour_moi"
+ },
+ "l-manuscrit-inacheve": {
+  "kind": "livre",
+  "title": "Le Manuscrit inachevé",
+  "status": "fini"
+ },
+ "l-on-etait-des-loups": {
+  "kind": "livre",
+  "title": "On était des loups",
+  "status": "en_cours"
+ },
+ "l-sang-des-innocents": {
+  "kind": "livre",
+  "title": "Le Sang des innocents",
+  "status": "fini",
+  "note": 16
+ },
+ "l-secrets-femme-de-menage": {
+  "kind": "livre",
+  "title": "Les Secrets de la femme de ménage",
+  "status": "plus_tard"
+ },
+ "l-silo": {
+  "kind": "livre",
+  "title": "Silo",
+  "status": "abandonne"
+ },
+ "s-dark-revisionnage": {
+  "kind": "serie",
+  "title": "Dark",
+  "status": "en_cours",
+  "note": 19
+ },
+ "s-dexter-original-sin": {
+  "kind": "serie",
+  "title": "Dexter : Les Origines (Original Sin)",
+  "status": "pas_pour_moi"
+ },
+ "s-fleabag": {
+  "kind": "serie",
+  "title": "Fleabag",
+  "status": "pas_pour_moi"
+ },
+ "s-gomorra": {
+  "kind": "serie",
+  "title": "Gomorra",
+  "status": "pas_pour_moi"
+ },
+ "s-high-castle": {
+  "kind": "serie",
+  "title": "Le Maître du Haut Château (fin)",
+  "status": "pas_pour_moi"
+ },
+ "s-loups-garous": {
+  "kind": "serie",
+  "title": "Loups Garous (saison 3)",
+  "status": "fini"
+ },
+ "s-outreau": {
+  "kind": "serie",
+  "title": "Outreau, un cauchemar français",
+  "status": "en_cours"
+ },
+ "s-steins-gate": {
+  "kind": "serie",
+  "title": "Steins;Gate",
+  "status": "plus_tard"
+ },
+ "s-the-devils-hour": {
+  "kind": "serie",
+  "title": "The Devil's Hour",
+  "status": "en_cours"
+ },
+ "web-film-sirat": {
+  "kind": "film",
+  "title": "Sirât",
+  "status": "fini"
+ }
+}

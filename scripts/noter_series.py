@@ -15,6 +15,7 @@ import sys
 import numpy as np
 
 from recos_md import MD, parse
+from suivi import closes, suivi
 
 # Points sur 10, pour ce que les notes ne permettent pas de tester (voir criteres.md).
 AJUST = {"court": .5, "encours": -.5, "coupee_offre": -.5, "sansfin": -.5, "ados": -1, "createur+": 1, "createur-": -1,
@@ -52,9 +53,12 @@ def stats():
         ligne(f, [s for s in vues if f in fam[s["t"]]])
 
 
+def lignes(chemin):
+    return [l.rstrip("\n").split("\t") for l in open(chemin, encoding="utf-8") if l.strip() and not l.startswith("#")]
+
+
 def imdb():
-    lignes = (l.rstrip("\n").split("\t") for l in open("data/seriebox/imdb_notes.tsv", encoding="utf-8") if not l.startswith("#"))
-    return {i: float(n) for i, n, _ in lignes}
+    return {i: float(n) for i, n, _ in lignes("data/seriebox/imdb_notes.tsv")}
 
 
 def modele():
@@ -62,11 +66,19 @@ def modele():
     fam, im = familles(), imdb()
     vues = [s for s in json.load(open("data/bibliotheque.json"))["series"]
             if s["vus"] > 0 and "note" in s and s.get("imdb") in im and "web" not in fam.get(s["t"], ["web"])]
-    tout = [f for s in vues for f in fam[s["t"]]]
+    # (familles, note IMDb, note /20) par œuvre : les exports, puis ce qu'il a noté depuis dans Suivi Médias
+    lot = {s["imdb"]: (fam[s["t"]], im[s["imdb"]], s["note"]) for s in vues}
+    fiches = {l[0]: l for l in lignes("data/notation_series.tsv")}
+    for rid, note in suivi("serie").items():
+        if rid in fiches and fiches[rid][2] in im:
+            _, fams, tt, _ = fiches[rid]
+            lot[tt] = (fams.split(","), im[tt], note)
+    lot = list(lot.values())
+    tout = [f for v in lot for f in v[0]]
     noms = sorted(f for f in set(tout) if tout.count(f) >= 6)
     # la note IMDb compte par demi-point, pour que RIDGE pèse peu sur elle
-    x = np.array([[2 * im[s["imdb"]]] + [f in fam[s["t"]] for f in noms] for s in vues], float)
-    y = np.array([s["note"] for s in vues], float)
+    x = np.array([[2 * v[1]] + [f in v[0] for f in noms] for v in lot], float)
+    y = np.array([v[2] for v in lot], float)
     return noms, x, y
 
 
@@ -95,10 +107,10 @@ def notes():
     noms, x, y = modele()
     predire = ajuster(x, y)[0]
     out = {}
-    for l in open("data/notation_series.tsv", encoding="utf-8"):
-        if l.startswith("#") or not l.strip():
+    deja = closes()
+    for rid, fams, tt, adj in lignes("data/notation_series.tsv"):
+        if rid in deja:
             continue
-        rid, fams, tt, adj = l.rstrip("\n").split("\t")
         fams = fams.split(",")
         note_imdb = im.get(tt) or note_dans_texte(recos[rid])
         attendue = predire(np.array([2 * note_imdb] + [f in fams for f in noms], float))

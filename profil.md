@@ -17,6 +17,7 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 ## Ce que j'aime
 
 ### Livres
+- **Polar et crime** : ça m'a toujours plu, en livre comme en film (22/12/2026).
 - **Thrillers et polars à twist** : c'est le cœur de ma lecture (32 thrillers et 19 polars). Auteurs fétiches : **Franck Thilliez** (9 lus, 16,3 de moyenne, 18 pour *1991* et *La faille*), **Donato Carrisi**, **Freida McFadden**, **Claire Favan** (*Le Tueur intime* 18).
 - **SF « grand concept » qui se lit comme un thriller** : **Andy Weir** (*Projet Dernière Chance* 19, mon meilleur livre), **Blake Crouch** (*Dark Matter* 17), *Des fleurs pour Algernon*, *Le Prestige*, la trilogie *La Faucheuse*.
 - **Fantasy jeunesse et aventure** : *Harry Potter* (17,7 de moyenne), la BD *Lastman* (17 sur les 12 tomes).
@@ -150,7 +151,8 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 ## En cours
 
 - *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : fini (Suivi Médias, décembre 2026), j'appréciais beaucoup en cours de lecture. Pas encore noté.
-- *Là où chantent les écrevisses* (Delia Owens) : en cours de lecture (Suivi Médias, décembre 2026).
+- *Là où chantent les écrevisses* (Delia Owens) : abandonné (Suivi Médias, 22/12/2026).
+- *On était des loups* (Sandrine Collette) : en cours de lecture (Suivi Médias, 22/12/2026).
 - *Jurassic Park* (Crichton) : « pas pour moi » (Suivi Médias, décembre 2026).
 - *Incendies* (Villeneuve) : envie de le voir (Suivi Médias, décembre 2026).
 - *The Devil's Hour* (Prime Video) : je la commence le soir du 22/12/2026. *The Missing* me tentait aussi.
