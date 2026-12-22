@@ -31,6 +31,8 @@ Tirés le 22/12/2026 de mes 286 séries commencées (export Seriebox du 28/11/20
 - **Fictions sur des faits réels** (12 séries, petit échantillon) : une sur trois lâchée en 5 épisodes ou moins (*Show Me a Hero*, *When They See Us*, *Band of Brothers*).
 - **Séries à une affaire par épisode** (13) : 15 % finies.
 
+- **Pourquoi j'abandonne** (mes réponses du 22/12/2026) : surtout par ennui, quand je trouve que la série perd en qualité. Un rythme lent me va si le mystère est fort, une fin ouverte ne me gâche rien, et les histoires dures ne me rebutent pas.
+
 ## La grille
 
 1. **Note attendue sur 20**, calculée sur mes 277 séries notées qui ont une note IMDb (relevé du 22/12/2026, `data/seriebox/imdb_notes.tsv`). Effets, tous les autres critères égaux par ailleurs :
@@ -39,8 +41,9 @@ Tirés le 22/12/2026 de mes 286 séries commencées (export Seriebox du 28/11/20
    - costume -0,7 ; fantasy -0,7 ; animation -0,6 ; faits réels, comédie et judiciaire -0,2. Les autres familles comptent peu.
 2. **Passage sur 10** : 14/20, « moyen pour moi », donne 5/10. Chaque point sur 20 en plus ajoute 1,6.
 3. **Ajustements**, non testés sur mes notes :
-   - terminée en 26 épisodes ou moins : +0,5 ; environ 80 épisodes ou plus : -1 ;
-   - en cours, ou saisons manquantes sur la plateforme : -0,5 ; arrêtée sans vraie fin : -1 ;
+   - terminée en 26 épisodes ou moins : +0,5 ; pas de malus pour une série longue, je peux m'y lancer si elle est excellente ;
+   - en cours, ou saisons manquantes sur la plateforme : -0,5 ; arrêtée sans vraie fin : -0,5 (ce n'est pas un non d'office) ;
+   - centrée sur des ados : -1 (ça ne m'intéresse plus trop, d'où l'abandon de *Stranger Things*) ;
    - créateur dont j'ai aimé une série (17 et plus) : +1 ; créateur qui m'a laissé froid (14 et moins) : -1 ;
    - mafia et crime organisé : -2 (rejet que j'ai exprimé) ; conseillée par un proche : +0,5.
 4. Plafond à 9, arrondi au demi-point.
@@ -78,7 +81,7 @@ Tirés de 82 livres notés (22/12/2026) : *Harry Potter*, *Lastman* et *Ramirez*
 
 - **L'auteur compte plus que la moyenne Livraddict.** Tous mes Thilliez ont 15 ou plus, Carrisi 16 ou 17, McFadden 16 et 18, Hoover 17 et 17.
 - **La moyenne Livraddict aide peu** : *Vous n'aurez pas ma haine* 18 chez les autres, 12 chez moi.
-- **Le genre n'a pas amélioré la prédiction**, faute de livres. Ces réglages viennent donc de ce que j'ai dit ou de quelques livres, sans test : thriller et polar +0,5 ; SF à concept fort +0,5 ; fantasy -1 ; onirique ou contemplatif -1,5 ; trop de personnages -1,5 ; classique -1 ; pas de moyenne fiable -1.
+- **Le genre n'a pas amélioré la prédiction**, faute de livres. Ces réglages viennent donc de ce que j'ai dit ou de quelques livres, sans test : thriller et polar +0,5 ; SF à concept fort +0,5 ; espace +0,5 ; fantasy -1 ; onirique ou contemplatif -1,5 ; trop de personnages -1,5 ; classique -1 ; pas de moyenne fiable -1.
 - **Test à l'aveugle** (auteur et moyenne seulement) : 43 % de 17 et plus dans le quart le mieux classé, 5 % dans le dernier. Les deux quarts du milieu ne se distinguent pas, et l'erreur moyenne est presque la même qu'en donnant toujours ma moyenne (1,40 contre 1,43). La grille est donc **fragile** : elle repère surtout les auteurs sûrs et les livres à éviter.
 
 Les notes sur 10 suivent la même échelle que les séries : 14/20 donne 5, chaque point en plus ajoute 1,6, plafond à 9.

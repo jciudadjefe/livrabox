@@ -105,7 +105,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 48
+- ordre : 49
 - moyenne : 16,5
 - stats : Livraddict
 - votes : 651
@@ -123,7 +123,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 17
+- ordre : 18
 - livraddict : https://www.livraddict.com/biblio/livre/l-espion-francais.html
 - moyenne : 16,5
 - stats : Livraddict
@@ -140,7 +140,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 49
+- ordre : 50
 - moyenne : 15,7
 - stats : Livraddict
 - votes : 334
@@ -159,7 +159,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 18
+- ordre : 19
 - moyenne : 17,5
 - votes : 750
 - lecteurs : 1097
@@ -177,7 +177,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 62
+- ordre : 64
 - moyenne : 17,4
 - stats : Livraddict
 - votes : 627
@@ -213,7 +213,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 19
+- ordre : 20
 - moyenne : 17,4
 - votes : 2112
 - lecteurs : 2882
@@ -231,7 +231,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 50
+- ordre : 51
 - livraddict : https://www.livraddict.com/biblio/livre/l-ame-du-mal.html
 - moyenne : 16,8
 - stats : Livraddict
@@ -268,7 +268,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 20
+- ordre : 21
 - moyenne : 17,3
 - votes : 525
 - lecteurs : 784
@@ -341,7 +341,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Déjà sur ton Kindle (dans tes envies)
 - lot : 2026-11-28
-- ordre : 21
+- ordre : 22
 - moyenne : 16,9
 - stats : Livraddict
 - pages : 336
@@ -356,7 +356,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 22
+- ordre : 23
 - moyenne : 17,0
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Shutter+Island+Dennis+Lehane&i=digital-text
@@ -411,7 +411,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais, la trilogie entière)
 - lot : 2026-11-28
-- ordre : 51
+- ordre : 52
 - livraddict : https://www.livraddict.com/biblio/livre/l-assassin-royal-tome-01-l-apprenti-assassin.html
 - moyenne : 17,2
 - stats : Livraddict
@@ -429,7 +429,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 23
+- ordre : 17
 - moyenne : 17,5
 - votes : 103
 - lecteurs : 157
@@ -437,7 +437,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/ma-vie-sans-gravite.html
 - kindle : https://www.amazon.fr/s?k=Ma+vie+sans+gravit%C3%A9+Thomas+Pesquet&i=digital-text
 - pages : 402
-- pourquoi : Note de reco : 7,5/10. Moyenne de 17,5. Une histoire vraie pour qui a aimé Seul sur Mars et Projet Dernière Chance (19).
+- pourquoi : Note de reco : 8/10. Moyenne de 17,5. Une histoire vraie pour qui a aimé Seul sur Mars et Projet Dernière Chance (19).
 
 ### Leçons de chimie
 - id : l-lecons-de-chimie
@@ -463,7 +463,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 63
+- ordre : 65
 - moyenne : 15,6
 - stats : Livraddict
 - votes : 588
@@ -481,14 +481,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 64
+- ordre : 62
 - moyenne : 15,3
 - votes : 39
 - lecteurs : 63
 - stats : Livraddict
 - livraddict : https://www.livraddict.com/biblio/livre/nous-sommes-bob-tome-1-nous-sommes-legion.html
 - pages : 384
-- pourquoi : Note de reco : 6/10. Pour qui a aimé Projet Dernière Chance (19) et Seul sur Mars.
+- pourquoi : Note de reco : 6,5/10. Pour qui a aimé Projet Dernière Chance (19) et Seul sur Mars.
 
 ### Surface
 - id : l-surface
@@ -517,7 +517,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 52
+- ordre : 53
 - moyenne : 15,8
 - votes : 40
 - lecteurs : 54
@@ -535,7 +535,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-12-12
-- ordre : 53
+- ordre : 54
 - moyenne : 16,7
 - stats : Livraddict
 - votes : 15
@@ -647,7 +647,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 73
+- ordre : 74
 - moyenne : 17,7
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le+Chant+du+loup+TJ+Klune&i=digital-text
@@ -684,7 +684,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 65
+- ordre : 66
 - moyenne : 15,8
 - stats : Livraddict
 - votes : 1043
@@ -755,7 +755,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 54
+- ordre : 55
 - moyenne : 16,0
 - stats : Livraddict
 - votes : 202
@@ -773,7 +773,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais)
 - lot : 2026-11-28
-- ordre : 55
+- ordre : 56
 - livraddict : https://www.livraddict.com/biblio/livre/le-meurtre-de-roger-ackroyd.html
 - moyenne : 16,9
 - stats : Livraddict
@@ -828,7 +828,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 66
+- ordre : 67
 - moyenne : 15,3
 - stats : Livraddict
 - votes : 93
@@ -847,7 +847,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 56
+- ordre : 57
 - moyenne : 15,9
 - votes : 256
 - lecteurs : 390
@@ -1003,7 +1003,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 57
+- ordre : 58
 - moyenne : 17,3
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Les+Fianc%C3%A9s+de+l%27hiver+Christelle+Dabos&i=digital-text
@@ -1059,7 +1059,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 67
+- ordre : 68
 - livraddict : https://www.livraddict.com/biblio/livre/mon-coeur-a-demenage.html
 - moyenne : 15,9
 - stats : Livraddict
@@ -1076,7 +1076,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 74
+- ordre : 75
 - livraddict : https://www.livraddict.com/biblio/livre/le-cirque-des-reves.html
 - moyenne : 16,5
 - stats : Livraddict
@@ -1132,7 +1132,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 68
+- ordre : 63
 - moyenne : 15,9
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=D%C3%A9faillances+syst%C3%A8mes+Martha+Wells&i=digital-text
@@ -1140,7 +1140,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 316
 - lecteurs : 477
 - livraddict : https://www.livraddict.com/biblio/livre/journal-d-un-assasynth-tome-1-defaillances-systemes.html
-- pourquoi : Note de reco : 6/10. Dans tes envies Livraddict. Très court (149 pages), pour qui a aimé Nous sommes Bob et Seul sur Mars. Existe en français.
+- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict. Très court (149 pages), pour qui a aimé Nous sommes Bob et Seul sur Mars. Existe en français.
 
 ### Les Rivières pourpres
 - id : l-rivieres-pourpres
@@ -1245,13 +1245,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 75
+- ordre : 73
 - livraddict : https://www.livraddict.com/biblio/livre/le-prix-des-etoiles-tome-2-olympus.html
 - moyenne : 20,0
 - votes : 1
 - lecteurs : 2
 - stats : Livraddict
-- pourquoi : Note de reco : 5/10. Déjà sur ton Kindle. La suite d'Uluru, que tu as lu (14).
+- pourquoi : Note de reco : 5,5/10. Déjà sur ton Kindle. La suite d'Uluru, que tu as lu (14).
 
 ### Le Guide du voyageur galactique
 - id : l-h2g2
@@ -1261,14 +1261,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 58
+- ordre : 48
 - livraddict : https://www.livraddict.com/biblio/livre/le-guide-galactique-h2g2-tome-1-guide-du-routard-galactique-le-guide-galactique-le-routard-galactique-le-guide-du-voyageur-galactique.html
 - moyenne : 16,0
 - stats : Livraddict
 - votes : 426
 - lecteurs : 869
 - pages : 216
-- pourquoi : Note de reco : 6,5/10. Déjà sur ton Kindle. Une SF qui fait rire, très courte. Pour souffler entre deux thrillers.
+- pourquoi : Note de reco : 7/10. Déjà sur ton Kindle. Une SF qui fait rire, très courte. Pour souffler entre deux thrillers.
 
 ### Les Démoniaques
 - id : l-les-demoniaques
@@ -1518,13 +1518,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 9
+- ordre : 7
 - plateformes : Canal+ Séries (pas dans ta formule Canal+ Sport Premium)
 - statut : terminée
 - nombre de saisons : 8
 - épisodes : 86
 - durée épisode : 54
-- pourquoi : Note de reco : 8,5/10. Le grand polar de Canal+, terminé. Pour qui a aimé The Wire (18), The Shield (17) et Le Bureau des légendes (17). 8,5 sur IMDb. Longue : tu finis environ un tiers des séries de plus de 50 épisodes.
+- pourquoi : Note de reco : 9/10. Le grand polar de Canal+, terminé. Pour qui a aimé The Wire (18), The Shield (17) et Le Bureau des légendes (17). 8,5 sur IMDb. Longue, mais ça ne te freine pas quand la série est excellente.
 
 ### Gomorra
 - id : s-gomorra
@@ -1590,7 +1590,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Crime
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 43
+- ordre : 42
 - plateformes : Canal+
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -1609,7 +1609,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Mystère, thriller
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 38
+- ordre : 45
 - plateformes : Canal+ (3 saisons sur 4), Paramount+
 - statut : 4 saisons, dont 3 sur Canal+
 - nombre de saisons : 4
@@ -1619,7 +1619,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 101
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/yellowjackets.html
-- pourquoi : Note de reco : 6,5/10. Pour qui a aimé Lost (17). La 4e saison n'est que sur Paramount+. 7,6 sur IMDb.
+- pourquoi : Note de reco : 5,5/10. Pour qui a aimé Lost (17). La 4e saison n'est que sur Paramount+. Elle suit en partie des ados, et ça ne t'intéresse plus trop. 7,6 sur IMDb.
 
 ### Blue Lights
 - id : s-blue-lights
@@ -1647,7 +1647,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar historique
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 41
+- ordre : 40
 - plateformes : Canal+ (4 saisons)
 - statut : 5 saisons, dont 4 sur Canal+
 - nombre de saisons : 5
@@ -1685,7 +1685,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Satire, drame
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 45
+- ordre : 44
 - plateformes : Canal+, HBO Max
 - statut : anthologie en cours
 - nombre de saisons : 3
@@ -1761,7 +1761,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 48
+- ordre : 49
 - plateformes : Canal+
 - statut : 2 saisons
 - nombre de saisons : 2
@@ -1780,7 +1780,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 44
+- ordre : 43
 - plateformes : Canal+
 - statut : minisérie
 - nombre de saisons : 1
@@ -1833,7 +1833,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 57
+- ordre : 58
 - plateformes : Canal+ (saison 1)
 - statut : en cours
 - nombre de saisons : 2
@@ -1928,7 +1928,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar britannique
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 7
+- ordre : 8
 - plateformes : TF1+, Arte (gratuit)
 - statut : terminée
 - nombre de saisons : 3
@@ -1947,7 +1947,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 8
+- ordre : 9
 - plateformes : HBO Max
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2077,7 +2077,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Western, mystère, science-fiction
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 49
+- ordre : 48
 - plateformes : Prime Video
 - statut : arrêtée après 2 saisons
 - nombre de saisons : 2
@@ -2087,7 +2087,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 31
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/outer-range.html
-- pourquoi : Note de reco : 5/10. Pour qui a aimé Lost (17) et The Leftovers (18). Courte : 15 épisodes en tout. 7,1 sur IMDb.
+- pourquoi : Note de reco : 5,5/10. Pour qui a aimé Lost (17) et The Leftovers (18). Courte : 15 épisodes en tout. 7,1 sur IMDb.
 
 ### Hippocrate
 - id : s-hippocrate
@@ -2134,7 +2134,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Enquête, comédie
 - source : Nouveau
 - lot : 2026-12-14
-- ordre : 33
+- ordre : 34
 - plateformes : Netflix
 - statut : arrêtée après 1 saison (enquête bouclée)
 - nombre de saisons : 1
@@ -2191,7 +2191,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Mystère, science-fiction
 - source : Ta liste d'envies
 - lot : 2026-12-14
-- ordre : 34
+- ordre : 33
 - plateformes : Netflix
 - statut : arrêtée après 1 saison
 - nombre de saisons : 1
@@ -2201,7 +2201,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 211
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/1899.html
-- pourquoi : Note de reco : 6,5/10. Par les créateurs de Dark (19). Dans ta liste d'envies. Une seule saison, arrêtée sans la suite prévue. 7,3 sur IMDb.
+- pourquoi : Note de reco : 7/10. Par les créateurs de Dark (19). Dans ta liste d'envies. Une seule saison, arrêtée sans la suite prévue. 7,3 sur IMDb.
 
 ### Bodies
 - id : s-bodies
@@ -2267,7 +2267,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Animation, super-héros
 - source : Ta liste d'envies
 - lot : 2026-12-14
-- ordre : 42
+- ordre : 41
 - plateformes : Prime Video
 - statut : en cours
 - nombre de saisons : 4
@@ -2324,7 +2324,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller, espionnage
 - source : Nouveau
 - lot : 2026-12-19
-- ordre : 39
+- ordre : 38
 - plateformes : Prime Video
 - statut : en cours (saison 2 en diffusion)
 - nombre de saisons : 2
@@ -2438,7 +2438,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Science-fiction, uchronie
 - source : Ta liste Seriebox (abandonnée)
 - lot : 2026-12-19
-- ordre : 40
+- ordre : 39
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 4
@@ -2506,13 +2506,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame historique
 - source : Conseillée par un proche
 - lot : 2026-12-22
-- ordre : 58
+- ordre : 57
 - plateformes : Canal+ Séries (pas dans ta formule Canal+ Sport Premium)
 - statut : arrêtée après 2 saisons
 - nombre de saisons : 2
 - épisodes : 16
 - durée épisode : 50
-- pourquoi : Note de reco : 2,5/10. Conseillée par un proche. Mais c'est une fresque d'époque, un genre que tu lâches souvent, et la série s'arrête après 2 saisons. 3,2/5 sur AlloCiné. 6,5 sur IMDb.
+- pourquoi : Note de reco : 3/10. Conseillée par un proche. Mais c'est une fresque d'époque, un genre que tu lâches souvent, et la série s'arrête après 2 saisons. 3,2/5 sur AlloCiné. 6,5 sur IMDb.
 
 ## Films
 

@@ -125,6 +125,15 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Recos de séries** (12/12/2026) : je voulais une longue liste de séries dispo sur Canal+, avec une note de recommandation sur 10 et classées de la plus à la moins conseillée. Je ne me souvenais plus avoir donné mes séries vues : l'export Seriebox du 28/11/2026 fait foi. Mon offre Canal+ donne accès à des séries HBO (The Pitt, The White Lotus) mais pas à tout HBO Max.
 - **Croisements** : j'aime lire le livre et voir l'adaptation (*Harry Potter*, *Le Prestige*, *Misery*, *Fight Club*, *Seul sur Mars*, *Projet Dernière Chance*, *La Ligne verte*).
 
+- **Mes réponses à des questions précises** (22/12/2026) :
+  - Une série lente me va si le mystère est fort. Une fin ouverte ou sans réponse ne me gâche pas une série. Une série annulée sans vraie fin n'est pas forcément un non.
+  - Je n'évite pas les histoires très dures.
+  - Je peux lancer une série de plus de 50 épisodes si elle est excellente. Un livre de plus de 500 pages ne me freine pas.
+  - Langue : je regarde en VO anglaise, en général sous-titrée en français, parfois en anglais.
+  - Animé : pas en ce moment.
+  - J'abandonne surtout par ennui, quand je trouve que la série perd en qualité. *Stranger Things* : suivre des ados ne m'intéresse plus trop. *Bron* : seule la saison 1 m'a paru intéressante, pas envie de voir la suite.
+  - Dernier vrai coup de cœur : *Projet Dernière Chance*, « juste incroyable », pour la connexion entre les personnages. La science-fiction et l'espace, j'adore.
+
 ## Pour les recommandations
 
 Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont dans le [Suivi Médias](https://claude.ai/artifact/4mMb77oqPttE86Ez6itgVM). Ils priment sur les exports quand ils sont plus récents.
