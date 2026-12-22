@@ -2469,6 +2469,51 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - seriebox : https://www.seriebox.com/serie/killing-eve.html
 - pourquoi : Note de reco : 6,5/10. Dans ta liste d'envies. Terminée. Sur le Netflix de ta chérie. 8,0 sur IMDb.
 
+### Little Bird
+- id : s-little-bird
+- par : Jennifer Podemski et Hannah Moscovitch
+- années : 2023
+- genre : Drame
+- source : Conseillée par un proche
+- lot : 2026-12-22
+- ordre : 46
+- plateformes : aucune offre en France pour l'instant (Arte, replay terminé)
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 6
+- durée épisode : 48
+- pourquoi : Note de reco : 8/10. Conseillée par un proche, qu'elle a beaucoup marqué. Minisérie courte et bouclée. 4,2/5 sur AlloCiné (245 notes). À guetter sur arte.tv. 8,2 sur IMDb.
+
+### Jour polaire
+- id : s-jour-polaire
+- par : Måns Mårlind et Björn Stein
+- années : 2016
+- genre : Polar, thriller
+- source : Conseillée par un proche
+- lot : 2026-12-22
+- ordre : 47
+- plateformes : Canal+, Canal+ Séries (à vérifier dans ta formule)
+- statut : minisérie terminée
+- nombre de saisons : 1
+- épisodes : 8
+- durée épisode : 54
+- pourquoi : Note de reco : 7/10. Conseillée par un proche. Coproduction Canal+, une seule saison. Pour qui a aimé The Killing (17) et Broadchurch (17). 7,4 sur IMDb.
+
+### Maison close
+- id : s-maison-close
+- par : Jacques Ouaniche
+- années : 2010–2013
+- genre : Drame historique
+- source : Conseillée par un proche
+- lot : 2026-12-22
+- ordre : 48
+- plateformes : Canal+, Canal+ Séries (à vérifier dans ta formule)
+- statut : arrêtée après 2 saisons
+- nombre de saisons : 2
+- épisodes : 16
+- durée épisode : 50
+- pourquoi : Note de reco : 4/10. Conseillée par un proche. Mais c'est une fresque d'époque, un genre que tu lâches souvent, et la série s'arrête après 2 saisons. 3,2/5 sur AlloCiné. 6,5 sur IMDb.
+
 ## Films
 
 ### Incendies
