@@ -2482,7 +2482,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 1
 - épisodes : 6
 - durée épisode : 48
-- pourquoi : Note de reco : 8/10. Conseillée par un proche, qu'elle a beaucoup marqué. Minisérie courte et bouclée. 4,2/5 sur AlloCiné (245 notes). À guetter sur arte.tv. 8,2 sur IMDb.
+- pourquoi : Note de reco : 8/10. Conseillée par un proche, qui en garde un fort souvenir. Minisérie courte et bouclée. 4,2/5 sur AlloCiné (245 notes). À guetter sur arte.tv. 8,2 sur IMDb.
 
 ### Jour polaire
 - id : s-jour-polaire
