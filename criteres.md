@@ -1,4 +1,8 @@
-# Mes critères de reco pour les séries
+# Mes critères de reco
+
+Séries d'abord, puis [films](#films) et [livres](#livres).
+
+# Séries
 
 Tirés le 22/12/2026 de mes 286 séries commencées (export Seriebox du 28/11/2026, hors mini web-séries). Les familles (`data/seriebox/familles.txt`) ont été attribuées à la main par Claude. Une série peut en avoir plusieurs.
 
@@ -57,3 +61,24 @@ Test sur les séries déjà notées, en cachant chaque fois la note à deviner :
 - La grille trie bien les paris, mais ne devine pas une note exacte : elle se trompe en moyenne de 1,1 point sur 20, contre 1,3 en répondant toujours ma moyenne.
 - Même dans le meilleur quart, une série sur deux n'est pas un coup de cœur.
 - Les familles sont attribuées par Claude, et l'échantillon est petit pour certaines (true crime : 11, faits réels : 12).
+
+# Films
+
+Tirés de 701 films notés (22/12/2026), avec leur note IMDb et leur réalisateur (`data/seriebox/imdb_films.tsv`). Moyenne 14,4, dont 13 % à 17 et plus. Calcul : `python3 scripts/noter_films_livres.py` (`test`, `notes`, `appliquer`), entrées dans `data/notation_films.tsv`.
+
+- **La note IMDb compte plus que le genre.** Sous 6,5, presque jamais de coup de cœur ; à 8,5 et plus, 38 % de notes à 17 et plus.
+- **Genres** : policier et biographie un peu au-dessus ; comédies policières et horrifiques, animation et comédies dramatiques en dessous.
+- **Réalisateur** : on ajoute l'écart habituel entre mes notes pour ses films et la note attendue.
+- **Non testé** : +0,5 pour les films à twist, parce que je les aime.
+- **Test à l'aveugle** : 30 % de 17 et plus dans le quart le mieux classé, 2 % dans le dernier. Erreur moyenne de 1,3 point sur 20, contre 1,5 en donnant toujours ma moyenne.
+
+# Livres
+
+Tirés de 82 livres notés (22/12/2026) : *Harry Potter*, *Lastman* et *Ramirez* comptent chacun pour un. Même script, entrées dans `data/notation_livres.tsv`.
+
+- **L'auteur compte plus que la moyenne Livraddict.** Tous mes Thilliez ont 15 ou plus, Carrisi 16 ou 17, McFadden 16 et 18, Hoover 17 et 17.
+- **La moyenne Livraddict aide peu** : *Vous n'aurez pas ma haine* 18 chez les autres, 12 chez moi.
+- **Le genre n'a pas amélioré la prédiction**, faute de livres. Ces réglages viennent donc de ce que j'ai dit ou de quelques livres, sans test : thriller et polar +0,5 ; SF à concept fort +0,5 ; fantasy -1 ; onirique ou contemplatif -1,5 ; trop de personnages -1,5 ; classique -1 ; pas de moyenne fiable -1.
+- **Test à l'aveugle** (auteur et moyenne seulement) : 43 % de 17 et plus dans le quart le mieux classé, 5 % dans le dernier. Les deux quarts du milieu ne se distinguent pas, et l'erreur moyenne est presque la même qu'en donnant toujours ma moyenne (1,40 contre 1,43). La grille est donc **fragile** : elle repère surtout les auteurs sûrs et les livres à éviter.
+
+Les notes sur 10 suivent la même échelle que les séries : 14/20 donne 5, chaque point en plus ajoute 1,6, plafond à 9.

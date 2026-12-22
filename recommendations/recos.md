@@ -31,14 +31,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 2
+- ordre : 5
 - livraddict : https://www.livraddict.com/biblio/livre/le-boyfriend.html
 - moyenne : 16,1
 - stats : Livraddict
 - votes : 697
 - lecteurs : 1040
 - pages : 400
-- pourquoi : Note de reco : 9/10. Déjà sur ton Kindle. McFadden, c'est 18 pour La Femme de ménage et 16 pour La psy. Un livre seul, sans série.
+- pourquoi : Note de reco : 8,5/10. Déjà sur ton Kindle. McFadden, c'est 18 pour La Femme de ménage et 16 pour La psy. Un livre seul, sans série.
 
 ### Jurassic Park
 - id : l-jurassic-park
@@ -48,7 +48,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 3
+- ordre : 2
 - moyenne : 17,2
 - stats : Livraddict
 - votes : 421
@@ -67,7 +67,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 4
+- ordre : 6
 - moyenne : 17,1
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=L%C3%A0+o%C3%B9+chantent+les+%C3%A9crevisses+Delia+Owens&i=digital-text
@@ -86,7 +86,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 5
+- ordre : 12
 - moyenne : 17,6
 - votes : 251
 - lecteurs : 319
@@ -94,7 +94,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/toutes-les-nuances-de-la-nuit.html
 - kindle : https://www.amazon.fr/s?k=Toutes+les+nuances+de+la+nuit+Chris+Whitaker&i=digital-text
 - pages : 816
-- pourquoi : Note de reco : 8,5/10. Moyenne de 17,6. Pour qui a aimé La Ligne verte (18).
+- pourquoi : Note de reco : 8/10. Moyenne de 17,6. Pour qui a aimé La Ligne verte (18).
 
 ### La Planète des singes
 - id : l-planete-des-singes
@@ -105,7 +105,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 6
+- ordre : 48
 - moyenne : 16,5
 - stats : Livraddict
 - votes : 651
@@ -113,7 +113,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 211
 - livraddict : https://www.livraddict.com/biblio/livre/la-planete-des-singes.html
 - kindle : https://www.amazon.fr/s?k=La+Planète+des+singes+Pierre+Boulle&i=digital-text
-- pourquoi : Note de reco : 8/10. Book club faune et flore. Dans tes envies Livraddict. Court : un peu plus de 200 pages. Pour qui a aimé Le Prestige et Predestination. Le livre ne ressemble pas aux films.
+- pourquoi : Note de reco : 6,5/10. Book club faune et flore. Dans tes envies Livraddict. Court : un peu plus de 200 pages. Pour qui a aimé Le Prestige et Predestination. Le livre ne ressemble pas aux films.
 
 ### L'Espion français
 - id : l-espion-francais
@@ -123,14 +123,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 7
+- ordre : 17
 - livraddict : https://www.livraddict.com/biblio/livre/l-espion-francais.html
 - moyenne : 16,5
 - stats : Livraddict
 - votes : 34
 - lecteurs : 36
 - pages : 528
-- pourquoi : Note de reco : 8/10. Déjà sur ton Kindle. La suite de L'Homme sans nom, que tu as lu et noté 16. Pour qui a aimé Le Bureau des légendes (17).
+- pourquoi : Note de reco : 7,5/10. Déjà sur ton Kindle. La suite de L'Homme sans nom, que tu as lu et noté 16. Pour qui a aimé Le Bureau des légendes (17).
 
 ### Le Vol des cigognes
 - id : l-vol-des-cigognes
@@ -140,7 +140,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 8
+- ordre : 49
 - moyenne : 15,7
 - stats : Livraddict
 - votes : 334
@@ -148,7 +148,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 384
 - livraddict : https://www.livraddict.com/biblio/livre/le-vol-des-cigognes.html
 - kindle : https://www.amazon.fr/s?k=Le+Vol+des+cigognes+Grangé&i=digital-text
-- pourquoi : Note de reco : 8/10. Book club faune et flore, version thriller. Le premier roman de Grangé, plus court que Les Rivières pourpres (dans tes envies). Pour qui aime Thilliez et Carrisi.
+- pourquoi : Note de reco : 6,5/10. Book club faune et flore, version thriller. Le premier roman de Grangé, plus court que Les Rivières pourpres (dans tes envies). Pour qui aime Thilliez et Carrisi.
 
 ### Surtensions
 - id : l-surtensions
@@ -159,7 +159,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 9
+- ordre : 18
 - moyenne : 17,5
 - votes : 750
 - lecteurs : 1097
@@ -167,7 +167,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/surtensions.html
 - kindle : https://www.amazon.fr/s?k=Surtensions+Olivier+Norek&i=digital-text
 - pages : 501
-- pourquoi : Note de reco : 8/10. Tome 3 de la série Coste, après Code 93 (16) et Territoires (14). Moyenne de 17,5, la meilleure de la série.
+- pourquoi : Note de reco : 7,5/10. Tome 3 de la série Coste, après Code 93 (16) et Territoires (14). Moyenne de 17,5, la meilleure de la série.
 
 ### Wild
 - id : l-wild
@@ -177,7 +177,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 10
+- ordre : 62
 - moyenne : 17,4
 - stats : Livraddict
 - votes : 627
@@ -185,7 +185,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 491
 - livraddict : https://www.livraddict.com/biblio/livre/wild.html
 - kindle : https://www.amazon.fr/s?k=Wild+Cheryl+Strayed&i=digital-text
-- pourquoi : Note de reco : 7,5/10. Sans doute le « The Wild » auquel tu pensais : un classique du nature writing, tiré d'une histoire vraie. La meilleure moyenne de la sélection. Plus récit que suspense. Adapté en film.
+- pourquoi : Note de reco : 6/10. Sans doute le « The Wild » auquel tu pensais : un classique du nature writing, tiré d'une histoire vraie. La meilleure moyenne de la sélection. Plus récit que suspense. Adapté en film.
 
 ### Vindicta
 - id : l-vindicta
@@ -195,14 +195,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 11
+- ordre : 13
 - livraddict : https://www.livraddict.com/biblio/livre/vindicta.html
 - moyenne : 17,4
 - stats : Livraddict
 - votes : 482
 - lecteurs : 655
 - pages : 577
-- pourquoi : Note de reco : 7,5/10. Un thriller français indépendant, sans série à suivre. Pour qui a aimé Le Chuchoteur (17) et Les Refuges (16).
+- pourquoi : Note de reco : 8/10. Un thriller français indépendant, sans série à suivre. Pour qui a aimé Le Chuchoteur (17) et Les Refuges (16).
 
 ### Les Sept Maris d'Evelyn Hugo
 - id : l-evelyn-hugo
@@ -213,7 +213,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 12
+- ordre : 19
 - moyenne : 17,4
 - votes : 2112
 - lecteurs : 2882
@@ -231,14 +231,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 13
+- ordre : 50
 - livraddict : https://www.livraddict.com/biblio/livre/l-ame-du-mal.html
 - moyenne : 16,8
 - stats : Livraddict
 - votes : 1126
 - lecteurs : 1985
 - pages : 515
-- pourquoi : Note de reco : 7,5/10. Le tome 1 de sa Trilogie du mal, son livre le plus suivi. Plus proche du thriller d'enquête que Le Signal (13), dans la veine de Thilliez.
+- pourquoi : Note de reco : 6,5/10. Le tome 1 de sa Trilogie du mal, son livre le plus suivi. Plus proche du thriller d'enquête que Le Signal (13), dans la veine de Thilliez.
 
 ### Dérive sanglante
 - id : l-derive-sanglante
@@ -249,7 +249,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 14
+- ordre : 32
 - moyenne : 16,5
 - stats : Livraddict
 - votes : 57
@@ -257,7 +257,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 304
 - livraddict : https://www.livraddict.com/biblio/livre/derive-sanglante.html
 - kindle : https://www.amazon.fr/s?k=Dérive+sanglante+Tapply&i=digital-text
-- pourquoi : Note de reco : 7,5/10. Book club faune et flore. Dans tes envies Livraddict. Un polar chez Gallmeister, l'éditeur du nature writing américain. Tome 1 sur 3, série terminée.
+- pourquoi : Note de reco : 7/10. Book club faune et flore. Dans tes envies Livraddict. Un polar chez Gallmeister, l'éditeur du nature writing américain. Tome 1 sur 3, série terminée.
 
 ### Dungeon Crawler Carl, tome 1
 - id : l-dungeon-crawler-carl
@@ -268,7 +268,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 15
+- ordre : 20
 - moyenne : 17,3
 - votes : 525
 - lecteurs : 784
@@ -286,14 +286,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 16
+- ordre : 33
 - livraddict : https://www.livraddict.com/biblio/livre/les-lendemains.html
 - moyenne : 17,1
 - stats : Livraddict
 - votes : 855
 - lecteurs : 1290
 - pages : 348
-- pourquoi : Note de reco : 7,5/10. Déjà sur ton Kindle. Pour changer des thrillers : un roman d'émotion, si tu as aimé Avant toi et Chère Ella (17). Tout le bleu du ciel, de la même autrice, est noté 17,7.
+- pourquoi : Note de reco : 7/10. Déjà sur ton Kindle. Pour changer des thrillers : un roman d'émotion, si tu as aimé Avant toi et Chère Ella (17). Tout le bleu du ciel, de la même autrice, est noté 17,7.
 
 ### J'irai tuer pour vous
 - id : l-j-irai-tuer-pour-vous
@@ -304,7 +304,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 17
+- ordre : 14
 - moyenne : 17,4
 - stats : Livraddict
 - livraddict : https://www.livraddict.com/biblio/livre/j-irai-tuer-pour-vous.html
@@ -312,7 +312,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 640
 - votes : 197
 - lecteurs : 266
-- pourquoi : Note de reco : 7,5/10. Moyenne de 17,4, pour un fan de Thilliez et de Carrisi.
+- pourquoi : Note de reco : 8/10. Moyenne de 17,4, pour un fan de Thilliez et de Carrisi.
 
 ### On était des loups
 - id : l-on-etait-des-loups
@@ -322,7 +322,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 18
+- ordre : 34
 - moyenne : 16,8
 - stats : Livraddict
 - votes : 276
@@ -330,7 +330,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 192
 - livraddict : https://www.livraddict.com/biblio/livre/on-etait-des-loups.html
 - kindle : https://www.amazon.fr/s?k=On+était+des+loups+Sandrine+Collette&i=digital-text
-- pourquoi : Note de reco : 7,5/10. Book club faune et flore. Très court : moins de 200 pages. Collette écrit du roman noir rural, tendu, loin du contemplatif.
+- pourquoi : Note de reco : 7/10. Book club faune et flore. Très court : moins de 200 pages. Collette écrit du roman noir rural, tendu, loin du contemplatif.
 
 ### La Colline
 - id : l-la-colline
@@ -341,7 +341,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Déjà sur ton Kindle (dans tes envies)
 - lot : 2026-11-28
-- ordre : 19
+- ordre : 21
 - moyenne : 16,9
 - stats : Livraddict
 - pages : 336
@@ -356,7 +356,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 20
+- ordre : 22
 - moyenne : 17,0
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Shutter+Island+Dennis+Lehane&i=digital-text
@@ -374,7 +374,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 21
+- ordre : 3
 - moyenne : 16,6
 - votes : 687
 - lecteurs : 1241
@@ -382,7 +382,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/franck-sharko-et-lucie-henebelle-tome-3-atomka.html
 - kindle : https://www.amazon.fr/s?k=Atomka+Franck+Thilliez&i=digital-text
 - pages : 596
-- pourquoi : Note de reco : 7,5/10. Tome 3 de Sharko et Henebelle, la suite logique après Gataca. Tu as donné 18 à La faille (tome 8).
+- pourquoi : Note de reco : 9/10. Tome 3 de Sharko et Henebelle, la suite logique après Gataca. Tu as donné 18 à La faille (tome 8).
 
 ### Les Garennes de Watership Down
 - id : l-watership-down
@@ -393,7 +393,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 22
+- ordre : 70
 - moyenne : 17,0
 - stats : Livraddict
 - votes : 469
@@ -401,7 +401,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 479
 - livraddict : https://www.livraddict.com/biblio/livre/les-garennes-de-watership-down-watership-down.html
 - kindle : https://www.amazon.fr/s?k=Watership+Down+Richard+Adams&i=digital-text
-- pourquoi : Note de reco : 7/10. Book club faune et flore. Dans tes envies Livraddict, 17 de moyenne. Un roman d'aventure culte. Attention : beaucoup de personnages.
+- pourquoi : Note de reco : 5,5/10. Book club faune et flore. Dans tes envies Livraddict, 17 de moyenne. Un roman d'aventure culte. Attention : beaucoup de personnages.
 
 ### L'Assassin royal, tome 1 (Assassin's Apprentice)
 - id : l-assassin-royal-1
@@ -411,14 +411,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais, la trilogie entière)
 - lot : 2026-11-28
-- ordre : 23
+- ordre : 51
 - livraddict : https://www.livraddict.com/biblio/livre/l-assassin-royal-tome-01-l-apprenti-assassin.html
 - moyenne : 17,2
 - stats : Livraddict
 - votes : 1905
 - lecteurs : 3561
 - pages : 412
-- pourquoi : Note de reco : 7/10. Une fantasy racontée par un seul narrateur, donc facile à suivre. Pour alterner après les thrillers, si tu as aimé Harry Potter (17) et Le puits des mémoires (15).
+- pourquoi : Note de reco : 6,5/10. Une fantasy racontée par un seul narrateur, donc facile à suivre. Pour alterner après les thrillers, si tu as aimé Harry Potter (17) et Le puits des mémoires (15).
 
 ### Ma vie sans gravité
 - id : l-ma-vie-sans-gravite
@@ -429,7 +429,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 24
+- ordre : 23
 - moyenne : 17,5
 - votes : 103
 - lecteurs : 157
@@ -437,7 +437,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/ma-vie-sans-gravite.html
 - kindle : https://www.amazon.fr/s?k=Ma+vie+sans+gravit%C3%A9+Thomas+Pesquet&i=digital-text
 - pages : 402
-- pourquoi : Note de reco : 7/10. Moyenne de 17,5. Une histoire vraie pour qui a aimé Seul sur Mars et Projet Dernière Chance (19).
+- pourquoi : Note de reco : 7,5/10. Moyenne de 17,5. Une histoire vraie pour qui a aimé Seul sur Mars et Projet Dernière Chance (19).
 
 ### Leçons de chimie
 - id : l-lecons-de-chimie
@@ -448,12 +448,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 25
+- ordre : 24
 - moyenne : 17,4
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le%C3%A7ons+de+chimie+Bonnie+Garmus&i=digital-text
 - pages : 576
-- pourquoi : Note de reco : 7/10. Dans tes envies Livraddict. Pour alterner : un roman feel-good noté 17,4, si tu as aimé Les Sept Maris d'Evelyn Hugo.
+- pourquoi : Note de reco : 7,5/10. Dans tes envies Livraddict. Pour alterner : un roman feel-good noté 17,4, si tu as aimé Les Sept Maris d'Evelyn Hugo.
 
 ### Cujo
 - id : l-cujo
@@ -463,7 +463,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 26
+- ordre : 63
 - moyenne : 15,6
 - stats : Livraddict
 - votes : 588
@@ -471,7 +471,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 443
 - livraddict : https://www.livraddict.com/biblio/livre/cujo.html
 - kindle : https://www.amazon.fr/s?k=Cujo+Stephen+King&i=digital-text
-- pourquoi : Note de reco : 7/10. Book club faune et flore, version frissons. King en mode tension resserrée. Pour qui a mis 16 à Misery.
+- pourquoi : Note de reco : 6/10. Book club faune et flore, version frissons. King en mode tension resserrée. Pour qui a mis 16 à Misery.
 
 ### Nous sommes Légion (Nous sommes Bob, tome 1)
 - id : l-nous-sommes-legion
@@ -481,14 +481,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 27
+- ordre : 64
 - moyenne : 15,3
 - votes : 39
 - lecteurs : 63
 - stats : Livraddict
 - livraddict : https://www.livraddict.com/biblio/livre/nous-sommes-bob-tome-1-nous-sommes-legion.html
 - pages : 384
-- pourquoi : Note de reco : 7/10. Pour qui a aimé Projet Dernière Chance (19) et Seul sur Mars.
+- pourquoi : Note de reco : 6/10. Pour qui a aimé Projet Dernière Chance (19) et Seul sur Mars.
 
 ### Surface
 - id : l-surface
@@ -499,7 +499,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 28
+- ordre : 35
 - moyenne : 17,2
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Surface+Olivier+Norek&i=digital-text
@@ -517,7 +517,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 29
+- ordre : 52
 - moyenne : 15,8
 - votes : 40
 - lecteurs : 54
@@ -525,7 +525,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/upgrade.html
 - kindle : https://www.amazon.fr/s?k=Upgrade+Blake+Crouch&i=digital-text
 - pages : 440
-- pourquoi : Note de reco : 7/10. Même auteur que Dark Matter (17) et Récursion (15).
+- pourquoi : Note de reco : 6,5/10. Même auteur que Dark Matter (17) et Récursion (15).
 
 ### Le Grand Bordel de l'évolution
 - id : l-grand-bordel-evolution
@@ -535,7 +535,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-12-12
-- ordre : 30
+- ordre : 53
 - moyenne : 16,7
 - stats : Livraddict
 - votes : 15
@@ -553,7 +553,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 31
+- ordre : 25
 - moyenne : 17,6
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le+Retour+de+Carrie+Soto+Taylor+Jenkins+Reid&i=digital-text
@@ -561,7 +561,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 160
 - lecteurs : 229
 - livraddict : https://www.livraddict.com/biblio/livre/le-retour-de-carrie-soto.html
-- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict. De l'autrice d'Evelyn Hugo, livre seul.
+- pourquoi : Note de reco : 7,5/10. Dans tes envies Livraddict. De l'autrice d'Evelyn Hugo, livre seul.
 
 ### La Vérité sur l'affaire Harry Quebert
 - id : l-harry-quebert
@@ -572,7 +572,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 32
+- ordre : 15
 - moyenne : 17,2
 - votes : 3838
 - lecteurs : 5758
@@ -580,7 +580,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/la-verite-sur-l-affaire-harry-quebert.html
 - kindle : https://www.amazon.fr/s?k=La+V%C3%A9rit%C3%A9+sur+l%27affaire+Harry+Quebert+Jo%C3%ABl+Dicker&i=digital-text
 - pages : 665
-- pourquoi : Note de reco : 6,5/10. Moyenne de 17,2, pour un fan de Thilliez.
+- pourquoi : Note de reco : 8/10. Moyenne de 17,2, pour un fan de Thilliez.
 
 ### Juste une ombre
 - id : l-juste-une-ombre
@@ -591,7 +591,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 33
+- ordre : 36
 - kindle : https://www.amazon.fr/s?k=Juste+une+ombre+Karine+Giebel&i=digital-text
 - livraddict : https://www.livraddict.com/biblio/livre/juste-une-ombre.html
 - moyenne : 17,1
@@ -599,7 +599,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 1174
 - lecteurs : 1657
 - pages : 501
-- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict. Giebel : 15 pour Toutes blessent, la dernière tue. Plus resserré que Glen Affric (14).
+- pourquoi : Note de reco : 7/10. Dans tes envies Livraddict. Giebel : 15 pour Toutes blessent, la dernière tue. Plus resserré que Glen Affric (14).
 
 ### Into the Wild (Voyage au bout de la solitude)
 - id : l-into-the-wild
@@ -609,7 +609,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 34
+- ordre : 78
 - moyenne : 15,6
 - stats : Livraddict
 - votes : 568
@@ -617,7 +617,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 320
 - livraddict : https://www.livraddict.com/biblio/livre/into-the-wild-voyage-au-bout-de-la-solitude.html
 - kindle : https://www.amazon.fr/s?k=Into+the+Wild+Jon+Krakauer&i=digital-text
-- pourquoi : Note de reco : 6,5/10. L'autre « The Wild » possible. Un récit vrai, adapté en film par Sean Penn. Moins bien noté que Wild.
+- pourquoi : Note de reco : 4,5/10. L'autre « The Wild » possible. Un récit vrai, adapté en film par Sean Penn. Moins bien noté que Wild.
 
 ### November 9
 - id : l-november-9
@@ -628,7 +628,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 35
+- ordre : 7
 - moyenne : 17,2
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=November+9+Colleen+Hoover&i=digital-text
@@ -636,7 +636,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 1331
 - lecteurs : 1836
 - livraddict : https://www.livraddict.com/biblio/livre/november-9.html
-- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict. Hoover : 17 pour Verity et Maybe Someday.
+- pourquoi : Note de reco : 8,5/10. Dans tes envies Livraddict. Hoover : 17 pour Verity et Maybe Someday.
 
 ### Le Chant du loup (Le Clan Bennett, tome 1)
 - id : l-clan-bennett-1
@@ -647,7 +647,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 36
+- ordre : 73
 - moyenne : 17,7
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le+Chant+du+loup+TJ+Klune&i=digital-text
@@ -655,7 +655,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 707
 - lecteurs : 981
 - livraddict : https://www.livraddict.com/biblio/livre/le-clan-bennett-tome-1-le-chant-du-loup.html
-- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict, noté 17,7. Plus d'intrigue que La Maison au milieu de la mer céruléenne (13).
+- pourquoi : Note de reco : 5/10. Dans tes envies Livraddict, noté 17,7. Plus d'intrigue que La Maison au milieu de la mer céruléenne (13).
 
 ### Katie
 - id : l-katie
@@ -666,7 +666,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 37
+- ordre : 26
 - moyenne : 17,0
 - votes : 628
 - lecteurs : 885
@@ -674,7 +674,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/katie-1.html
 - kindle : https://www.amazon.fr/s?k=Katie+Michael+McDowell&i=digital-text
 - pages : 456
-- pourquoi : Note de reco : 6,5/10. Moyenne de 17. Pour qui a aimé Misery (16) et La Ligne verte (18).
+- pourquoi : Note de reco : 7,5/10. Moyenne de 17. Pour qui a aimé Misery (16) et La Ligne verte (18).
 
 ### Les Fourmis
 - id : l-les-fourmis
@@ -684,7 +684,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 38
+- ordre : 65
 - moyenne : 15,8
 - stats : Livraddict
 - votes : 1043
@@ -692,7 +692,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 306
 - livraddict : https://www.livraddict.com/biblio/livre/la-trilogie-des-fourmis-tome-1-les-fourmis.html
 - kindle : https://www.amazon.fr/s?k=Les+Fourmis+Bernard+Werber&i=digital-text
-- pourquoi : Note de reco : 6,5/10. Book club faune et flore. Un classique de la SF française, très lu sur Livraddict. Tome 1 de la trilogie. Tu as La Boîte de Pandore du même auteur dans tes envies.
+- pourquoi : Note de reco : 6/10. Book club faune et flore. Un classique de la SF française, très lu sur Livraddict. Tome 1 de la trilogie. Tu as La Boîte de Pandore du même auteur dans tes envies.
 
 ### Le Tribunal des âmes
 - id : l-tribunal-des-ames
@@ -703,7 +703,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 39
+- ordre : 16
 - moyenne : 16,1
 - votes : 333
 - lecteurs : 558
@@ -711,7 +711,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/le-tribunal-des-ames.html
 - kindle : https://www.amazon.fr/s?k=Le+Tribunal+des+%C3%A2mes+Donato+Carrisi&i=digital-text
 - pages : 453
-- pourquoi : Note de reco : 6,5/10. Tu as lu toute la série Mila Vasquez (16 à 17). C'est son autre série.
+- pourquoi : Note de reco : 8/10. Tu as lu toute la série Mila Vasquez (16 à 17). C'est son autre série.
 
 ### Une belle vie
 - id : l-une-belle-vie
@@ -721,14 +721,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 40
+- ordre : 37
 - livraddict : https://www.livraddict.com/biblio/livre/une-belle-vie.html
 - moyenne : 17,2
 - stats : Livraddict
 - votes : 1019
 - lecteurs : 1503
 - pages : 377
-- pourquoi : Note de reco : 6,5/10. Déjà sur ton Kindle. Grimaldi, dont tu as lu Il nous restera ça (15). Une lecture douce entre deux polars.
+- pourquoi : Note de reco : 7/10. Déjà sur ton Kindle. Grimaldi, dont tu as lu Il nous restera ça (15). Une lecture douce entre deux polars.
 
 ### Il est grand temps de rallumer les étoiles
 - id : l-rallumer-les-etoiles
@@ -738,14 +738,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 41
+- ordre : 38
 - livraddict : https://www.livraddict.com/biblio/livre/il-est-grand-temps-de-rallumer-les-etoiles.html
 - moyenne : 17,2
 - stats : Livraddict
 - votes : 2600
 - lecteurs : 3805
 - pages : 387
-- pourquoi : Note de reco : 6,5/10. Déjà sur ton Kindle. Grimaldi en version road trip, pour alterner avec les thrillers.
+- pourquoi : Note de reco : 7/10. Déjà sur ton Kindle. Grimaldi en version road trip, pour alterner avec les thrillers.
 
 ### Et toujours les forêts
 - id : l-et-toujours-les-forets
@@ -755,7 +755,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 42
+- ordre : 54
 - moyenne : 16,0
 - stats : Livraddict
 - votes : 202
@@ -763,7 +763,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 334
 - livraddict : https://www.livraddict.com/biblio/livre/et-toujours-les-forets.html
 - kindle : https://www.amazon.fr/s?k=Et+toujours+les+forêts+Sandrine+Collette&i=digital-text
-- pourquoi : Note de reco : 6/10. Book club faune et flore. Collette côté SF post-apocalyptique. À garder si On était des loups t'a plu.
+- pourquoi : Note de reco : 6,5/10. Book club faune et flore. Collette côté SF post-apocalyptique. À garder si On était des loups t'a plu.
 
 ### Le Meurtre de Roger Ackroyd (The Murder of Roger Ackroyd)
 - id : l-roger-ackroyd
@@ -773,14 +773,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais)
 - lot : 2026-11-28
-- ordre : 43
+- ordre : 55
 - livraddict : https://www.livraddict.com/biblio/livre/le-meurtre-de-roger-ackroyd.html
 - moyenne : 16,9
 - stats : Livraddict
 - votes : 955
 - lecteurs : 1892
 - pages : 252
-- pourquoi : Note de reco : 6/10. Un des Christie les mieux notés, court, avec un seul enquêteur et peu de suspects. Tu as mis 14 à Ils étaient dix ; celui-ci est souvent préféré par ceux qui aiment les fins à retournement de Thilliez.
+- pourquoi : Note de reco : 6,5/10. Un des Christie les mieux notés, court, avec un seul enquêteur et peu de suspects. Tu as mis 14 à Ils étaient dix ; celui-ci est souvent préféré par ceux qui aiment les fins à retournement de Thilliez.
 
 ### Les Apparences (Gone Girl)
 - id : l-les-apparences
@@ -791,7 +791,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 44
+- ordre : 39
 - moyenne : 16,1
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Les+Apparences+Gillian+Flynn&i=digital-text
@@ -799,7 +799,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 942
 - lecteurs : 1393
 - livraddict : https://www.livraddict.com/biblio/livre/les-apparences.html
-- pourquoi : Note de reco : 6/10. Dans tes envies Livraddict. Le livre du Gone Girl de Fincher, que tu as vu.
+- pourquoi : Note de reco : 7/10. Dans tes envies Livraddict. Le livre du Gone Girl de Fincher, que tu as vu.
 
 ### Dans son silence
 - id : l-dans-son-silence
@@ -810,7 +810,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 45
+- ordre : 40
 - moyenne : 16,0
 - votes : 646
 - lecteurs : 843
@@ -818,7 +818,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/dans-son-silence.html
 - kindle : https://www.amazon.fr/s?k=Dans+son+silence+Alex+Michaelides&i=digital-text
 - pages : 374
-- pourquoi : Note de reco : 6/10. Pour qui a aimé Verity (17) et La psy (16).
+- pourquoi : Note de reco : 7/10. Pour qui a aimé Verity (17) et La psy (16).
 
 ### Animal
 - id : l-animal-collette
@@ -828,7 +828,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 46
+- ordre : 66
 - moyenne : 15,3
 - stats : Livraddict
 - votes : 93
@@ -847,7 +847,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 47
+- ordre : 56
 - moyenne : 15,9
 - votes : 256
 - lecteurs : 390
@@ -855,7 +855,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/replay.html
 - kindle : https://www.amazon.fr/s?k=Replay+Ken+Grimwood&i=digital-text
 - pages : 345
-- pourquoi : Note de reco : 6/10. Moyenne de 15,9. Pour qui a aimé Des fleurs pour Algernon (17).
+- pourquoi : Note de reco : 6,5/10. Moyenne de 15,9. Pour qui a aimé Des fleurs pour Algernon (17).
 
 ### Celle qui sait
 - id : l-celle-qui-sait
@@ -866,13 +866,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 48
+- ordre : 41
 - moyenne : 16,0
 - stats : Livraddict (ta liste d'envies)
 - livraddict : https://www.livraddict.com/biblio/livre/celle-qui-sait.html
 - kindle : https://www.amazon.fr/s?k=Celle+qui+sait+Riley+Sager&i=digital-text
 - pages : 524
-- pourquoi : Note de reco : 6/10. Moyenne de 16. Pour qui a aimé La femme de ménage (18) et Verity (17).
+- pourquoi : Note de reco : 7/10. Moyenne de 16. Pour qui a aimé La femme de ménage (18) et Verity (17).
 
 ### Vertige
 - id : l-vertige
@@ -883,7 +883,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 49
+- ordre : 4
 - moyenne : 16,5
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Vertige+Franck+Thilliez&i=digital-text
@@ -891,7 +891,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 1011
 - lecteurs : 1568
 - livraddict : https://www.livraddict.com/biblio/livre/vertige.html
-- pourquoi : Note de reco : 6/10. Dans tes envies Livraddict. Thilliez hors série, court (292 pages).
+- pourquoi : Note de reco : 9/10. Dans tes envies Livraddict. Thilliez hors série, court (292 pages).
 
 ### Puzzle
 - id : l-puzzle
@@ -902,12 +902,12 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 50
+- ordre : 8
 - moyenne : 16,4
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Puzzle+Franck+Thilliez&i=digital-text
 - pages : 378
-- pourquoi : Note de reco : 5,5/10. Dans tes envies Livraddict. Thilliez hors série, livre seul.
+- pourquoi : Note de reco : 8,5/10. Dans tes envies Livraddict. Thilliez hors série, livre seul.
 
 ### La Maison des voix
 - id : l-maison-des-voix
@@ -918,7 +918,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 51
+- ordre : 9
 - moyenne : 16,4
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=La+Maison+des+voix+Donato+Carrisi&i=digital-text
@@ -926,7 +926,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 479
 - lecteurs : 667
 - livraddict : https://www.livraddict.com/biblio/livre/la-maison-des-voix.html
-- pourquoi : Note de reco : 5,5/10. Dans tes envies Livraddict. Carrisi : 17 pour Le Chuchoteur. Tome 1 d'une nouvelle série.
+- pourquoi : Note de reco : 8,5/10. Dans tes envies Livraddict. Carrisi : 17 pour Le Chuchoteur. Tome 1 d'une nouvelle série.
 
 ### L'Espace d'un an (Les Voyageurs, tome 1)
 - id : l-espace-d-un-an
@@ -936,7 +936,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 52
+- ordre : 71
 - pourquoi : Note de reco : 5,5/10. Déjà sur ton Kindle. Chambers : 15 pour Apprendre, si par bonheur. Le tome 1 de sa série la plus aimée, plus vivant que Histoires de moine et de robot (12).
 
 ### Tout le bleu du ciel
@@ -948,7 +948,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 53
+- ordre : 27
 - moyenne : 17,7
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Tout+le+bleu+du+ciel+M%C3%A9lissa+Da+Costa&i=digital-text
@@ -956,7 +956,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 2148
 - lecteurs : 3094
 - livraddict : https://www.livraddict.com/biblio/livre/tout-le-bleu-du-ciel-1.html
-- pourquoi : Note de reco : 5,5/10. Dans tes envies Livraddict, noté 17,7. Un roman d'émotion, pour qui a aimé Avant toi.
+- pourquoi : Note de reco : 7,5/10. Dans tes envies Livraddict, noté 17,7. Un roman d'émotion, pour qui a aimé Avant toi.
 
 ### Le Tueur de l'ombre
 - id : l-tueur-de-l-ombre
@@ -967,7 +967,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 54
+- ordre : 10
 - moyenne : 16,2
 - votes : 258
 - lecteurs : 390
@@ -975,7 +975,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/le-tueur-de-l-ombre.html
 - kindle : https://www.amazon.fr/s?k=Le+Tueur+de+l%27ombre+Claire+Favan&i=digital-text
 - pages : 535
-- pourquoi : Note de reco : 5,5/10. La suite du Tueur intime, que tu as noté 18. Moyenne de 16,2.
+- pourquoi : Note de reco : 8,5/10. La suite du Tueur intime, que tu as noté 18. Moyenne de 16,2.
 
 ### Fourth Wing
 - id : l-fourth-wing
@@ -986,13 +986,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 55
+- ordre : 28
 - moyenne : 17,7
 - stats : Livraddict (ta liste d'envies)
 - livraddict : https://www.livraddict.com/biblio/book.php?id=441922
 - kindle : https://www.amazon.fr/s?k=Fourth+Wing+Rebecca+Yarros&i=digital-text
 - pages : 617
-- pourquoi : Note de reco : 5,5/10. Même autrice que Chère Ella (17). Moyenne de 17,7.
+- pourquoi : Note de reco : 7,5/10. Même autrice que Chère Ella (17). Moyenne de 17,7.
 
 ### Les Fiancés de l'hiver (La Passe-miroir, tome 1)
 - id : l-passe-miroir-1
@@ -1003,7 +1003,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 56
+- ordre : 57
 - moyenne : 17,3
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Les+Fianc%C3%A9s+de+l%27hiver+Christelle+Dabos&i=digital-text
@@ -1011,7 +1011,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 7556
 - lecteurs : 11449
 - livraddict : https://www.livraddict.com/biblio/livre/la-passe-miroir-tome-1-les-fiances-de-l-hiver.html
-- pourquoi : Note de reco : 5,5/10. Dans tes envies Livraddict, noté 17,3. Une fantasy française, pour qui a aimé Harry Potter.
+- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict, noté 17,3. Une fantasy française, pour qui a aimé Harry Potter.
 
 ### Ready Player One
 - id : l-ready-player-one
@@ -1022,7 +1022,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 57
+- ordre : 42
 - moyenne : 16,6
 - votes : 483
 - stats : Livraddict
@@ -1030,7 +1030,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - kindle : https://www.amazon.fr/s?k=Ready+Player+One+Ernest+Cline&i=digital-text
 - pages : 404
 - lecteurs : 717
-- pourquoi : Note de reco : 5,5/10. Moyenne de 16,6. Pour le fan de JDG et de culture rétro, côté roman.
+- pourquoi : Note de reco : 7/10. Moyenne de 16,6. Pour le fan de JDG et de culture rétro, côté roman.
 
 ### Meurtres pour rédemption
 - id : l-meurtres-pour-redemption
@@ -1041,7 +1041,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 58
+- ordre : 43
 - moyenne : 17,6
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Meurtres+pour+r%C3%A9demption+Karine+Giebel&i=digital-text
@@ -1049,7 +1049,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 809
 - lecteurs : 1092
 - livraddict : https://www.livraddict.com/biblio/livre/meurtres-pour-redemption.html
-- pourquoi : Note de reco : 5,5/10. Dans tes envies Livraddict, noté 17,6. Un gros pavé (999 pages) : à garder pour les vacances.
+- pourquoi : Note de reco : 7/10. Dans tes envies Livraddict, noté 17,6. Un gros pavé (999 pages) : à garder pour les vacances.
 
 ### Mon cœur a déménagé
 - id : l-mon-coeur-a-demenage
@@ -1059,14 +1059,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 59
+- ordre : 67
 - livraddict : https://www.livraddict.com/biblio/livre/mon-coeur-a-demenage.html
 - moyenne : 15,9
 - stats : Livraddict
 - votes : 213
 - lecteurs : 310
 - pages : 390
-- pourquoi : Note de reco : 5,5/10. Déjà sur ton Kindle. Bussi, auteur de Nymphéas noirs (14). Plus court et plus direct.
+- pourquoi : Note de reco : 6/10. Déjà sur ton Kindle. Bussi, auteur de Nymphéas noirs (14). Plus court et plus direct.
 
 ### The Night Circus (Le Cirque des rêves)
 - id : l-night-circus
@@ -1076,14 +1076,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 60
+- ordre : 74
 - livraddict : https://www.livraddict.com/biblio/livre/le-cirque-des-reves.html
 - moyenne : 16,5
 - stats : Livraddict
 - votes : 634
 - lecteurs : 967
 - pages : 496
-- pourquoi : Note de reco : 5,5/10. Déjà sur ton Kindle, en anglais. Une fantasy pour adultes, pour qui a aimé Le Prestige (17).
+- pourquoi : Note de reco : 5/10. Déjà sur ton Kindle, en anglais. Une fantasy pour adultes, pour qui a aimé Le Prestige (17).
 
 ### L'Institut
 - id : l-institut
@@ -1094,7 +1094,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 61
+- ordre : 44
 - moyenne : 16,4
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=L%27Institut+Stephen+King&i=digital-text
@@ -1102,7 +1102,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 844
 - lecteurs : 1203
 - livraddict : https://www.livraddict.com/biblio/livre/l-institut.html
-- pourquoi : Note de reco : 5/10. Dans tes envies Livraddict. King côté enfermement, comme Misery (16) et Charlie.
+- pourquoi : Note de reco : 7/10. Dans tes envies Livraddict. King côté enfermement, comme Misery (16) et Charlie.
 
 ### Lui et moi
 - id : l-lui-et-moi
@@ -1113,7 +1113,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 62
+- ordre : 45
 - moyenne : 16,3
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Lui+et+moi+Alice+Feeney&i=digital-text
@@ -1121,7 +1121,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 229
 - lecteurs : 325
 - livraddict : https://www.livraddict.com/biblio/livre/lui-et-moi.html
-- pourquoi : Note de reco : 5/10. Dans tes envies Livraddict. Un thriller psychologique court, si tu as aimé La psy (16) et Verity (17).
+- pourquoi : Note de reco : 7/10. Dans tes envies Livraddict. Un thriller psychologique court, si tu as aimé La psy (16) et Verity (17).
 
 ### Défaillances systèmes (Journal d'un AssaSynth, tome 1)
 - id : l-assasynth-1
@@ -1132,7 +1132,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 63
+- ordre : 68
 - moyenne : 15,9
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=D%C3%A9faillances+syst%C3%A8mes+Martha+Wells&i=digital-text
@@ -1140,7 +1140,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 316
 - lecteurs : 477
 - livraddict : https://www.livraddict.com/biblio/livre/journal-d-un-assasynth-tome-1-defaillances-systemes.html
-- pourquoi : Note de reco : 5/10. Dans tes envies Livraddict. Très court (149 pages), pour qui a aimé Nous sommes Bob et Seul sur Mars. Existe en français.
+- pourquoi : Note de reco : 6/10. Dans tes envies Livraddict. Très court (149 pages), pour qui a aimé Nous sommes Bob et Seul sur Mars. Existe en français.
 
 ### Les Rivières pourpres
 - id : l-rivieres-pourpres
@@ -1151,7 +1151,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 64
+- ordre : 46
 - moyenne : 16,5
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Les+Rivi%C3%A8res+pourpres+Jean-Christophe+Grang%C3%A9&i=digital-text
@@ -1159,7 +1159,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 508
 - lecteurs : 1021
 - livraddict : https://www.livraddict.com/biblio/livre/les-rivieres-pourpres.html
-- pourquoi : Note de reco : 5/10. Dans tes envies Livraddict. Un classique du thriller français, si tu aimes Thilliez et Chattam.
+- pourquoi : Note de reco : 7/10. Dans tes envies Livraddict. Un classique du thriller français, si tu aimes Thilliez et Chattam.
 
 ### L'Analyste
 - id : l-l-analyste
@@ -1170,7 +1170,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 65
+- ordre : 29
 - moyenne : 16,6
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=L%27Analyste+John+Katzenbach&i=digital-text
@@ -1178,7 +1178,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 47
 - lecteurs : 94
 - livraddict : https://www.livraddict.com/biblio/livre/l-analyste.html
-- pourquoi : Note de reco : 5/10. Dans tes envies Livraddict. Pour qui a aimé Dans son silence et La psy.
+- pourquoi : Note de reco : 7,5/10. Dans tes envies Livraddict. Pour qui a aimé Dans son silence et La psy.
 
 ### Le Poète
 - id : l-le-poete
@@ -1189,7 +1189,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 66
+- ordre : 30
 - moyenne : 16,6
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le+Po%C3%A8te+Michael+Connelly&i=digital-text
@@ -1197,7 +1197,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 329
 - lecteurs : 586
 - livraddict : https://www.livraddict.com/biblio/livre/le-poete.html
-- pourquoi : Note de reco : 5/10. Dans tes envies Livraddict. Un polar américain classique, livre seul.
+- pourquoi : Note de reco : 7,5/10. Dans tes envies Livraddict. Un polar américain classique, livre seul.
 
 ### Spin
 - id : l-spin
@@ -1208,7 +1208,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 67
+- ordre : 31
 - moyenne : 16,7
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Spin+Robert+Charles+Wilson&i=digital-text
@@ -1216,7 +1216,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 152
 - lecteurs : 216
 - livraddict : https://www.livraddict.com/biblio/livre/spin.html
-- pourquoi : Note de reco : 5/10. Dans tes envies Livraddict. SF à grand concept, pour qui a aimé Dark Matter (17) et Récursion.
+- pourquoi : Note de reco : 7,5/10. Dans tes envies Livraddict. SF à grand concept, pour qui a aimé Dark Matter (17) et Récursion.
 
 ### La Ballade de Lila K
 - id : l-lila-k
@@ -1227,7 +1227,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 68
+- ordre : 47
 - moyenne : 17,0
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=La+Ballade+de+Lila+K+Blandine+Le+Callet&i=digital-text
@@ -1235,7 +1235,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 296
 - lecteurs : 448
 - livraddict : https://www.livraddict.com/biblio/livre/la-ballade-de-lila-k.html
-- pourquoi : Note de reco : 5/10. Dans tes envies Livraddict, noté 17. Une SF française intimiste, si tu as aimé Des fleurs pour Algernon.
+- pourquoi : Note de reco : 7/10. Dans tes envies Livraddict, noté 17. Une SF française intimiste, si tu as aimé Des fleurs pour Algernon.
 
 ### Olympus (Le Prix des étoiles, tome 2)
 - id : l-olympus
@@ -1245,7 +1245,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 69
+- ordre : 75
 - livraddict : https://www.livraddict.com/biblio/livre/le-prix-des-etoiles-tome-2-olympus.html
 - moyenne : 20,0
 - votes : 1
@@ -1261,14 +1261,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 70
+- ordre : 58
 - livraddict : https://www.livraddict.com/biblio/livre/le-guide-galactique-h2g2-tome-1-guide-du-routard-galactique-le-guide-galactique-le-routard-galactique-le-guide-du-voyageur-galactique.html
 - moyenne : 16,0
 - stats : Livraddict
 - votes : 426
 - lecteurs : 869
 - pages : 216
-- pourquoi : Note de reco : 5/10. Déjà sur ton Kindle. Une SF qui fait rire, très courte. Pour souffler entre deux thrillers.
+- pourquoi : Note de reco : 6,5/10. Déjà sur ton Kindle. Une SF qui fait rire, très courte. Pour souffler entre deux thrillers.
 
 ### Les Démoniaques
 - id : l-les-demoniaques
@@ -1278,8 +1278,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 71
-- pourquoi : Note de reco : 5/10. Déjà sur ton Kindle. Un thriller français très sombre, à réserver si tu as aimé Toutes blessent, la dernière tue (15).
+- ordre : 59
+- pourquoi : Note de reco : 6,5/10. Déjà sur ton Kindle. Un thriller français très sombre, à réserver si tu as aimé Toutes blessent, la dernière tue (15).
 
 ### Le Crime de l'Orient-Express
 - id : l-orient-express
@@ -1290,7 +1290,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 72
+- ordre : 60
 - moyenne : 16,9
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le+Crime+de+l%27Orient-Express+Agatha+Christie&i=digital-text
@@ -1298,7 +1298,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 1846
 - lecteurs : 3509
 - livraddict : https://www.livraddict.com/biblio/livre/le-crime-de-l-orient-express.html
-- pourquoi : Note de reco : 5/10. Dans tes envies Livraddict. Court (230 pages), un huis clos à un seul enquêteur.
+- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict. Court (230 pages), un huis clos à un seul enquêteur.
 
 ### Le Bug humain
 - id : l-le-bug-humain
@@ -1308,8 +1308,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 73
-- pourquoi : Note de reco : 5/10. Déjà sur ton Kindle. Un essai de vulgarisation sur le cerveau, si tu as aimé Fouloscopie (16).
+- ordre : 69
+- pourquoi : Note de reco : 6/10. Déjà sur ton Kindle. Un essai de vulgarisation sur le cerveau, si tu as aimé Fouloscopie (16).
 
 ### Le Portrait de Dorian Gray
 - id : l-dorian-gray
@@ -1320,13 +1320,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 74
+- ordre : 72
 - moyenne : 16,0
 - stats : Livraddict
 - votes : 1880
 - lecteurs : 3560
 - livraddict : https://www.livraddict.com/biblio/livre/le-portrait-de-dorian-gray.html
-- pourquoi : Note de reco : 5/10. Déjà sur ton Kindle et dans tes envies Livraddict. Un classique court.
+- pourquoi : Note de reco : 5,5/10. Déjà sur ton Kindle et dans tes envies Livraddict. Un classique court.
 
 ### La Fille, seule (Ella Dark, tome 1)
 - id : l-la-fille-seule
@@ -1336,8 +1336,8 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 75
-- pourquoi : Note de reco : 5/10. Déjà sur ton Kindle. Un thriller court et rapide, de la même veine que La Fille dans le brouillard (16).
+- ordre : 61
+- pourquoi : Note de reco : 6,5/10. Déjà sur ton Kindle. Un thriller court et rapide, de la même veine que La Fille dans le brouillard (16).
 
 ### Les Secrets de la femme de ménage
 - id : l-secrets-femme-de-menage
@@ -1347,13 +1347,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 76
+- ordre : 11
 - livraddict : https://www.livraddict.com/biblio/livre/la-femme-de-menage-tome-2-les-secrets-de-la-femme-de-menage.html
 - moyenne : 16,2
 - stats : Livraddict
 - votes : 2195
 - lecteurs : 3352
-- pourquoi : Note de reco : 5/10. Tome 2, après le tome 1 noté 18.
+- pourquoi : Note de reco : 8,5/10. Tome 2, après le tome 1 noté 18.
 
 ### Le Sang des innocents
 - id : l-sang-des-innocents
@@ -1363,7 +1363,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : En cours
 - lot : 2026-11-28
-- ordre : 77
+- ordre : 76
 - moyenne : 17,1
 - votes : 208
 - lecteurs : 275
@@ -1379,7 +1379,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 78
+- ordre : 77
 - livraddict : https://www.livraddict.com/biblio/livre/silo-tome-1.html
 - moyenne : 16,3
 - stats : Livraddict
@@ -2523,14 +2523,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame, mystère
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 1
+- ordre : 4
 - durée : 131
 - plateformes : Paramount+
 - moyenne : 15,8
 - votes : 387
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/incendies.html
-- pourquoi : Note de reco : 8,5/10. Avant Prisoners et Premier contact (18 tous les deux).
+- pourquoi : Note de reco : 7,5/10. Avant Prisoners et Premier contact (18 tous les deux). 8,3 sur IMDb.
 
 ### Memories of Murder
 - id : f-memories-of-murder
@@ -2539,14 +2539,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar coréen
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 2
+- ordre : 1
 - durée : 131
 - plateformes : OCS, Molotov, SFR Play
 - moyenne : 16,0
 - votes : 402
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/memories-of-murder.html
-- pourquoi : Note de reco : 8,5/10. Okja 18, Parasite 17. Pour qui a aimé Zodiac.
+- pourquoi : Note de reco : 9/10. Okja 18, Parasite 17. Pour qui a aimé Zodiac. 8,1 sur IMDb.
 
 ### Gone Baby Gone
 - id : f-gone-baby-gone
@@ -2555,14 +2555,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar, drame
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 3
+- ordre : 8
 - durée : 114
 - plateformes : Paramount+
 - moyenne : 14,6
 - votes : 448
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/gone-baby-gone.html
-- pourquoi : Note de reco : 8/10. Pour qui a aimé Mystic River et Prisoners.
+- pourquoi : Note de reco : 6,5/10. Pour qui a aimé Mystic River et Prisoners. 7,6 sur IMDb.
 
 ### L'Accusé (Contratiempo)
 - id : f-contratiempo
@@ -2571,13 +2571,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller espagnol
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 4
+- ordre : 2
 - durée : 106
 - moyenne : 15,7
 - votes : 309
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/l-accuse.html
-- pourquoi : Note de reco : 8/10. Thriller espagnol, pour qui a aimé Usual Suspects et Slevin.
+- pourquoi : Note de reco : 8/10. Thriller espagnol, pour qui a aimé Usual Suspects et Slevin. 8,0 sur IMDb.
 
 ### Triangle
 - id : f-triangle
@@ -2586,13 +2586,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller fantastique
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 5
+- ordre : 9
 - durée : 99
 - moyenne : 13,4
 - votes : 203
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/triangle.html
-- pourquoi : Note de reco : 7,5/10. Pour qui a aimé Predestination (18) et Coherence.
+- pourquoi : Note de reco : 6/10. Pour qui a aimé Predestination (18) et Coherence. 6,9 sur IMDb.
 
 ### Annihilation
 - id : f-annihilation
@@ -2601,14 +2601,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Science-fiction
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 6
+- ordre : 10
 - durée : 115
 - plateformes : Prime Video, Molotov
 - moyenne : 12,7
 - votes : 808
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/annihilation.html
-- pourquoi : Note de reco : 7/10. Par le réalisateur d'Ex Machina. Pour qui a aimé Premier contact.
+- pourquoi : Note de reco : 6/10. Par le réalisateur d'Ex Machina. Pour qui a aimé Premier contact. 6,8 sur IMDb.
 
 ### Blade Runner 2049
 - id : f-blade-runner-2049
@@ -2617,14 +2617,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Science-fiction
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 7
+- ordre : 5
 - durée : 164
 - plateformes : Prime Video, HBO Max
 - moyenne : 14,7
 - votes : 1050
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/blade-runner-2049.html
-- pourquoi : Note de reco : 7/10. Villeneuve encore. Tu as vu le premier Blade Runner, mais pas la suite.
+- pourquoi : Note de reco : 7/10. Villeneuve encore. Tu as vu le premier Blade Runner, mais pas la suite. 8,0 sur IMDb.
 
 ### Everything Everywhere All at Once
 - id : f-eeaao
@@ -2633,7 +2633,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Science-fiction, comédie
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 8
+- ordre : 6
 - durée : 139
 - plateformes : Prime Video, HBO Max, Paramount+
 - moyenne : 15,5
@@ -2649,14 +2649,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar, western
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 10
+- ordre : 3
 - durée : 102
 - plateformes : Prime Video
 - moyenne : 14,6
 - votes : 292
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/comancheria.html
-- pourquoi : Note de reco : 6,5/10. Un polar sec et court. Pour qui a aimé No Country for Old Men (15).
+- pourquoi : Note de reco : 8/10. Un polar sec et court. Pour qui a aimé No Country for Old Men (15). 7,6 sur IMDb.
 
 ### Mademoiselle
 - id : f-mademoiselle
@@ -2665,6 +2665,6 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller coréen
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 10
+- ordre : 7
 - durée : 145
-- pourquoi : Note de reco : 6,5/10. Par le réalisateur d'Old Boy.
+- pourquoi : Note de reco : 7/10. Par le réalisateur d'Old Boy. 8,1 sur IMDb.

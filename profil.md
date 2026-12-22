@@ -121,7 +121,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Infos pratiques sur les recos** : je veux voir le nombre de pages d'un livre, la durée d'un film, et pour une série son statut (en cours ou terminée), le nombre de saisons, le nombre total d'épisodes et la durée d'un épisode.
 - **Recos de livres** (28/11/2026) : je veux une longue liste (50 livres affichés, classés du plus conseillé au moins conseillé), en piochant beaucoup dans ce que j'ai déjà acheté sur Kindle et dans mes envies Livraddict. La première sélection de 20 ne m'inspirait pas vraiment. *Les Secrets de la femme de ménage* : pas en ce moment, à reproposer fin février 2027.
 - **Recos de proches** (22/12/2026) : on m'a conseillé *Jour polaire* et *Maison close* (Canal+) et *Little Bird* (minisérie Arte). Ajoutées au Suivi Médias, pas encore vues. Aucune des trois n'est disponible chez moi, même si JustWatch annonce les deux premières sur Canal+ (22/12/2026).
-- **Critères de reco** (22/12/2026) : je veux des recos fondées sur tout mon profil, pas sur une ou deux séries proches. Grille et chiffres dans `criteres.md`. La note IMDb est ce qui prédit le mieux mes notes : sous 7,5, presque jamais de coup de cœur.
+- **Critères de reco** (22/12/2026) : je veux des recos fondées sur tout mon profil, pas sur une ou deux séries proches. Grille et chiffres dans `criteres.md`. La note IMDb est ce qui prédit le mieux mes notes : sous 7,5, presque jamais de coup de cœur. Même méthode pour les films (IMDb compte plus que le genre) et les livres (l'auteur compte plus que la moyenne Livraddict).
 - **Recos de séries** (12/12/2026) : je voulais une longue liste de séries dispo sur Canal+, avec une note de recommandation sur 10 et classées de la plus à la moins conseillée. Je ne me souvenais plus avoir donné mes séries vues : l'export Seriebox du 28/11/2026 fait foi. Mon offre Canal+ donne accès à des séries HBO (The Pitt, The White Lotus) mais pas à tout HBO Max.
 - **Croisements** : j'aime lire le livre et voir l'adaptation (*Harry Potter*, *Le Prestige*, *Misery*, *Fight Club*, *Seul sur Mars*, *Projet Dernière Chance*, *La Ligne verte*).
 
@@ -144,7 +144,8 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Là où chantent les écrevisses* (Delia Owens) : en cours de lecture (Suivi Médias, décembre 2026).
 - *Jurassic Park* (Crichton) : « pas pour moi » (Suivi Médias, décembre 2026).
 - *Incendies* (Villeneuve) : envie de le voir (Suivi Médias, décembre 2026).
-- Séries envisagées sur Prime Video le soir du 22/12/2026 : *The Missing*, *The Devil's Hour* ou *Le Suspect* (sans offre en France selon JustWatch).
+- *The Devil's Hour* (Prime Video) : je la commence le soir du 22/12/2026. *The Missing* me tentait aussi.
+- *Steins;Gate* : peut-être un jour, mais pas envie d'un animé en ce moment (22/12/2026). Mise de côté jusqu'au 22/03/2027.
 - *Atomka* (Thilliez) me tente pour la suite.
 - *Les Revenants* : voulais la commencer le 12/12/2026, mais elle n'est pas dans ma formule Canal+.
 - *Outreau, un cauchemar français* (Netflix, true crime) : en cours avec ma chérie, 2 épisodes vus sur 4 (12/12/2026).
