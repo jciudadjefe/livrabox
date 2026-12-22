@@ -156,7 +156,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : fini, **17** (22/12/2026). Beaucoup aimé. Je m'attendais au style du film *Hostel*. Comme d'habitude, je n'ai pas vu venir la fin.
 - *Là où chantent les écrevisses* (Delia Owens) : abandonné (22/12/2026). Je n'arrivais pas à accrocher au drame familial du début.
 - *On était des loups* (Sandrine Collette) : en cours de lecture (Suivi Médias, 22/12/2026).
-- *Jurassic Park* (Crichton) : pas envie du livre, le film m'a beaucoup ennuyé (22/12/2026). Je préfère lire un livre qui a donné un film, plutôt qu'un livre tiré d'un film.
+- *Jurassic Park* (Crichton) : pas envie du livre, le film m'a beaucoup ennuyé (22/12/2026). Les dinosaures, ce n'est pas mon délire. Je préfère lire un livre qui a donné un film, plutôt qu'un livre tiré d'un film.
 - *Incendies* (Villeneuve) : envie de le voir (Suivi Médias, décembre 2026).
 - *The Devil's Hour* (Prime Video) : je la commence le soir du 22/12/2026. *The Missing* me tentait aussi.
 - *Steins;Gate* : peut-être un jour, mais pas envie d'un animé en ce moment (22/12/2026). Mise de côté jusqu'au 22/03/2027.
