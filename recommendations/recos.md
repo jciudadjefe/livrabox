@@ -1423,7 +1423,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame policier
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 25
+- ordre : 35
 - plateformes : Canal+ Séries, HBO Max
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -1433,7 +1433,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 32
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/we-own-this-city.html
-- pourquoi : Note de reco : 7/10. Par le créateur de The Wire (18), mais aussi de Show Me a Hero, lâchée après un épisode (13). Pour qui a aimé The Shield (17). Format court et bouclé. 7,6 sur IMDb.
+- pourquoi : Note de reco : 6,5/10. Par le créateur de The Wire (18), mais aussi de Show Me a Hero, lâchée après un épisode (13). Pour qui a aimé The Shield (17). Format court et bouclé. 7,6 sur IMDb.
 
 ### The Pitt
 - id : s-the-pitt
@@ -1442,7 +1442,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame médical
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 26
+- ordre : 16
 - plateformes : Canal+ (2 saisons), HBO Max
 - statut : en cours
 - nombre de saisons : 2
@@ -1452,7 +1452,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 148
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/the-pitt.html
-- pourquoi : Note de reco : 7/10. Pour qui a aimé 24 heures chrono (18) pour le rythme, et Dr House malgré l'abandon. 8,9 sur IMDb, l'une des séries les mieux notées du moment. Pas encore finie : tu préfères attendre la fin.
+- pourquoi : Note de reco : 8/10. Pour qui a aimé 24 heures chrono (18) pour le rythme, et Dr House malgré l'abandon. 8,9 sur IMDb, l'une des séries les mieux notées du moment. Pas encore finie : tu préfères attendre la fin.
 
 ### Time
 - id : s-time
@@ -1461,7 +1461,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame carcéral
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 14
+- ordre : 13
 - plateformes : Canal+
 - statut : anthologie, 2 saisons indépendantes
 - nombre de saisons : 2
@@ -1471,7 +1471,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 17
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/time.html
-- pourquoi : Note de reco : 7,5/10. Pour qui a aimé Oz (18). Chaque saison se regarde seule, en 3 épisodes. 8,2 sur IMDb.
+- pourquoi : Note de reco : 8/10. Pour qui a aimé Oz (18). Chaque saison se regarde seule, en 3 épisodes. 8,2 sur IMDb.
 
 ### Gangs of London
 - id : s-gangs-of-london
@@ -1480,7 +1480,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Action, crime
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 49
+- ordre : 50
 - plateformes : Canal+
 - statut : en cours
 - nombre de saisons : 3
@@ -1490,7 +1490,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 38
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/gangs-of-london.html
-- pourquoi : Note de reco : 5,5/10. Pour qui a aimé Banshee (17) et Sons of Anarchy (17). 8,0 sur IMDb. Mais c'est du crime organisé, et ce genre ne te tente pas.
+- pourquoi : Note de reco : 4,5/10. Pour qui a aimé Banshee (17) et Sons of Anarchy (17). 8,0 sur IMDb. Mais c'est du crime organisé, et ce genre ne te tente pas.
 
 ### Dexter : Les Origines (Original Sin)
 - id : s-dexter-original-sin
@@ -1499,7 +1499,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 8
+- ordre : 10
 - plateformes : Canal+, Paramount+
 - statut : saison unique (série arrêtée)
 - nombre de saisons : 1
@@ -1518,13 +1518,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 28
+- ordre : 9
 - plateformes : Canal+ Séries (pas dans ta formule Canal+ Sport Premium)
 - statut : terminée
 - nombre de saisons : 8
 - épisodes : 86
 - durée épisode : 54
-- pourquoi : Note de reco : 7/10. Le grand polar de Canal+, terminé. Pour qui a aimé The Wire (18), The Shield (17) et Le Bureau des légendes (17). 8,5 sur IMDb. Longue : tu finis environ un tiers des séries de plus de 50 épisodes.
+- pourquoi : Note de reco : 8,5/10. Le grand polar de Canal+, terminé. Pour qui a aimé The Wire (18), The Shield (17) et Le Bureau des légendes (17). 8,5 sur IMDb. Longue : tu finis environ un tiers des séries de plus de 50 épisodes.
 
 ### Gomorra
 - id : s-gomorra
@@ -1533,7 +1533,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Crime
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 15
+- ordre : 19
 - plateformes : Canal+
 - statut : terminée
 - nombre de saisons : 5
@@ -1552,7 +1552,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame psychologique
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 30
+- ordre : 24
 - plateformes : Canal+
 - statut : 1 saison
 - nombre de saisons : 1
@@ -1562,7 +1562,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 81
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/empathie.html
-- pourquoi : Note de reco : 7/10. Pour qui a aimé Unbelievable (16) et Six Feet Under (17). 8,7 sur IMDb, épisodes courts.
+- pourquoi : Note de reco : 7,5/10. Pour qui a aimé Unbelievable (16) et Six Feet Under (17). 8,7 sur IMDb, épisodes courts.
 
 ### L'Effondrement
 - id : s-leffondrement
@@ -1571,7 +1571,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Anticipation
 - source : Ta liste d'envies
 - lot : 2026-12-12
-- ordre : 10
+- ordre : 17
 - plateformes : Canal+ (pas dans ta formule Canal+ Sport Premium)
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -1581,7 +1581,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 100
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/l-effondrement.html
-- pourquoi : Note de reco : 8/10. Dans ta liste d'envies. Pour qui a aimé Chernobyl (16). 8 épisodes de 20 minutes. 7,7 sur IMDb.
+- pourquoi : Note de reco : 7,5/10. Dans ta liste d'envies. Pour qui a aimé Chernobyl (16). 8 épisodes de 20 minutes. 7,7 sur IMDb.
 
 ### ZeroZeroZero
 - id : s-zerozerozero
@@ -1590,7 +1590,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Crime
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 36
+- ordre : 43
 - plateformes : Canal+
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -1600,7 +1600,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 28
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/zerozerozero.html
-- pourquoi : Note de reco : 6,5/10. Par un des réalisateurs de Gomorra. Pour qui a aimé The Wire (18), mais tu avais lâché Narcos (15). 8,1 sur IMDb.
+- pourquoi : Note de reco : 6/10. Par un des réalisateurs de Gomorra. Pour qui a aimé The Wire (18), mais tu avais lâché Narcos (15). 8,1 sur IMDb.
 
 ### Yellowjackets
 - id : s-yellowjackets
@@ -1609,7 +1609,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Mystère, thriller
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 37
+- ordre : 38
 - plateformes : Canal+ (3 saisons sur 4), Paramount+
 - statut : 4 saisons, dont 3 sur Canal+
 - nombre de saisons : 4
@@ -1619,7 +1619,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 101
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/yellowjackets.html
-- pourquoi : Note de reco : 6,5/10. Pour qui a aimé Lost (17). La 4e saison n'est que sur Paramount+. 7,7 sur IMDb.
+- pourquoi : Note de reco : 6,5/10. Pour qui a aimé Lost (17). La 4e saison n'est que sur Paramount+. 7,6 sur IMDb.
 
 ### Blue Lights
 - id : s-blue-lights
@@ -1628,7 +1628,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 32
+- ordre : 36
 - plateformes : Canal+ (2 saisons)
 - statut : en cours
 - nombre de saisons : 4
@@ -1638,7 +1638,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 10
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/blue-lights.html
-- pourquoi : Note de reco : 7/10. Pour qui a aimé Broadchurch (17) et The Wire (18). 8,2 sur IMDb.
+- pourquoi : Note de reco : 6,5/10. Pour qui a aimé Broadchurch (17) et The Wire (18). 8,2 sur IMDb.
 
 ### Babylon Berlin
 - id : s-babylon-berlin
@@ -1647,7 +1647,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar historique
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 43
+- ordre : 41
 - plateformes : Canal+ (4 saisons)
 - statut : 5 saisons, dont 4 sur Canal+
 - nombre de saisons : 5
@@ -1657,7 +1657,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 28
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/babylon-berlin.html
-- pourquoi : Note de reco : 6/10. Allemand, comme Dark (19), et le cinéma allemand a tes meilleures moyennes. Mais c'est une fresque d'époque, un genre que tu lâches souvent. 8,4 sur IMDb.
+- pourquoi : Note de reco : 6,5/10. Allemand, comme Dark (19), et le cinéma allemand a tes meilleures moyennes. Mais c'est une fresque d'époque, un genre que tu lâches souvent. 8,4 sur IMDb.
 
 ### This City Is Ours
 - id : s-this-city-is-ours
@@ -1666,7 +1666,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Crime organisé
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 52
+- ordre : 51
 - plateformes : Canal+
 - statut : en cours
 - nombre de saisons : 2
@@ -1676,7 +1676,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 4
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/this-city-is-ours.html
-- pourquoi : Note de reco : 5/10. Pour qui a aimé Sons of Anarchy (17). 7,8 sur IMDb. Mais c'est du crime organisé, et ce genre ne te tente pas.
+- pourquoi : Note de reco : 4/10. Pour qui a aimé Sons of Anarchy (17). 7,8 sur IMDb. Mais c'est du crime organisé, et ce genre ne te tente pas.
 
 ### The White Lotus
 - id : s-the-white-lotus
@@ -1685,7 +1685,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Satire, drame
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 51
+- ordre : 45
 - plateformes : Canal+, HBO Max
 - statut : anthologie en cours
 - nombre de saisons : 3
@@ -1695,7 +1695,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 189
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/the-white-lotus.html
-- pourquoi : Note de reco : 5,5/10. Chaque saison se regarde seule. Très primée, mais plus satire que thriller : tu avais lâché Big Little Lies (16). 8,0 sur IMDb.
+- pourquoi : Note de reco : 6/10. Chaque saison se regarde seule. Très primée, mais plus satire que thriller : tu avais lâché Big Little Lies (16). 8,0 sur IMDb.
 
 ### The Agency
 - id : s-the-agency
@@ -1704,7 +1704,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Espionnage
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 44
+- ordre : 47
 - plateformes : Canal+ (2 saisons)
 - statut : en cours
 - nombre de saisons : 2
@@ -1714,7 +1714,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 26
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/the-agency.html
-- pourquoi : Note de reco : 6/10. Remake américain du Bureau des légendes (17) : tu connais déjà l'original, d'où la note modérée. 7,5 sur IMDb.
+- pourquoi : Note de reco : 5,5/10. Remake américain du Bureau des légendes (17) : tu connais déjà l'original, d'où la note modérée. 7,6 sur IMDb.
 
 ### Validé
 - id : s-valide
@@ -1723,7 +1723,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame, musique
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 38
+- ordre : 46
 - plateformes : Canal+, Netflix (2 saisons)
 - statut : 3 saisons
 - nombre de saisons : 3
@@ -1733,7 +1733,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 129
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/valide.html
-- pourquoi : Note de reco : 6,5/10. Pour qui a aimé Orelsan : Montre jamais ça à personne (18). Épisodes courts. 7,1 sur IMDb.
+- pourquoi : Note de reco : 5,5/10. Pour qui a aimé Orelsan : Montre jamais ça à personne (18). Épisodes courts. 7,1 sur IMDb.
 
 ### Sa majesté des mouches
 - id : s-sa-majeste-des-mouches
@@ -1742,7 +1742,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 45
+- ordre : 54
 - plateformes : Canal+
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -1752,7 +1752,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 18
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/lord-of-the-flies.html
-- pourquoi : Note de reco : 6/10. 4 épisodes seulement. Si tu as aimé Dix petits nègres (16) en minisérie. 6,6 sur IMDb.
+- pourquoi : Note de reco : 3,5/10. 4 épisodes seulement. Si tu as aimé Dix petits nègres (16) en minisérie. 6,6 sur IMDb.
 
 ### B.R.I.
 - id : s-bri
@@ -1761,7 +1761,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 46
+- ordre : 48
 - plateformes : Canal+
 - statut : 2 saisons
 - nombre de saisons : 2
@@ -1771,7 +1771,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 42
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/bri.html
-- pourquoi : Note de reco : 6/10. Pour qui a aimé The Shield (17), mais en moins bien noté. 6,6 sur IMDb.
+- pourquoi : Note de reco : 5/10. Pour qui a aimé The Shield (17), mais en moins bien noté. 6,7 sur IMDb.
 
 ### Ceci n'est pas un crime
 - id : s-ceci-nest-pas-un-crime
@@ -1780,7 +1780,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 47
+- ordre : 44
 - plateformes : Canal+
 - statut : minisérie
 - nombre de saisons : 1
@@ -1795,7 +1795,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Comédie
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 53
+- ordre : 52
 - plateformes : Canal+
 - statut : 1 saison
 - nombre de saisons : 1
@@ -1805,7 +1805,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 77
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/desordres.html
-- pourquoi : Note de reco : 5/10. Si tu as aimé Bref. (16). 6,6 sur IMDb.
+- pourquoi : Note de reco : 4/10. Si tu as aimé Bref. (16). 6,6 sur IMDb.
 
 ### Prisoner
 - id : s-prisoner
@@ -1814,7 +1814,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller d'action
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 54
+- ordre : 55
 - plateformes : Canal+
 - statut : 1 saison
 - nombre de saisons : 1
@@ -1824,7 +1824,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 25
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/prisoner.html
-- pourquoi : Note de reco : 5/10. Pour qui a aimé Banshee (17), mais notes moyennes. 6,5 sur IMDb.
+- pourquoi : Note de reco : 3,5/10. Pour qui a aimé Banshee (17), mais notes moyennes. 6,5 sur IMDb.
 
 ### Plaine orientale
 - id : s-plaine-orientale
@@ -1843,7 +1843,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 22
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/plaine-orientale.html
-- pourquoi : Note de reco : 3,5/10. Polar corse de Canal+. Saison 1 seulement sur Canal+. 6,7 sur IMDb.
+- pourquoi : Note de reco : 2,5/10. Polar corse de Canal+. Saison 1 seulement sur Canal+. 6,7 sur IMDb.
 
 ### Possessions
 - id : s-possessions
@@ -1852,7 +1852,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 55
+- ordre : 56
 - plateformes : Canal+
 - statut : minisérie
 - nombre de saisons : 1
@@ -1862,7 +1862,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 16
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/possessions.html
-- pourquoi : Note de reco : 4,5/10. Minisérie courte, mais mal notée (5,8 sur IMDb). À garder en dernier recours.
+- pourquoi : Note de reco : 3,5/10. Minisérie courte, mais mal notée (5,8 sur IMDb). À garder en dernier recours.
 
 ### Dark
 - id : s-dark-revisionnage
@@ -1891,7 +1891,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Espionnage, science-fiction
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 7
+- ordre : 6
 - statut : terminée
 - nombre de saisons : 2
 - épisodes : 20
@@ -1900,7 +1900,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 68
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/counterpart.html
-- pourquoi : Note de reco : 8/10. Pour qui a aimé Fringe (18) et Le Bureau des Légendes (17).
+- pourquoi : Note de reco : 9/10. Pour qui a aimé Fringe (18) et Le Bureau des Légendes (17). 8,0 sur IMDb.
 
 ### Midnight Mass
 - id : s-midnight-mass
@@ -1909,7 +1909,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Horreur
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 27
+- ordre : 23
 - plateformes : Netflix
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -1919,7 +1919,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 190
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/midnight-mass.html
-- pourquoi : Note de reco : 7/10. Après Hill House (17) et Bly Manor (16).
+- pourquoi : Note de reco : 7,5/10. Après Hill House (17) et Bly Manor (16). 7,7 sur IMDb.
 
 ### Happy Valley
 - id : s-happy-valley
@@ -1928,7 +1928,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar britannique
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 3
+- ordre : 7
 - plateformes : TF1+, Arte (gratuit)
 - statut : terminée
 - nombre de saisons : 3
@@ -1938,7 +1938,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 71
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/happy-valley.html
-- pourquoi : Note de reco : 8,5/10. Pour qui a aimé Broadchurch (17).
+- pourquoi : Note de reco : 8,5/10. Pour qui a aimé Broadchurch (17). 8,5 sur IMDb.
 
 ### Mare of Easttown
 - id : s-mare-of-easttown
@@ -1947,7 +1947,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 9
+- ordre : 8
 - plateformes : HBO Max
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -1957,7 +1957,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 160
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/mare-of-easttown.html
-- pourquoi : Note de reco : 8/10. Pour qui a aimé The Killing (17) et Broadchurch.
+- pourquoi : Note de reco : 8,5/10. Pour qui a aimé The Killing (17) et Broadchurch. 8,4 sur IMDb.
 
 ### Slow Horses
 - id : s-slow-horses
@@ -1966,7 +1966,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Espionnage
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 29
+- ordre : 28
 - plateformes : Apple TV+
 - statut : en cours
 - nombre de saisons : 6
@@ -1976,7 +1976,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 77
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/slow-horses.html
-- pourquoi : Note de reco : 7/10. Pour l'amateur du Bureau des Légendes.
+- pourquoi : Note de reco : 7/10. Pour l'amateur du Bureau des Légendes. 8,4 sur IMDb.
 
 ### From
 - id : s-from
@@ -1985,7 +1985,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Horreur, mystère
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 35
+- ordre : 30
 - plateformes : Paramount+, Netflix (3 saisons)
 - statut : en cours
 - nombre de saisons : 4
@@ -1995,7 +1995,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 164
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/from.html
-- pourquoi : Note de reco : 6,5/10. Pour qui a aimé Lost (17).
+- pourquoi : Note de reco : 7/10. Pour qui a aimé Lost (17). 7,7 sur IMDb.
 
 ### Steins;Gate
 - id : s-steins-gate
@@ -2004,7 +2004,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Anime, science-fiction
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 4
+- ordre : 3
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 1
@@ -2014,7 +2014,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 180
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/steins-gate.html
-- pourquoi : Note de reco : 8,5/10. Pour qui a aimé Boku dake ga Inai Machi (17) et Dark.
+- pourquoi : Note de reco : 9/10. Pour qui a aimé Boku dake ga Inai Machi (17) et Dark. 8,8 sur IMDb.
 
 ### Les Revenants
 - id : s-les-revenants
@@ -2024,7 +2024,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Mystère, fantastique
 - source : Ta liste d'envies
 - lot : 2026-12-12
-- ordre : 6
+- ordre : 5
 - plateformes : Canal+ Séries (pas dans ta formule Canal+ Sport Premium)
 - statut : terminée
 - nombre de saisons : 2
@@ -2034,7 +2034,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 304
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/les-revenants.html
-- pourquoi : Note de reco : 8/10. Dans ta liste d'envies, terminée en 2 saisons. Pour qui a aimé The Leftovers (18) et Dark (19). 8,0 sur IMDb.
+- pourquoi : Note de reco : 9/10. Dans ta liste d'envies, terminée en 2 saisons. Pour qui a aimé The Leftovers (18) et Dark (19). 8,0 sur IMDb.
 
 ### The Devil's Hour
 - id : s-the-devils-hour
@@ -2053,7 +2053,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 39
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/the-devil-s-hour.html
-- pourquoi : Note de reco : 8/10. Dans ta liste d'envies. Le mélange mystère et enquête est ce qui te réussit le mieux. Terminée, saisons courtes (5 ou 6 épisodes). Pour qui a aimé Dark (19) et Broadchurch (17).
+- pourquoi : Note de reco : 8/10. Dans ta liste d'envies. Le mélange mystère et enquête est ce qui te réussit le mieux. Terminée, saisons courtes (5 ou 6 épisodes). Pour qui a aimé Dark (19) et Broadchurch (17). 7,6 sur IMDb.
 
 ### The Missing
 - id : s-the-missing
@@ -2062,13 +2062,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar, drame
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 16
+- ordre : 20
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 2
 - épisodes : 16
 - durée épisode : 58
-- pourquoi : Note de reco : 7,5/10. Dans ta liste d'envies. Chaque saison se regarde seule. Pour qui a aimé Broadchurch (17) et The Killing (17).
+- pourquoi : Note de reco : 7,5/10. Dans ta liste d'envies. Chaque saison se regarde seule. Pour qui a aimé Broadchurch (17) et The Killing (17). 8,1 sur IMDb.
 
 ### Outer Range
 - id : s-outer-range
@@ -2077,7 +2077,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Western, mystère, science-fiction
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 50
+- ordre : 49
 - plateformes : Prime Video
 - statut : arrêtée après 2 saisons
 - nombre de saisons : 2
@@ -2087,7 +2087,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 31
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/outer-range.html
-- pourquoi : Note de reco : 5,5/10. Pour qui a aimé Lost (17) et The Leftovers (18). Courte : 15 épisodes en tout.
+- pourquoi : Note de reco : 5/10. Pour qui a aimé Lost (17) et The Leftovers (18). Courte : 15 épisodes en tout. 7,1 sur IMDb.
 
 ### Hippocrate
 - id : s-hippocrate
@@ -2096,7 +2096,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame médical
 - source : Ta liste d'envies
 - lot : 2026-12-12
-- ordre : 31
+- ordre : 29
 - plateformes : Canal+ (vérifié dans ta formule)
 - nombre de saisons : 3
 - épisodes : 22
@@ -2134,7 +2134,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Enquête, comédie
 - source : Nouveau
 - lot : 2026-12-14
-- ordre : 17
+- ordre : 33
 - plateformes : Netflix
 - statut : arrêtée après 1 saison (enquête bouclée)
 - nombre de saisons : 1
@@ -2144,7 +2144,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 179
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/the-residence.html
-- pourquoi : Note de reco : 7,5/10. Une enquête drôle avec plein de suspects, pour l'amateur de Loups Garous (18). Mais À couteaux tirés t'avait laissé mitigé. L'enquête se boucle en une saison. 7,7 sur IMDb.
+- pourquoi : Note de reco : 6,5/10. Une enquête drôle avec plein de suspects, pour l'amateur de Loups Garous (18). Mais À couteaux tirés t'avait laissé mitigé. L'enquête se boucle en une saison. 7,7 sur IMDb.
 
 ### Adolescence
 - id : s-adolescence
@@ -2153,7 +2153,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame, policier
 - source : Nouveau
 - lot : 2026-12-14
-- ordre : 18
+- ordre : 21
 - plateformes : Netflix
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2172,7 +2172,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Science-fiction, aventure
 - source : Nouveau
 - lot : 2026-12-14
-- ordre : 39
+- ordre : 31
 - plateformes : Prime Video
 - statut : en cours (saison 3 annoncée)
 - nombre de saisons : 2
@@ -2182,7 +2182,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 360
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/fallout.html
-- pourquoi : Note de reco : 6,5/10. Sur ton Prime Video. De l'humour noir et de l'aventure, loin du polar. Pas encore finie. 8,3 sur IMDb.
+- pourquoi : Note de reco : 7/10. Sur ton Prime Video. De l'humour noir et de l'aventure, loin du polar. Pas encore finie. 8,3 sur IMDb.
 
 ### 1899
 - id : s-1899
@@ -2191,7 +2191,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Mystère, science-fiction
 - source : Ta liste d'envies
 - lot : 2026-12-14
-- ordre : 19
+- ordre : 34
 - plateformes : Netflix
 - statut : arrêtée après 1 saison
 - nombre de saisons : 1
@@ -2201,7 +2201,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 211
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/1899.html
-- pourquoi : Note de reco : 7,5/10. Par les créateurs de Dark (19). Dans ta liste d'envies. Une seule saison, arrêtée sans la suite prévue. 7,3 sur IMDb.
+- pourquoi : Note de reco : 6,5/10. Par les créateurs de Dark (19). Dans ta liste d'envies. Une seule saison, arrêtée sans la suite prévue. 7,3 sur IMDb.
 
 ### Bodies
 - id : s-bodies
@@ -2210,7 +2210,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Mystère, science-fiction, polar
 - source : Ta liste d'envies
 - lot : 2026-12-14
-- ordre : 12
+- ordre : 18
 - plateformes : Netflix
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2220,7 +2220,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 224
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/bodies.html
-- pourquoi : Note de reco : 8/10. Dans ta liste d'envies. Minisérie avec une fin écrite. Pour qui a aimé Dark (19) et Fringe (18). 7,3 sur IMDb.
+- pourquoi : Note de reco : 7,5/10. Dans ta liste d'envies. Minisérie avec une fin écrite. Pour qui a aimé Dark (19) et Fringe (18). 7,3 sur IMDb.
 
 ### La Chute de la maison Usher
 - id : s-usher
@@ -2229,7 +2229,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Horreur, drame
 - source : Nouveau
 - lot : 2026-12-14
-- ordre : 20
+- ordre : 14
 - plateformes : Netflix
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2239,7 +2239,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 201
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/the-fall-of-the-house-of-usher.html
-- pourquoi : Note de reco : 7,5/10. Par Mike Flanagan. Pour qui a aimé Hill House (17) et Bly Manor (16). 7,9 sur IMDb.
+- pourquoi : Note de reco : 8/10. Par Mike Flanagan. Pour qui a aimé Hill House (17) et Bly Manor (16). 7,9 sur IMDb.
 
 ### Double piège (Fool Me Once)
 - id : s-double-piege
@@ -2248,7 +2248,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller
 - source : Nouveau
 - lot : 2026-12-14
-- ordre : 56
+- ordre : 53
 - plateformes : Netflix
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2258,7 +2258,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 155
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/fool-me-once.html
-- pourquoi : Note de reco : 4,5/10. D'après Harlan Coben, comme Safe, que tu as finie mais notée 14. Facile à regarder à deux. 6,8 sur IMDb.
+- pourquoi : Note de reco : 4/10. D'après Harlan Coben, comme Safe, que tu as finie mais notée 14. Facile à regarder à deux. 6,8 sur IMDb.
 
 ### Invincible
 - id : s-invincible
@@ -2267,7 +2267,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Animation, super-héros
 - source : Ta liste d'envies
 - lot : 2026-12-14
-- ordre : 48
+- ordre : 42
 - plateformes : Prime Video
 - statut : en cours
 - nombre de saisons : 4
@@ -2277,7 +2277,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 185
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/invincible.html
-- pourquoi : Note de reco : 6/10. Sur ton Prime Video, dans ta liste d'envies. Plutôt pour toi seul. Rien à voir avec les super-héros façon CW que tu lâches. 8,7 sur IMDb.
+- pourquoi : Note de reco : 6,5/10. Sur ton Prime Video, dans ta liste d'envies. Plutôt pour toi seul. Rien à voir avec les super-héros façon CW que tu lâches. 8,7 sur IMDb.
 
 ### Fargo (fin de la saison 5, puis saison 4)
 - id : s-fargo
@@ -2305,7 +2305,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Comédie, drame
 - source : Ta liste d'envies
 - lot : 2026-12-19
-- ordre : 13
+- ordre : 12
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 2
@@ -2324,7 +2324,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller, espionnage
 - source : Nouveau
 - lot : 2026-12-19
-- ordre : 40
+- ordre : 39
 - plateformes : Prime Video
 - statut : en cours (saison 2 en diffusion)
 - nombre de saisons : 2
@@ -2343,7 +2343,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller, polar
 - source : Ta liste d'envies
 - lot : 2026-12-19
-- ordre : 21
+- ordre : 15
 - plateformes : HBO Max (ou option HBO Max sur Prime Video), achat Canal VOD
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2353,7 +2353,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 144
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/sharp-objects.html
-- pourquoi : Note de reco : 7,5/10. Dans ta liste d'envies. Minisérie terminée. D'après l'autrice de Gone Girl, que tu as aimé chez Fincher. Pour qui a aimé True Detective (17) et Les Apparences en film. 8,0 sur IMDb.
+- pourquoi : Note de reco : 8/10. Dans ta liste d'envies. Minisérie terminée. D'après l'autrice de Gone Girl, que tu as aimé chez Fincher. Pour qui a aimé True Detective (17) et Les Apparences en film. 8,0 sur IMDb.
 
 ### Watchmen
 - id : s-watchmen
@@ -2362,7 +2362,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Science-fiction, mystère
 - source : Ta liste d'envies
 - lot : 2026-12-19
-- ordre : 5
+- ordre : 4
 - plateformes : HBO Max (ou option HBO Max sur Prime Video), location Canal VOD
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2372,7 +2372,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 195
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/watchmen.html
-- pourquoi : Note de reco : 8,5/10. Dans ta liste d'envies. Minisérie terminée. Par le créateur de Lost (17) et The Leftovers (18). 8,2 sur IMDb.
+- pourquoi : Note de reco : 9/10. Dans ta liste d'envies. Minisérie terminée. Par le créateur de Lost (17) et The Leftovers (18). 8,1 sur IMDb.
 
 ### Daisy Jones & The Six
 - id : s-daisy-jones
@@ -2381,7 +2381,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame, musique
 - source : Nouveau
 - lot : 2026-12-19
-- ordre : 22
+- ordre : 26
 - plateformes : Prime Video
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2391,7 +2391,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 82
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/daisy-jones-and-the-six.html
-- pourquoi : Note de reco : 7,5/10. Minisérie terminée. D'après l'autrice des Sept Maris d'Evelyn Hugo, dans tes envies. Pour qui a aimé Whiplash et La La Land. 8,1 sur IMDb.
+- pourquoi : Note de reco : 7/10. Minisérie terminée. D'après l'autrice des Sept Maris d'Evelyn Hugo, dans tes envies. Pour qui a aimé Whiplash et La La Land. 8,1 sur IMDb.
 
 ### Goliath
 - id : s-goliath
@@ -2400,7 +2400,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame judiciaire, thriller
 - source : Nouveau
 - lot : 2026-12-19
-- ordre : 33
+- ordre : 37
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 4
@@ -2410,7 +2410,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 23
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/goliath.html
-- pourquoi : Note de reco : 7/10. Terminée, 4 saisons de 8 épisodes. Une affaire par saison, pas un procédural à rallonge comme Suits. Peu de votes sur Seriebox. 8,1 sur IMDb.
+- pourquoi : Note de reco : 6,5/10. Terminée, 4 saisons de 8 épisodes. Une affaire par saison, pas un procédural à rallonge comme Suits. Peu de votes sur Seriebox. 8,1 sur IMDb.
 
 ### Pagan Peak (Der Pass)
 - id : s-pagan-peak
@@ -2419,7 +2419,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-19
-- ordre : 23
+- ordre : 22
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 3
@@ -2438,7 +2438,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Science-fiction, uchronie
 - source : Ta liste Seriebox (abandonnée)
 - lot : 2026-12-19
-- ordre : 41
+- ordre : 40
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 4
@@ -2457,7 +2457,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller, espionnage
 - source : Ta liste d'envies
 - lot : 2026-12-19
-- ordre : 42
+- ordre : 32
 - plateformes : Netflix
 - statut : terminée
 - nombre de saisons : 4
@@ -2467,7 +2467,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 268
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/killing-eve.html
-- pourquoi : Note de reco : 6,5/10. Dans ta liste d'envies. Terminée. Sur le Netflix de ta chérie. 8,0 sur IMDb.
+- pourquoi : Note de reco : 7/10. Dans ta liste d'envies. Terminée. Sur le Netflix de ta chérie. 8,0 sur IMDb.
 
 ### Little Bird
 - id : s-little-bird
@@ -2476,13 +2476,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame
 - source : Conseillée par un proche
 - lot : 2026-12-22
-- ordre : 34
+- ordre : 25
 - plateformes : aucune offre en France pour l'instant (Arte, replay terminé)
 - statut : minisérie terminée
 - nombre de saisons : 1
 - épisodes : 6
 - durée épisode : 48
-- pourquoi : Note de reco : 7/10. Conseillée par un proche, qui en garde un fort souvenir. Minisérie courte et bouclée. 4,2/5 sur AlloCiné (245 notes). À guetter sur arte.tv. 8,2 sur IMDb.
+- pourquoi : Note de reco : 7,5/10. Conseillée par un proche, qui en garde un fort souvenir. Minisérie courte et bouclée. 4,2/5 sur AlloCiné (245 notes). À guetter sur arte.tv. 8,2 sur IMDb.
 
 ### Jour polaire
 - id : s-jour-polaire
@@ -2491,13 +2491,13 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar, thriller
 - source : Conseillée par un proche
 - lot : 2026-12-22
-- ordre : 24
+- ordre : 27
 - plateformes : Canal+ Séries (pas dans ta formule Canal+ Sport Premium)
 - statut : minisérie terminée
 - nombre de saisons : 1
 - épisodes : 8
 - durée épisode : 54
-- pourquoi : Note de reco : 7,5/10. Conseillée par un proche. Coproduction Canal+, une seule saison. Pour qui a aimé The Killing (17) et Broadchurch (17). 7,4 sur IMDb.
+- pourquoi : Note de reco : 7/10. Conseillée par un proche. Coproduction Canal+, une seule saison. Pour qui a aimé The Killing (17) et Broadchurch (17). 7,4 sur IMDb.
 
 ### Maison close
 - id : s-maison-close
@@ -2512,7 +2512,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - nombre de saisons : 2
 - épisodes : 16
 - durée épisode : 50
-- pourquoi : Note de reco : 3,5/10. Conseillée par un proche. Mais c'est une fresque d'époque, un genre que tu lâches souvent, et la série s'arrête après 2 saisons. 3,2/5 sur AlloCiné. 6,5 sur IMDb.
+- pourquoi : Note de reco : 2,5/10. Conseillée par un proche. Mais c'est une fresque d'époque, un genre que tu lâches souvent, et la série s'arrête après 2 saisons. 3,2/5 sur AlloCiné. 6,5 sur IMDb.
 
 ## Films
 

@@ -4,21 +4,23 @@ Les règles et leur justification sont dans criteres.md.
 
 Usage :
   python3 scripts/noter_series.py stats            ce que disent les notes et abandons (bibliotheque.json + familles.txt)
+  python3 scripts/noter_series.py test             qualité des prédictions sur les séries déjà notées
   python3 scripts/noter_series.py notes            note calculée pour chaque reco de data/notation_series.tsv
   python3 scripts/noter_series.py appliquer        écrit ces notes et l'ordre dans recommendations/recos.md
 """
 import json
-import math
 import re
 import sys
 
+import numpy as np
+
 from recos_md import MD, parse
 
-# Point de départ par famille, d'après les notes et abandons (sortie de « stats »).
-BASE = {"myst": 8, "tcdoc": 8, "crime": 7.5, "enq": 7, "sf": 6.5, "drame": 6.5, "espion": 6.5, "jur": 6.5, "med": 6.5,
-        "doc": 6.5, "teen": 6, "thriller": 6, "com": 6, "horreur": 6, "anim": 6, "proc": 5.5, "super": 5, "costume": 5, "fantasy": 5}
+# Points sur 10, pour ce que les notes ne permettent pas de tester (voir criteres.md).
 AJUST = {"court": .5, "long": -1, "encours": -.5, "coupee_offre": -.5, "sansfin": -1, "createur+": 1, "createur-": -1,
-         "reel": -1, "mafia": -2, "proche": .5}
+         "mafia": -2, "proche": .5}
+RIDGE = 3  # freine l'effet des familles qui ont peu de séries
+PLAFOND = 9
 
 
 def familles(path="data/seriebox/familles.txt"):
@@ -50,36 +52,67 @@ def stats():
         ligne(f, [s for s in vues if f in fam[s["t"]]])
 
 
-def public(r):
-    """Effet de l'accueil public, et plafond éventuel."""
-    m = re.search(r"(\d,\d) sur IMDb", r.get("why") or "")
-    imdb = float(m.group(1).replace(",", ".")) if m else None
-    avg, votes = r.get("avg"), r.get("votes") or 0
-    if imdb and imdb < 7:
-        return (-1 if not avg or avg >= 14 else -2), 6
-    if avg and votes >= 30 and avg < 15:
-        return -.5, 9
-    plafond = 7.5 if votes < 30 else 9
-    if (avg and votes >= 50 and avg >= 16.5) or (imdb and imdb >= 8.5):
-        return 1, plafond
-    if (avg and votes >= 30 and avg >= 16) or (imdb and imdb >= 8):
-        return .5, plafond
-    return 0, plafond
+def imdb():
+    lignes = (l.rstrip("\n").split("\t") for l in open("data/seriebox/imdb_notes.tsv", encoding="utf-8") if not l.startswith("#"))
+    return {i: float(n) for i, n, _ in lignes}
+
+
+def modele():
+    """Note /20 attendue = moyenne + effet de la note IMDb + effet des familles, ajusté sur toutes les séries notées."""
+    fam, im = familles(), imdb()
+    vues = [s for s in json.load(open("data/bibliotheque.json"))["series"]
+            if s["vus"] > 0 and "note" in s and s.get("imdb") in im and "web" not in fam.get(s["t"], ["web"])]
+    tout = [f for s in vues for f in fam[s["t"]]]
+    noms = sorted(f for f in set(tout) if tout.count(f) >= 6)
+    # la note IMDb compte par demi-point, pour que RIDGE pèse peu sur elle
+    x = np.array([[2 * im[s["imdb"]]] + [f in fam[s["t"]] for f in noms] for s in vues], float)
+    y = np.array([s["note"] for s in vues], float)
+    return noms, x, y
+
+
+def ajuster(x, y):
+    mx, my = x.mean(0), y.mean()
+    a = x - mx
+    w = np.linalg.solve(a.T @ a + RIDGE * np.eye(a.shape[1]), a.T @ (y - my))
+    return lambda v: my + (v - mx) @ w, w
+
+
+def test():
+    """Devine chaque note sans la regarder (validation croisée) et compare."""
+    noms, x, y = modele()
+    p = np.array([ajuster(np.delete(x, i, 0), np.delete(y, i))[0](x[i]) for i in range(len(y))])
+    print(f"{len(y)} séries, corrélation {np.corrcoef(p, y)[0, 1]:.2f}, "
+          f"erreur moyenne {abs(p - y).mean():.2f} point sur 20 ({abs(y - y.mean()).mean():.2f} en donnant toujours la moyenne)")
+    for k, lot in enumerate(np.array_split(np.argsort(-p), 4), 1):
+        print(f"quart {k} : 17 et plus {(y[lot] >= 17).mean():4.0%}, 14 et moins {(y[lot] <= 14).mean():4.0%}")
+    w = ajuster(x, y)[1]
+    print("effet sur 20 :", ", ".join(f"{n} {v:+.1f}" for n, v in sorted(zip(["IMDb (+0,5)"] + noms, w), key=lambda t: -t[1])))
 
 
 def notes():
     recos = {r["id"]: r for r in parse(MD)}
+    im = imdb()
+    noms, x, y = modele()
+    predire = ajuster(x, y)[0]
     out = {}
     for l in open("data/notation_series.tsv", encoding="utf-8"):
         if l.startswith("#") or not l.strip():
             continue
-        rid, fams, adj = l.rstrip("\n").split("\t")
-        r = recos[rid]
+        rid, fams, tt, adj = l.rstrip("\n").split("\t")
         fams = fams.split(",")
-        p, plafond = public(r)
-        n = sum(BASE[f] for f in fams) / len(fams) + sum(AJUST[a] for a in adj.split()) + p
-        out[rid] = math.floor(min(n, plafond) * 2) / 2
+        note_imdb = im.get(tt) or note_dans_texte(recos[rid])
+        attendue = predire(np.array([2 * note_imdb] + [f in fams for f in noms], float))
+        # 14/20 est « moyen pour moi » : 5/10. 16,5/20 : 9/10.
+        n = 5 + 1.6 * (attendue - 14) + sum(AJUST[a] for a in adj.split())
+        out[rid] = round(max(1, min(n, PLAFOND)) * 2) / 2
     return recos, out
+
+
+def note_dans_texte(r):
+    m = re.search(r"(\d,\d) sur IMDb", r.get("why") or "")
+    if not m:
+        raise SystemExit("Pas de note IMDb pour " + r["id"])
+    return float(m.group(1).replace(",", "."))
 
 
 def fr(n):
@@ -95,6 +128,8 @@ def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "stats":
         return stats()
+    if cmd == "test":
+        return test()
     if cmd not in ("notes", "appliquer"):
         return print(__doc__)
     recos, out = notes()
