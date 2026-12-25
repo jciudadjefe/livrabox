@@ -1,4 +1,24 @@
 {
+ "c-avengers-doomsday": {
+  "kind": "film",
+  "title": "Avengers: Doomsday",
+  "status": "pas_interesse"
+ },
+ "c-dune-troisieme-partie": {
+  "kind": "film",
+  "title": "Dune : Troisième partie",
+  "status": "pas_interesse"
+ },
+ "c-jupiter": {
+  "kind": "film",
+  "title": "Jupiter",
+  "status": "vu"
+ },
+ "c-karma": {
+  "kind": "film",
+  "title": "Karma",
+  "status": "vu"
+ },
  "f-eeaao": {
   "kind": "film",
   "title": "Everything Everywhere All at Once",
