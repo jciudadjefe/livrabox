@@ -73,13 +73,25 @@ DECOUVERTES = {
     "Fracture": ("UCHiOLb3zU6m3dCavx-0Zgyw", "espionnage, témoignages"),
     "Le Réseau": ("UC3s2TAc90Gyy3-ICd8EPiYw", "espionnage, récits"),
     "Les Coulisses soviétiques": ("UCGn2AjaxI1Psq37OtiuQidw", "espionnage, récits"),
-    "Immersion": ("UC-0wSz-p4M32k0zH4llzp8A", "reportage immersif"),
     "Guibar": ("UC3XwDBO3dzyuPlTvRB-cGVg", "reportage immersif"),
     "Tibi Jones": ("UCSDx1E2Z9eDv0pEgW4_yubA", "reportage immersif"),
     "Léonard": ("UCWfxFVx8PSo6PejtcOR_69g", "reportage immersif"),
     # 18/12/2026 : Le Règlement (regardée 12 fois depuis octobre) et Scilabus (30 vidéos vues avant) passent dans CHAINES.
     "Conkerax": ("UCnyXbcCPqBOf_qXjyNF7dlg", "jeu vidéo, documentaires"),
     "Le Sous-Texte": ("UCAQbSQt1oEoEvC3508HgqIw", "cinéma et séries, analyses"),
+    # 25/12/2026 : Jérémy veut des youtubeurs plus variés. Immersion (reportages télé) retirée, chaînes trouvées par recherche.
+    "Hors Norme": ("UCssceXd5H390j573Eys-OIg", "histoires vraies"),
+    "Victor B.": ("UCKpRJZK14ZH7ffHtXMwPcTg", "cinéma, analyses"),
+    "PADAWAMHD": ("UCi0sGhbsYQSQTyfKmyoeqYg", "séries, analyses"),
+    "Hardisk": ("UCA6rJQnIFgQOcjO-xtNV7lg", "histoires vraies"),
+    "Nico Mathieux": ("UCW0c8H6A5860RyfkXwxBpnQ", "aventure"),
+    "Max Dionne.": ("UCtysFd3LiVG-iRSV-DvRFMQ", "mystères"),
+    "AVRE": ("UC4M0_pdWJeWRrHigdXOJ0AQ", "cinéma, histoire"),
+    "Turbo": ("UC-cg9O1ye0isKYIbeHvPhog", "sport auto"),
+    "Dossiers du JV": ("UCYfOtwRdGWpWNz4bTbi26BA", "jeu vidéo, documentaires"),
+    "BATZAIR": ("UCCU2Tvanl8gLaJ7pYDuIYkg", "humour, tests"),
+    "L'Œil du Paddock": ("UCoUAvoveOaQkrrHRnZVppmA", "sport auto"),
+    "Urbexploreur": ("UCD4mPfLOVQYWshf9EPwycGw", "exploration"),
 }
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
 

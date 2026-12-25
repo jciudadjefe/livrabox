@@ -4,6 +4,11 @@
   "title": "Avengers: Doomsday",
   "status": "pas_interesse"
  },
+ "c-changer-l-eau-des-fleurs": {
+  "kind": "film",
+  "title": "Changer l'eau des fleurs",
+  "status": "vu"
+ },
  "c-dune-troisieme-partie": {
   "kind": "film",
   "title": "Dune : Troisième partie",
@@ -12,12 +17,14 @@
  "c-jupiter": {
   "kind": "film",
   "title": "Jupiter",
-  "status": "vu"
+  "status": "vu",
+  "note": 13
  },
  "c-karma": {
   "kind": "film",
   "title": "Karma",
-  "status": "vu"
+  "status": "vu",
+  "note": 15
  },
  "f-eeaao": {
   "kind": "film",
@@ -131,6 +138,17 @@
   "kind": "serie",
   "title": "The Devil's Hour",
   "status": "en_cours"
+ },
+ "web-film-changer-l-eau-des-fleurs": {
+  "kind": "film",
+  "title": "Changer l'eau des fleurs",
+  "status": "fini"
+ },
+ "web-film-le-chant-du-loup": {
+  "kind": "film",
+  "title": "Le Chant du loup",
+  "status": "fini",
+  "note": 16.5
  },
  "web-film-sirat": {
   "kind": "film",
