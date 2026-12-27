@@ -92,6 +92,15 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 
 **Recos YouTube** : je ne veux pas qu'on me propose les vidéos de mes abonnements, je les vois déjà. Je veux des vidéos de chaînes que je ne suis pas, choisies d'après mes goûts. Pas plus d'environ 25 vidéos à voir en même temps (12/12/2026) : mieux vaut remplacer les moins pertinentes par de meilleures que d'en ajouter.
 
+### Podcasts (27/12/2026)
+
+- **Abonnements** : ADN d'Athlète, Campus Talk, Dans la Tête d'un Coureur, Dans la Tête d'un Cycliste, Endorphine (Running Addict), Extraterrien (Barthélémy Fendt), F1 Beyond the Grid, Runwise Podcast.
+- **J'aime** : les débats entre plusieurs personnes, à condition qu'on s'y retrouve. Un podcast de trail à 8 voix environ (titre oublié), c'était le foutoir.
+- **Lassé** : RMC Running, que j'aimais bien, mais trop répétitif à force.
+- **Je n'aime pas** : SafePace.
+- **Proposés par Claude, pas encore testés** : Le Paddock RMC, Des Meurtres et du Vin, Course Epique, On Your Marks.
+- J'ai presque rattrapé tous mes épisodes en retard : je cherche de nouveaux podcasts.
+
 ## Ce que je n'aime pas
 
 - **Les livres avec trop de personnages** : j'ai mis 16 au *Sang des innocents* (S. A. Cosby, fini fin novembre 2026, book club « USA »). Je l'ai bien aimé, mais il y avait beaucoup trop de personnages secondaires nommés (le fleuriste, la voisine, le boucher…) et j'étais perdu sur qui était qui, au point d'avoir oublié le dénouement deux semaines après. Éviter les romans chorals ou à très grande distribution.
