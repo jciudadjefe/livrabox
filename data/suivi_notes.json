@@ -7,7 +7,8 @@
  "c-changer-l-eau-des-fleurs": {
   "kind": "film",
   "title": "Changer l'eau des fleurs",
-  "status": "vu"
+  "status": "vu",
+  "note": 13
  },
  "c-dune-troisieme-partie": {
   "kind": "film",
@@ -142,7 +143,8 @@
  "web-film-changer-l-eau-des-fleurs": {
   "kind": "film",
   "title": "Changer l'eau des fleurs",
-  "status": "fini"
+  "status": "fini",
+  "note": 13
  },
  "web-film-le-chant-du-loup": {
   "kind": "film",
@@ -154,5 +156,11 @@
   "kind": "film",
   "title": "Sirât",
   "status": "fini"
+ },
+ "web-film-sur-la-route-de-madison": {
+  "kind": "film",
+  "title": "Sur la route de Madison",
+  "status": "fini",
+  "note": 16
  }
 }

@@ -162,6 +162,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *On était des loups* (Sandrine Collette) : en cours de lecture (Suivi Médias, 22/12/2026).
 - *Jurassic Park* (Crichton) : pas envie du livre, le film m'a beaucoup ennuyé (22/12/2026). Les dinosaures, ce n'est pas mon délire. Je préfère lire un livre qui a donné un film, plutôt qu'un livre tiré d'un film.
 - *Incendies* (Villeneuve) : envie de le voir (Suivi Médias, décembre 2026).
+- *Sur la route de Madison* (Clint Eastwood, 1995) : vu le 26/12/2026, **16**. Assez émouvant, « c'était cool » : les films d'émotion sobres me réussissent.
 - *The Devil's Hour* (Prime Video) : commencée, 1 épisode vu, « très cool » (25/12/2026). *The Missing* me tentait aussi.
 - *Steins;Gate* : peut-être un jour, mais pas envie d'un animé en ce moment (22/12/2026). Mise de côté jusqu'au 22/03/2027.
 - *Atomka* (Thilliez) : je veux l'acheter, mais j'attends une promo Kindle. *Vertige* : déjà acheté (22/12/2026).
@@ -170,7 +171,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Outreau, un cauchemar français* (Netflix, true crime) : en cours avec ma chérie, 2 épisodes vus sur 4 (12/12/2026).
 - *Le Chant du loup* (2019, François Civil) : vu avec ma chérie le 24/12/2026, **16-17** (16,5 retenu). Adoré : très prenant, très angoissant. L'émission *Legend* avec une « oreille d'or » de la Marine m'avait donné envie.
 - *Sirât* (Oliver Laxe, 2025, Canal+) : vu le 19/12/2026, pas encore noté. « Pas détestable, surprenant. » Je l'avais noté 3,5/10 en reco à cause de mes rejets du cinéma d'auteur provocant (Only God Forgives, The Substance) : c'était trop sévère, un film d'auteur sensoriel peut me surprendre.
-- *Changer l'eau des fleurs* (Jeunet, 2026) : vu au cinéma en décembre 2026, pas de note. Sympa, mais trop : rebondissement sur rebondissement, l'impression d'être dans un film américain. En livre, ça aurait peut-être mieux marché. Ma chérie emprunte aussi des livres et des DVD à la bibliothèque.
+- *Changer l'eau des fleurs* (Jeunet, 2026) : vu au cinéma en décembre 2026, **13** (27/12/2026). Sympa, mais trop : rebondissement sur rebondissement, l'impression d'être dans un film américain. En livre, ça aurait peut-être mieux marché. Ma chérie emprunte aussi des livres et des DVD à la bibliothèque. Je cherche un lecteur DVD pour ma télé Samsung (27/12/2026).
 - **Au ciné** : je vais au CGR Niort et au Moulin du Roc ; je veux l'affiche notée pour moi, filtrable par jour, heure et VF/VOSTFR (19/12/2026). Dans Suivi Médias, je ne veux pas de compteur à côté des onglets, et le menu ne doit pas bouger quand je change d'onglet.
 - **Films au ciné cochés** (19/12/2026) : *Karma* vu (15). *Jupiter* : 13 de mémoire (à vérifier sur Seriebox), bien mais un peu déçu, il n'y a pas de fin. *Dune : Troisième partie*, non : le premier était trop politique et trop long. *Avengers: Doomsday* : pas intéressé (raison à demander).
 - *Loups Garous* saison 3 (Canal+) : finie (Suivi Médias, décembre 2026). J'ai « giga envie » de la binge-watcher (saisons 1 et 2 notées 18).
