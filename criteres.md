@@ -93,3 +93,4 @@ Tirés de 82 livres notés (22/12/2026) : *Harry Potter*, *Lastman* et *Ramirez*
 Les notes sur 10 suivent la même échelle que les séries : 14/20 donne 5, chaque point en plus ajoute 1,6, plafond à 9.
 - **Films français** : −0,5 (`francais`), « pas trop » son truc (dit le 01/01/2027). Ses notes vont dans ce sens, mais de peu : 14,3 de moyenne sur 130 films français, contre 14,6 pour les autres. Rien pour les séries françaises, qui lui réussissent.
 - **Notes revues de mémoire** : `data/notes_corrigees.tsv`, appliquées par `scripts/bibliotheque.py` sans toucher aux exports.
+- **À dire dans le `pourquoi`, sans spoil** (01/01/2027) : une fin réputée délirante ou incompréhensible (*Donnie Darko* 11, *2001* 11), et pour une série, des saisons suivantes réputées moins bonnes (*Severance*, *Ozark* lâchées faute de nouveauté). Pas de points en plus ou en moins pour l'instant.
