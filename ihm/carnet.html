@@ -529,8 +529,12 @@ function trackerBlock(r){
 
 function gsite(site, q){ return "https://www.google.com/search?q=" + encodeURIComponent("site:" + site + " " + q); }
 // Catalogue DVD des médiathèques Niort Agglo. Le site refuse les connexions hors de France : Jérémy vérifie lui-même et coche (champ dvd : oui|non).
-const DVD_SEARCH = "https://mediatheques.niortagglo.fr/recherche---catalogue?f%5B0%5D=support%3A648113&mt="; // adresse de recherche du catalogue, le titre s'ajoute à la fin
-function dvdUrl(r){ const q = r.title.replace(/\s*\(.*?\)/g, "").trim(); return DVD_SEARCH ? DVD_SEARCH + encodeURIComponent(q) : gsite("mediatheques.niortagglo.fr", q); }
+const DVD_SEARCH = "https://mediatheques.niortagglo.fr/recherche---catalogue?"; // filtres du catalogue : support 648113 = DVD, catégorie selon le type de fiche
+const DVD_CAT = {serie:"Série DVD", film:null};
+function dvdUrl(r){
+  const f = [DVD_CAT[r.kind] ? "categorie:" + DVD_CAT[r.kind] : null, "support:648113"].filter(Boolean);
+  return DVD_SEARCH + f.map((x, i) => "f%5B" + i + "%5D=" + encodeURIComponent(x)).join("&") + "&mt=" + encodeURIComponent(r.title.replace(/\s*\(.*?\)/g, "").trim());
+}
 function dvdToCheck(r){ return r.kind !== "livre" && !r.dvd && !onMySubs(r); }
 function dvdLine(r){
   if (r.kind === "livre" || DONE_RECO.has(r.status) || (!r.dvd && onMySubs(r))) return null;
