@@ -1,0 +1,559 @@
+[
+ {
+  "title": "Dune : Troisième partie",
+  "by": "Denis Villeneuve",
+  "sortie": "2026-12-16",
+  "runtime": 151,
+  "genre": "Science-fiction, Aventure",
+  "presse": 4.0,
+  "spect": 4.1,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324508.html",
+  "reco": 3.5,
+  "why": [
+   "Tu as dit non : le premier était trop politique et trop long.",
+   "Très bien noté malgré tout (4,0 presse, 4,1 spectateurs)."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Hunger Games : Lever de soleil sur la moisson",
+  "by": "Francis Lawrence",
+  "sortie": "2026-11-18",
+  "runtime": 150,
+  "genre": "Science-fiction, Action",
+  "presse": 3.0,
+  "spect": 3.8,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004528.html",
+  "reco": 7,
+  "why": [
+   "Tu as noté la saga 17, 16, 16 et 16.",
+   "Même réalisateur que trois des films que tu as aimés.",
+   "Les spectateurs l'aiment bien plus que la presse."
+  ],
+  "jeunesse": false,
+  "aliases": [
+   "Hunger Games : Lever de soleil sur la moisson"
+  ]
+ },
+ {
+  "title": "Changer l'eau des fleurs",
+  "by": "Jean-Pierre Jeunet",
+  "sortie": "2026-12-09",
+  "runtime": 138,
+  "genre": "Drame",
+  "presse": 3.3,
+  "spect": 4.1,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html",
+  "reco": 5.5,
+  "why": [
+   "Tu l'as vu : 13. Trop de rebondissements à ton goût.",
+   "4,1/5 chez les spectateurs AlloCiné."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Avengers: Doomsday",
+  "by": "Anthony et Joe Russo",
+  "sortie": "2026-12-16",
+  "runtime": 151,
+  "genre": "Super-héros, Action",
+  "presse": 2.4,
+  "spect": 2.9,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=269068.html",
+  "reco": 6.5,
+  "why": [
+   "Les Russo ont signé Infinity War (18) et Endgame (16).",
+   "Presse très mitigée, spectateurs moyens.",
+   "Dispo en 3D et en salle ICE."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "La Bola Negra",
+  "by": "Javier Ambrossi, Javier Calvo",
+  "sortie": "2026-12-16",
+  "runtime": 160,
+  "genre": "Drame",
+  "presse": 3.8,
+  "spect": 4.3,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024810.html",
+  "reco": 6.5,
+  "why": [
+   "Très bien noté : 3,8 presse et 4,3 spectateurs sur AlloCiné.",
+   "Long (2 h 40) et en VO.",
+   "Au Moulin du Roc."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Wildwood : La Prophétie de la forêt",
+  "by": "Travis Knight",
+  "sortie": "2026-12-09",
+  "runtime": 131,
+  "genre": "Animation, Aventure",
+  "presse": 4.2,
+  "spect": 4.4,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=296439.html",
+  "reco": 6,
+  "why": [
+   "Studio Laika (Coraline, Kubo) : animation image par image très soignée.",
+   "Excellentes notes presse et spectateurs (4,2 et 4,4/5).",
+   "Tout public, pas réservé aux enfants."
+  ],
+  "jeunesse": false,
+  "aliases": [
+   "Wildwood la prophétie de la forêt"
+  ]
+ },
+ {
+  "title": "Jupiter",
+  "by": "Alexandre Smia",
+  "sortie": "2026-11-18",
+  "runtime": 87,
+  "genre": "Drame, Thriller",
+  "presse": 3.4,
+  "spect": 3.7,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022995.html",
+  "reco": 6,
+  "why": [
+   "Tu l'as vu : 13 de mémoire, un peu déçu.",
+   "Notes correctes (3,4 et 3,7/5)."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Astérix - Le Royaume de Nubie",
+  "by": "Alexandre Heboyan",
+  "sortie": "2026-12-02",
+  "runtime": 90,
+  "genre": "Animation, Comédie",
+  "presse": 3.2,
+  "spect": 3.7,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=313265.html",
+  "reco": 5,
+  "why": [
+   "Tu as noté Mission Cléopâtre et Astérix contre César 15, Astérix aux JO 10.",
+   "Version animée, bien reçue (3,7/5 spectateurs)."
+  ],
+  "jeunesse": false,
+  "aliases": [
+   "Astérix - Le Royaume de Nubie"
+  ]
+ },
+ {
+  "title": "Une famille de Singapour",
+  "by": "Anthony Chen",
+  "sortie": "2026-12-23",
+  "runtime": 157,
+  "genre": "Comédie dramatique",
+  "presse": 3.6,
+  "spect": 3.3,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=294374.html",
+  "reco": 5,
+  "why": [
+   "Drame asiatique de 2 h 37, en VO.",
+   "Tu apprécies le cinéma asiatique (Parasite 17).",
+   "Notes correctes, sans plus (3,6 et 3,3/5)."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Carmen, l'oiseau rebelle",
+  "by": "Sébastien Laudenbach",
+  "sortie": "2026-12-16",
+  "runtime": 90,
+  "genre": "Animation, Drame",
+  "presse": 3.9,
+  "spect": 3.8,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=319971.html",
+  "reco": 4.5,
+  "why": [
+   "Animation d'auteur, plutôt pour adultes.",
+   "Au Moulin du Roc, en VF."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Billie, à la croisée des mondes",
+  "by": "Fawn Veerasunthorn, Jason Hand",
+  "sortie": "2026-11-25",
+  "runtime": 99,
+  "genre": "Animation, Aventure",
+  "presse": 3.1,
+  "spect": 3.6,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=312529.html",
+  "reco": 4,
+  "why": [
+   "Animation familiale, correcte (3,6/5)."
+  ],
+  "jeunesse": true,
+  "aliases": [
+   "Billie à la croisée des mondes"
+  ]
+ },
+ {
+  "title": "Claude",
+  "by": "Clément Michel",
+  "sortie": "2026-12-02",
+  "runtime": 91,
+  "genre": "Comédie",
+  "presse": 3.0,
+  "spect": 3.0,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038378.html",
+  "reco": 3.5,
+  "why": [
+   "Comédie française moyenne (3/5 partout).",
+   "Pas ton genre de prédilection."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Le Noël d'Ernest et Célestine",
+  "by": "Aurélie Raphaël",
+  "sortie": "2026-11-25",
+  "runtime": 71,
+  "genre": "Animation",
+  "presse": 3.4,
+  "spect": 3.0,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041096.html",
+  "reco": 2,
+  "why": [
+   "Film jeunesse."
+  ],
+  "jeunesse": true,
+  "aliases": []
+ },
+ {
+  "title": "Léo, le chant des océans",
+  "by": "Reza Memari",
+  "sortie": "2026-12-16",
+  "runtime": 91,
+  "genre": "Animation, Famille",
+  "presse": 2.5,
+  "spect": 2.8,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=275256.html",
+  "reco": 2,
+  "why": [
+   "Film jeunesse, notes faibles."
+  ],
+  "jeunesse": true,
+  "aliases": []
+ },
+ {
+  "title": "Le Chat chapeauté",
+  "by": "Erica Rivinoja, Alessandro Carloni",
+  "sortie": "2026-12-09",
+  "runtime": 107,
+  "genre": "Animation, Famille",
+  "presse": 3.3,
+  "spect": 3.1,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=204864.html",
+  "reco": 2,
+  "why": [
+   "Film jeunesse."
+  ],
+  "jeunesse": true,
+  "aliases": []
+ },
+ {
+  "title": "Angry Birds - La grande envolée",
+  "by": "John Rice",
+  "sortie": "2026-12-23",
+  "runtime": 96,
+  "genre": "Animation, Famille",
+  "presse": 2.7,
+  "spect": 3.1,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004507.html",
+  "reco": 2,
+  "why": [
+   "Film jeunesse."
+  ],
+  "jeunesse": true,
+  "aliases": [
+   "Angry Birds 3 - la grande envolée"
+  ]
+ },
+ {
+  "title": "La Petite fanfare de Noël",
+  "by": "Meike Fehre",
+  "sortie": "2025-11-26",
+  "runtime": 40,
+  "genre": "Animation",
+  "presse": 3.3,
+  "spect": 2.7,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022216.html",
+  "reco": 1,
+  "why": [
+   "Programme pour les tout-petits (40 min)."
+  ],
+  "jeunesse": true,
+  "aliases": []
+ },
+ {
+  "title": "Petite Casbah",
+  "by": "Antoine Colomb",
+  "sortie": "2026-10-14",
+  "runtime": 84,
+  "genre": "Animation",
+  "presse": 3.5,
+  "spect": 3.5,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047512.html",
+  "reco": 2.5,
+  "why": [
+   "Animation tout public."
+  ],
+  "jeunesse": true,
+  "aliases": []
+ },
+ {
+  "title": "I Play Rocky",
+  "by": "Peter Farrelly",
+  "sortie": "2026-12-23",
+  "runtime": 128,
+  "genre": "Biopic",
+  "presse": 3.8,
+  "spect": 4.3,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000002678.html",
+  "reco": 7.5,
+  "why": [
+   "Du réalisateur de Green Book, que tu as noté 17.",
+   "Très bien noté par les spectateurs (4,3/5).",
+   "Les biographies te réussissent un peu mieux que la moyenne."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Jumanji : Bienvenue dans notre monde",
+  "by": "Jake Kasdan",
+  "sortie": "2026-12-23",
+  "runtime": 121,
+  "genre": "Action, Aventure, Comédie",
+  "presse": 3.0,
+  "spect": 2.9,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=274111.html",
+  "reco": 4.5,
+  "why": [
+   "Tu as mis 16 au Jumanji de 1995.",
+   "Spectateurs peu emballés (2,9/5).",
+   "Les comédies d'action sont loin de tes favoris."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Les Cœurs affamés",
+  "by": "Nanni Moretti",
+  "sortie": "2026-12-30",
+  "runtime": 103,
+  "genre": "Comédie romantique",
+  "presse": null,
+  "spect": null,
+  "allocine": null,
+  "reco": 4.5,
+  "why": [
+   "Comédie romantique italienne, en VO.",
+   "Notes AlloCiné non relevées cette semaine."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Les Amants du pont-neuf",
+  "by": "Leos Carax",
+  "sortie": "1991",
+  "runtime": 125,
+  "genre": "Drame, Romance",
+  "presse": null,
+  "spect": null,
+  "allocine": null,
+  "reco": 4.5,
+  "why": [
+   "Reprise d'un classique de Leos Carax, une seule séance.",
+   "Cinéma d'auteur, loin de tes thrillers."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Mauvais sang",
+  "by": "Leos Carax",
+  "sortie": "1986",
+  "runtime": 116,
+  "genre": "Drame, Romance",
+  "presse": null,
+  "spect": null,
+  "allocine": null,
+  "reco": 4.5,
+  "why": [
+   "Reprise d'un classique de Leos Carax, une seule séance.",
+   "Cinéma d'auteur, loin de tes thrillers."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Boy meets girl",
+  "by": "Leos Carax",
+  "sortie": "1984",
+  "runtime": 100,
+  "genre": "Drame, Romance",
+  "presse": null,
+  "spect": null,
+  "allocine": null,
+  "reco": 4.5,
+  "why": [
+   "Reprise d'un classique de Leos Carax, une seule séance.",
+   "Cinéma d'auteur, loin de tes thrillers."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "L'Homme qui s'envola",
+  "by": "Olivier Ducray",
+  "sortie": "2026-12-30",
+  "runtime": 97,
+  "genre": "Thriller",
+  "presse": 3.3,
+  "spect": 3.4,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036227.html",
+  "reco": 6,
+  "why": [
+   "Thriller français court (1 h 37), avec Yvan Attal et Charlotte Gainsbourg.",
+   "Notes correctes, sans plus (3,3 et 3,4/5).",
+   "Le thriller est ton genre fort."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Un Monde entre nous",
+  "by": "Kohei Kadowaki",
+  "sortie": "2026-12-30",
+  "runtime": 117,
+  "genre": "Animation",
+  "presse": 3.6,
+  "spect": 3.4,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036365.html",
+  "reco": 4.5,
+  "why": [
+   "Animation japonaise, en VO ou en VF.",
+   "L'animé ne te tente pas en ce moment."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Avis de tempête",
+  "by": "Ludovic Bernard",
+  "sortie": "2026-12-30",
+  "runtime": 91,
+  "genre": "Comédie",
+  "presse": 2.9,
+  "spect": 2.1,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031926.html",
+  "reco": 2.5,
+  "why": [
+   "Comédie française avec Christian Clavier.",
+   "Très mal notée par les spectateurs (2,1/5)."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Le Fils idéal",
+  "by": "Hirokazu Kore-eda",
+  "sortie": "2027-01-06",
+  "runtime": 126,
+  "genre": "Drame",
+  "presse": null,
+  "spect": null,
+  "allocine": null,
+  "reco": 6,
+  "why": [
+   "Sortie le 6 janvier, en VO au Moulin du Roc.",
+   "Drame japonais, pas encore de notes.",
+   "Tu apprécies le cinéma asiatique (Parasite 17)."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Cœur secret",
+  "by": "Tom Fontenille",
+  "sortie": "2027-01-06",
+  "runtime": 88,
+  "genre": "Drame",
+  "presse": null,
+  "spect": null,
+  "allocine": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044050.html",
+  "reco": 4.5,
+  "why": [
+   "Sortie le 6 janvier, drame français court (1 h 28).",
+   "Pas encore de notes : à revoir plus tard."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Mystik",
+  "by": "Raphaël Quenard",
+  "sortie": "2027-02-17",
+  "runtime": 86,
+  "genre": "Comédie, Romance",
+  "presse": null,
+  "spect": null,
+  "allocine": null,
+  "reco": 4.5,
+  "why": [
+   "Avant-première, une seule séance mardi 5 janvier.",
+   "Avec François Cluzet et Hakim Jemili.",
+   "Comédie : pas ton genre le mieux noté."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Une histoire vraie",
+  "by": "David Lynch",
+  "sortie": "1999",
+  "runtime": 112,
+  "genre": "Drame",
+  "presse": null,
+  "spect": null,
+  "allocine": null,
+  "reco": 5.5,
+  "why": [
+   "Reprise d'un film de David Lynch, une seule séance en VO le 7 janvier.",
+   "L'émotion sobre te réussit (Sur la route de Madison 16).",
+   "Rythme lent."
+  ],
+  "jeunesse": false,
+  "aliases": []
+ },
+ {
+  "title": "Dernier coup de chapeau pour Capelito",
+  "by": "Rodolfo Pastor",
+  "sortie": "2026-11-18",
+  "runtime": 40,
+  "genre": "Animation",
+  "presse": null,
+  "spect": null,
+  "allocine": null,
+  "reco": 1,
+  "why": [
+   "Programme pour les tout-petits."
+  ],
+  "jeunesse": true,
+  "aliases": []
+ }
+]
