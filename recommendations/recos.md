@@ -161,7 +161,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 22
+- ordre : 21
 - moyenne : 17,5
 - votes : 750
 - lecteurs : 1097
@@ -171,7 +171,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 501
 - prix : 7,99
 - prix relevé le : 2027-01-01
-- pourquoi : Note de reco : 7,5/10. Tome 3 de la série Coste, après Code 93 (16), mais Territoires n'a eu que 14. Moyenne de 17,5, la meilleure de la série.
+- pourquoi : Note de reco : 8/10. Tome 3 de la série Coste, après Code 93 (16), mais Territoires n'a eu que 14. Moyenne de 17,5, la meilleure de la série.
 
 ### Wild
 - id : l-wild
@@ -217,7 +217,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 23
+- ordre : 24
 - moyenne : 17,4
 - votes : 2112
 - lecteurs : 2882
@@ -274,7 +274,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 30
+- ordre : 31
 - moyenne : 17,3
 - votes : 525
 - lecteurs : 784
@@ -349,7 +349,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Déjà sur ton Kindle (dans tes envies)
 - lot : 2026-11-28
-- ordre : 24
+- ordre : 25
 - moyenne : 16,9
 - stats : Livraddict
 - pages : 336
@@ -462,7 +462,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 25
+- ordre : 26
 - moyenne : 17,4
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le%C3%A7ons+de+chimie+Bonnie+Garmus&i=digital-text
@@ -569,7 +569,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 26
+- ordre : 27
 - moyenne : 17,6
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le+Retour+de+Carrie+Soto+Taylor+Jenkins+Reid&i=digital-text
@@ -590,7 +590,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 21
+- ordre : 23
 - moyenne : 17,2
 - votes : 3838
 - lecteurs : 5758
@@ -690,7 +690,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 27
+- ordre : 28
 - moyenne : 17,0
 - votes : 628
 - lecteurs : 885
@@ -819,7 +819,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 31
+- ordre : 32
 - moyenne : 16,1
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Les+Apparences+Gillian+Flynn&i=digital-text
@@ -983,7 +983,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 28
+- ordre : 29
 - moyenne : 17,7
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Tout+le+bleu+du+ciel+M%C3%A9lissa+Da+Costa&i=digital-text
@@ -1198,7 +1198,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 32
+- ordre : 33
 - moyenne : 16,5
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Les+Rivi%C3%A8res+pourpres+Jean-Christophe+Grang%C3%A9&i=digital-text
@@ -1259,7 +1259,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 29
+- ordre : 30
 - moyenne : 16,7
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Spin+Robert+Charles+Wilson&i=digital-text
@@ -1555,14 +1555,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Ta PAL Livraddict
 - lot : 2026-12-27
-- ordre : 34
+- ordre : 22
 - livraddict : https://www.livraddict.com/biblio/livre/dans-les-brumes-de-capelans.html
 - moyenne : 17,4
 - stats : Livraddict
 - votes : 551
 - lecteurs : 784
 - pages : 422
-- pourquoi : Note de reco : 7,5/10. La suite de Code 93 (16), mais Territoires n'a eu que 14. À lire après Surtensions, le tome 3, que tu n'as pas encore lu.
+- pourquoi : Note de reco : 8/10. La suite de Code 93 (16), mais Territoires n'a eu que 14. À lire après Surtensions, le tome 3, que tu n'as pas encore lu.
 
 ### Les Heures fragiles
 - id : l-les-heures-fragiles
@@ -1623,7 +1623,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-12-27
-- ordre : 33
+- ordre : 34
 - livraddict : https://www.livraddict.com/biblio/livre/bienvenue-chez-vous-1.html
 - moyenne : 16,7
 - stats : Livraddict
