@@ -77,6 +77,7 @@ Tirés de 701 films notés (22/12/2026), avec leur note IMDb, leur réalisateur 
 - **Réalisateur et scénaristes** : on ajoute l'écart habituel entre mes notes pour leurs films et la note attendue. Scénaristes ajoutés le 01/01/2027 (remarque sur *Comancheria* : 13 à *Sicario*, du même scénariste) : le test à l'aveugle s'améliore un peu (erreur de 1,32 à 1,31).
 - **Films d'avant 1960** : jamais proposés (dit le 01/01/2027).
 - **Non testé** : +0,5 pour les films à twist et +0,5 pour les polars, parce que je les aime.
+- **Livres, non testé** : +0,5 pour le voyage dans le temps (`temps`), goût exprimé le 01/01/2027.
 - **Test à l'aveugle** : 30 % de 17 et plus dans le quart le mieux classé, 2 % dans le dernier. Erreur moyenne de 1,3 point sur 20, contre 1,5 en donnant toujours ma moyenne.
 
 # Livres
