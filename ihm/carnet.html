@@ -124,6 +124,8 @@ details.hist[open]>summary{margin-bottom:10px}
 .where{font-size:.88rem;color:var(--muted)}
 .where b{color:var(--fg);font-weight:600}
 .search{display:flex;gap:8px;align-items:center}
+.sportlink{margin-left:auto;text-decoration:none;color:var(--fg);font-weight:600;font-size:.88rem;border:1.5px solid var(--line);background:var(--surface);border-radius:99px;padding:7px 14px;white-space:nowrap}
+.sportlink:hover{border-color:var(--accent)}.sportlink:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .sbtn{font:inherit;font-size:.92rem;color:var(--muted);text-align:left;width:100%;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 8px;cursor:pointer;display:flex;gap:8px;align-items:center}
 .sbtn:hover{border-color:var(--accent)}.sbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #search{position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;padding-top:env(safe-area-inset-top,0px)}
@@ -171,7 +173,7 @@ details.hist[open]>summary{margin-bottom:10px}
 
 <header>
   <div class="wrap">
-    <div class="hrow"><h1>Suivi Médias</h1></div>
+    <div class="hrow"><h1>Suivi Médias</h1><a class="sportlink" href="https://claude.ai/artifact/1TJxP8Y2g7nFCKYcQAokBk" target="_blank" rel="noopener"><span aria-hidden="true">🏁</span> Sport à la télé</a></div>
     <button type="button" id="open-search" class="sbtn"><span aria-hidden="true">🔎</span> Rechercher un livre, un film, une série…</button>
     <nav id="tabs" aria-label="Catégories">
       <a href="#youtube" data-tab="youtube" style="--k:var(--yt)"><span aria-hidden="true">▶️</span> YouTube <span class="n" id="n-youtube">0</span></a>

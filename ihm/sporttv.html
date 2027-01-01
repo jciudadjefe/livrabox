@@ -1,0 +1,554 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>SportTV</title>
+<meta name="claude:search" content="Suivi personnel du sport à la télé, sans spoil : F1, biathlon, ski de fond, MotoGP, IndyCar, WEC et ELMS. Agenda de la semaine avec chaînes, cases « J'ai vu » et « Pas dispo » qui débloquent résultats et classements, suggestions de courses à découvrir, courses près de Niort.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: mur des stands. Bandeau d'onglets collant, colonne unique de "cartes épreuve" façon feuille de timing, zones masquées en bâche rayée. */
+:root{
+  --bg:#eceef1; --surface:#ffffff; --surface-2:#f5f6f8; --ink:#13171c; --muted:#5a636e; --line:#d6dbe1;
+  --accent:#d63a1f; --accent-ink:#ffffff; --ok:#1f7a4d; --ok-bg:#e3f3ea; --live:#c2185b;
+  --tarp-a:#e2e5e9; --tarp-b:#d3d8de;
+  --f1:#d63a1f; --motogp:#1d5fd1; --indycar:#7a3fc2; --endurance:#0f8a7a; --biathlon:#2a7fb0; --local:#b26b00;
+  --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e1115; --surface:#161a20; --surface-2:#1c2128; --ink:#e7eaee; --muted:#95a0ac; --line:#2a3139;
+  --accent:#ff5b3d; --accent-ink:#14100e; --ok:#5fd19a; --ok-bg:#16301f; --live:#ff6ea8;
+  --tarp-a:#1d2229; --tarp-b:#242a32;
+  --f1:#ff5b3d; --motogp:#6b9dff; --indycar:#b58cff; --endurance:#3fd0bb; --biathlon:#6cc0ee; --local:#f0a43a;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1115; --surface:#161a20; --surface-2:#1c2128; --ink:#e7eaee; --muted:#95a0ac; --line:#2a3139;
+  --accent:#ff5b3d; --accent-ink:#14100e; --ok:#5fd19a; --ok-bg:#16301f; --live:#ff6ea8;
+  --tarp-a:#1d2229; --tarp-b:#242a32;
+  --f1:#ff5b3d; --motogp:#6b9dff; --indycar:#b58cff; --endurance:#3fd0bb; --biathlon:#6cc0ee; --local:#f0a43a;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-block:12px 4px;flex-wrap:wrap}
+.brand h1{font-family:var(--display);font-weight:700;font-size:30px;letter-spacing:.02em;margin:0;line-height:1;text-transform:uppercase}
+.brand h1 span{color:var(--accent)}
+.brand .upd{font-size:12px;color:var(--muted)}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;padding-block:6px 8px;scrollbar-width:none}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs a{flex:0 0 auto;text-decoration:none;font-family:var(--display);font-weight:600;font-size:17px;letter-spacing:.04em;text-transform:uppercase;padding:4px 12px;border-radius:4px;color:var(--muted);border-bottom:3px solid transparent}
+nav.tabs a:hover{color:var(--ink)}
+nav.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--c,var(--accent))}
+nav.tabs a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main{padding-block:20px 60px;display:grid;gap:28px}
+section > h2{font-family:var(--display);font-weight:700;font-size:22px;text-transform:uppercase;letter-spacing:.04em;margin:0 0 10px;display:flex;align-items:center;gap:10px;text-wrap:balance}
+section > h2 .count{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--muted);letter-spacing:0}
+.lead{color:var(--muted);margin:-4px 0 12px;font-size:14px;max-width:70ch}
+.stack{display:grid;gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.ev-head{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:12px 14px;border-left:5px solid var(--c,var(--accent));flex-wrap:wrap}
+.ev-head .t{min-width:0}
+.ev-head h3{margin:0;font-family:var(--display);font-weight:700;font-size:21px;letter-spacing:.02em;line-height:1.15}
+.ev-head .sub{color:var(--muted);font-size:13px}
+.tag{display:inline-block;font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--c,var(--accent));margin-right:6px}
+.sess{display:grid;grid-template-columns:118px 1fr auto;gap:4px 12px;align-items:center;padding:9px 14px;border-top:1px solid var(--line)}
+.sess .when{font-family:var(--mono);font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.sess .name{font-weight:500;min-width:0}
+.sess .name small{display:block;color:var(--muted);font-weight:400;font-size:12px}
+.sess .res{grid-column:2 / -1;font-size:14px;background:var(--surface-2);border-radius:6px;padding:8px 10px;white-space:pre-line}
+.sess .links{grid-column:2 / -1;display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:1px 7px;border-radius:3px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.pill.live{color:var(--live);border-color:var(--live)}
+.pill.free{color:var(--ok);border-color:var(--ok)}
+.btn{font:inherit;font-size:13px;font-weight:600;cursor:pointer;border-radius:6px;padding:6px 12px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);white-space:nowrap}
+.btn.seen{background:var(--ok-bg);color:var(--ok);border-color:var(--ok)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:disabled{opacity:.6;cursor:default}
+.lnk{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;text-decoration:none;padding:5px 10px;border-radius:6px;background:var(--surface-2);border:1px solid var(--line)}
+.lnk:hover{border-color:var(--c,var(--accent))}
+.lnk::after{content:"↗";color:var(--muted);font-size:11px}
+.ev-links{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;border-top:1px solid var(--line)}
+.tarp{background:repeating-linear-gradient(135deg,var(--tarp-a) 0 12px,var(--tarp-b) 12px 24px);border-radius:8px;padding:16px;color:var(--muted);font-size:14px;border:1px dashed var(--line)}
+.tarp strong{color:var(--ink);font-family:var(--display);letter-spacing:.06em;text-transform:uppercase;font-size:15px;display:block;margin-bottom:2px}
+.ev-foot{display:flex;justify-content:flex-end;gap:8px;padding:8px 14px;border-top:1px solid var(--line);background:var(--surface-2)}
+table.std{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+table.std th{font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;font-size:13px;color:var(--muted);text-align:left;padding:6px 10px;border-bottom:1px solid var(--line)}
+table.std td{padding:6px 10px;border-bottom:1px solid var(--line)}
+table.std td.pos{font-family:var(--mono);width:3ch;color:var(--muted)}
+table.std td.pts{font-family:var(--mono);text-align:right}
+table.std th.pts{text-align:right}
+table.std tr:last-child td{border-bottom:none}
+table.std tr.fr td{font-weight:600}
+table.std tr.fr td:nth-child(2)::after{content:" FRA";font-family:var(--mono);font-size:10px;color:var(--motogp);margin-left:4px}
+table.std tr.gap td{color:var(--muted);text-align:center;padding:2px}
+.std-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+.std-grid .card h4{margin:0;padding:10px 12px 4px;font-family:var(--display);font-size:17px;letter-spacing:.04em;text-transform:uppercase}
+.std-grid .card .note{padding:0 12px 8px;color:var(--muted);font-size:12px}
+.scroll{overflow-x:auto}
+.subtabs{display:flex;gap:6px;margin:0 0 12px}
+.subtab{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:.06em;text-transform:uppercase;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}
+.subtab[aria-pressed="true"]{background:var(--biathlon);border-color:var(--biathlon);color:#fff}
+.std-grid .card .ctx{padding:0 12px 6px;font-size:13px;display:grid;gap:1px}
+.std-grid .card .ctx span{color:var(--muted)}
+.news{display:grid;gap:0}
+.news a{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;text-decoration:none;padding:10px 14px;border-top:1px solid var(--line)}
+.news a:first-child{border-top:none}
+.news a:hover .nt{text-decoration:underline}
+.news .nd{font-family:var(--mono);font-size:12px;color:var(--muted);grid-row:span 2;padding-top:2px;min-width:6.5ch}
+.news .nt{font-weight:500}
+.news .ns{font-size:12px;color:var(--muted)}
+.agenda .row{display:grid;grid-template-columns:118px auto 1fr;gap:10px;align-items:baseline;padding:8px 14px;border-top:1px solid var(--line)}
+.agenda .row:first-child{border-top:none}
+.agenda .row .when{font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.local{display:grid;gap:0}
+.local .it{padding:12px 14px;border-top:1px solid var(--line);display:grid;gap:4px}
+.local .it:first-child{border-top:none}
+.local .it h3{margin:0;font-family:var(--display);font-size:19px;letter-spacing:.02em}
+.local .meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
+.local .price{font-size:13.5px;white-space:pre-line}
+.empty{padding:14px;color:var(--muted);font-size:14px}
+.acts{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.btn.sm{padding:3px 8px;font-size:12px}
+.muted{opacity:.55}
+.tv{color:var(--ink);font-weight:500}
+.tvl{color:var(--muted);font-size:13px}
+details.past summary{cursor:pointer;color:var(--muted);font-size:14px;padding:6px 0}
+.status{font-size:13px;color:var(--muted)}
+.status.warn{color:var(--accent)}
+.disc .it{padding:12px 14px;border-top:1px solid var(--line);display:grid;gap:4px;border-left:5px solid var(--disc)}
+.disc .it:first-child{border-top:none}
+.disc .it h3{margin:0;font-family:var(--display);font-size:19px;letter-spacing:.02em;line-height:1.2}
+.disc .why{font-size:13.5px;color:var(--muted)}
+.disc .it .tag{color:var(--disc)}
+.disc .it.muted{opacity:.5}
+.disc .meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
+.disc .meta .when{font-family:var(--mono);font-size:12.5px}
+.disc .acts{justify-content:flex-start;margin-top:4px}
+.disc-tally{font-size:13px;color:var(--muted);margin:10px 0 0}
+:root{--disc:#6f7d00;--skidefond:#4a5a8a}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--disc:#c6d65a;--skidefond:#a5b4e8}}
+:root[data-theme="dark"]{--disc:#c6d65a;--skidefond:#a5b4e8}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:6px;font-size:14px;z-index:20}
+@media (max-width:560px){
+  .sess{grid-template-columns:1fr auto}
+  .sess .when{grid-column:1 / -1}
+  .sess .res,.sess .links{grid-column:1 / -1}
+  .agenda .row{grid-template-columns:auto 1fr}
+  .agenda .row .when{grid-column:1 / -1}
+}
+@media (prefers-reduced-motion:no-preference){.btn{transition:background .15s,color .15s}}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><h1>Sport<span>TV</span></h1><div class="upd"><a href="https://claude.ai/artifact/4mMb77oqPttE86Ez6itgVM" target="_blank" rel="noopener">Suivi Médias</a> · <span id="upd">Chargement…</span></div></div>
+    <nav class="tabs" id="tabs" aria-label="Sports"></nav>
+  </div>
+</header>
+<main class="wrap" id="app">
+  <section><h2>À rattraper</h2><div class="tarp"><strong>Chargement</strong>Les épreuves et tes cases « J'ai vu » arrivent. Rien n'est affiché tant que ton statut n'est pas connu.</div></section>
+</main>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+(function(){
+"use strict";
+var SPORTS=[
+  {id:"f1",label:"F1",c:"--f1"},
+  {id:"biathlon",label:"Biathlon",c:"--biathlon"},
+  {id:"skidefond",label:"Ski de fond",c:"--skidefond"},
+  {id:"motogp",label:"MotoGP",c:"--motogp"},
+  {id:"indycar",label:"IndyCar",c:"--indycar"},
+  {id:"endurance",label:"WEC / ELMS",c:"--endurance"}
+];
+var TABS=[{id:"accueil",label:"Accueil"}].concat(SPORTS).concat([{id:"niort",label:"Près de Niort",c:"--local"}]);
+var TZ="Europe/Paris";
+var content={};      // docs of collection "content"
+var seen={};         // key -> true/false
+var seenLoaded=false, contentLoaded=false;
+var db=null, seenRef=null, writing=Promise.resolve();
+var LS_KEY="sporttv-seen-v1";
+var revealed={};
+function tvOf(sp,ev,s){return (s&&s.tv)||(ev&&ev.tv)||(sp&&sp.tv)||"";}
+
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
+function safeUrl(u){return (typeof u==="string" && /^https:\/\//.test(u))?u:null;}
+function t(iso){var d=new Date(iso);return isNaN(d)?null:d;}
+var fmtDay=new Intl.DateTimeFormat("fr-FR",{timeZone:TZ,weekday:"short",day:"numeric",month:"short"});
+var fmtTime=new Intl.DateTimeFormat("fr-FR",{timeZone:TZ,hour:"2-digit",minute:"2-digit"});
+var fmtDate=new Intl.DateTimeFormat("fr-FR",{timeZone:TZ,day:"numeric",month:"short",year:"numeric"});
+var fmtShort=new Intl.DateTimeFormat("fr-FR",{timeZone:TZ,day:"2-digit",month:"2-digit"});
+function when(s){var d=t(s.start);if(!d)return "";return s.dateOnly?fmtDay.format(d):fmtDay.format(d)+" "+fmtTime.format(d);}
+function link(l){var u=safeUrl(l&&l.url);if(!u)return "";return '<a class="lnk" href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(l.label||"Lien")+'</a>';}
+
+// ---------- anti-spoil core ----------
+function sport(id){return content["sport-"+id]||null;}
+// ev._k : préfixe du sport (posé par normalize), pour que F1 et MotoGP ne partagent plus leurs cases
+function key(ev,s){return (ev._k||"")+ev.id+"|"+s.id;}
+function durMs(s){return (s.durationMin||120)*60000;}
+function isSeen(sp,ev,s){
+  var k=key(ev,s);
+  if(Object.prototype.hasOwnProperty.call(seen,k)) return seen[k]===true||seen[k]==="skip";
+  var st=t(s.start), until=t(sp.seenUntil);
+  return !!(st && until && st<until);
+}
+// plus de 2 jours après la fin : sort de la liste, mais ne dévoile rien tant que rien n'est coché
+function stale(s){var st=t(s.start);return !!(st && Date.now()-(st.getTime()+durMs(s))>2*86400000);}
+function markBtns(ev,s){var ek=esc(key(ev,s));return '<span class="acts" style="justify-content:flex-start;margin-top:8px"><button class="btn ghost sm" data-seen="'+ek+'" data-v="skip">Pas dispo</button><button class="btn sm" data-seen="'+ek+'" data-v="1">J\'ai vu</button></span>';}
+function started(s,now){var d=t(s.start);return !!(d && d<=now);}
+function finished(s,now){var d=t(s.start);return !!(d && d.getTime()+durMs(s)<=now.getTime());}
+// earliest protected session that has started and isn't seen
+function cutoff(sp,now){
+  var c=null;
+  (sp.events||[]).forEach(function(ev){(ev.sessions||[]).forEach(function(s){
+    if(s.protected && started(s,now) && !isSeen(sp,ev,s)){var d=t(s.start);if(!c||d<c.d)c={d:d,ev:ev,s:s};}
+  });});
+  return c;
+}
+function eventSeen(sp,ev){var p=(ev.sessions||[]).filter(function(s){return s.protected;});return p.length>0 && p.every(function(s){return isSeen(sp,ev,s);});}
+function newsVisible(sp,n,cut){
+  if(n.safe) return true;
+  if(n.eventId){var ev=(sp.events||[]).find(function(e){return e.id===n.eventId;});if(ev && !eventSeen(sp,ev))return false;}
+  var d=t(n.date); if(!d) return false;
+  return !cut || d<cut.d;
+}
+// fusion par tableau : pour chaque classement (général, sprint, poursuite…), on prend la version visible la plus récente
+function tableKey(tb){return String(tb.key||tb.title||"").replace(/\s*\(.*\)\s*$/,"").trim().toLowerCase();}
+function visibleStandings(sp,cut,now){
+  var all=(sp.standings||[]).filter(function(x){return t(x.asOf);});
+  var vis=all.filter(function(x){return !cut || t(x.asOf)<cut.d;}).sort(function(a,b){return t(b.asOf)-t(a.asOf);});
+  var by={},order=[];
+  vis.forEach(function(snap){(snap.tables||[]).forEach(function(tb){var k=tableKey(tb);if(!by[k]){by[k]={tb:tb,label:snap.label||"",asOf:snap.asOf};order.push(k);}});});
+  var hidden=all.filter(function(x){return cut && t(x.asOf)>=cut.d;});
+  var maxHidden=hidden.reduce(function(m,x){var d=t(x.asOf);return !m||d>m?d:m;},null);
+  var blockers=[];
+  if(maxHidden)(sp.events||[]).forEach(function(ev){(ev.sessions||[]).forEach(function(s){var d=t(s.start);
+    if(s.protected && started(s,now) && !isSeen(sp,ev,s) && d<maxHidden) blockers.push({ev:ev,s:s,d:d});});});
+  blockers.sort(function(a,b){return a.d-b.d;});
+  var newest=vis.length?t(vis[0].asOf):null;
+  // dernière session vue et terminée qui n'est pas encore dans les données de classement
+  var lastSeen=null;
+  (sp.events||[]).forEach(function(ev){(ev.sessions||[]).forEach(function(s){var d=t(s.start);
+    if(s.protected && finished(s,now) && isSeen(sp,ev,s) && (!cut || d<cut.d) && (!lastSeen || d>lastSeen.d)) lastSeen={ev:ev,s:s,d:d};});});
+  var missing=(lastSeen && (!newest || lastSeen.d.getTime()+durMs(lastSeen.s)>newest.getTime()+60000) && !all.some(function(x){return t(x.asOf)>=lastSeen.d;}))?lastSeen:null;
+  return {tables:order.map(function(k){return by[k];}), hiddenNewer:hidden.length>0, blockers:blockers, missing:missing};
+}
+
+// ---------- rendering ----------
+function route(){var h=(location.hash||"").replace("#","");return TABS.some(function(x){return x.id===h;})?h:"accueil";}
+function renderTabs(){
+  var r=route();
+  document.getElementById("tabs").innerHTML=TABS.map(function(x){
+    return '<a href="#'+x.id+'"'+(x.c?' style="--c:var('+x.c+')"':'')+(x.id===r?' aria-current="page"':'')+'>'+esc(x.label)+'</a>';
+  }).join("");
+}
+function sessRow(sp,ev,s,now){
+  var prot=!!s.protected, sn=prot?isSeen(sp,ev,s):true;
+  var pill;
+  if(!started(s,now)) pill='<span class="pill">À venir</span>';
+  else if(!finished(s,now)) pill='<span class="pill live">En cours</span>';
+  else if(!prot) pill='<span class="pill free">Libre</span>';
+  else pill='';
+  var right=pill, k=key(ev,s), ek=esc(k), sk=prot && seen[k]==="skip";
+  if(sk) right='<button class="btn ghost" data-seen="'+ek+'" data-v="0" title="Annuler">Pas dispo ✕</button>';
+  else if(prot && started(s,now)) right='<span class="acts">'+(sn?'':'<button class="btn ghost" data-seen="'+ek+'" data-v="skip">Pas dispo</button>')+'<button class="btn'+(sn?' seen':'')+'" data-seen="'+ek+'" data-v="'+(sn?'0':'1')+'" aria-pressed="'+sn+'">'+(sn?'Vu ✓':"J'ai vu")+'</button></span>';
+  else if(prot) right='<span class="acts">'+pill+'<button class="btn ghost sm" data-seen="'+ek+'" data-v="skip">Pas dispo</button></span>';
+  var res="";
+  if(s.result && started(s,now)){
+    if(!prot || sn) res='<div class="res">'+esc(s.result)+'</div>';
+  }
+  var links=(s.links||[]).map(link).filter(Boolean).join("");
+  return '<div class="sess"><div class="when">'+esc(when(s))+'</div><div class="name">'+esc(s.name)+(s.note?'<small>'+esc(s.note)+'</small>':'')+'</div><div>'+right+'</div>'+res+(links?'<div class="links">'+links+'</div>':'')+'</div>';
+}
+function eventCard(spMeta,sp,ev,now,opts){
+  opts=opts||{};
+  var sess=(ev.sessions||[]);
+  if(opts.onlyPending) sess=sess.filter(function(s){return s.protected && started(s,now) && !isSeen(sp,ev,s);});
+  var dates=ev.dates||"";
+  var evLinks=(ev.links||[]).map(link).filter(Boolean).join("");
+  var pending=(ev.sessions||[]).filter(function(s){return s.protected && started(s,now) && !isSeen(sp,ev,s);});
+  var summary="";
+  if(ev.summary && eventSeen(sp,ev)) summary='<div class="sess"><div class="when">Résumé</div><div class="name" style="grid-column:2 / -1;white-space:pre-line">'+esc(ev.summary)+'</div></div>';
+  var foot=pending.length>1?'<div class="ev-foot"><button class="btn ghost" data-seenall="'+esc(spMeta.id+"::"+ev.id)+'">Tout marquer vu ('+pending.length+')</button></div>':'';
+  return '<article class="card" style="--c:var('+spMeta.c+')"><div class="ev-head"><div class="t"><span class="tag">'+esc(spMeta.label)+(ev.round?' · '+esc(ev.round):'')+'</span><h3>'+esc(ev.name)+'</h3><div class="sub">'+esc([ev.location,dates].filter(Boolean).join(" · "))+'</div>'+(tvOf(sp,ev)?'<div class="sub">TV : <span class="tv">'+esc(tvOf(sp,ev))+'</span></div>':'')+'</div></div>'+
+    sess.map(function(s){return sessRow(sp,ev,s,now);}).join("")+summary+(evLinks?'<div class="ev-links">'+evLinks+'</div>':'')+foot+'</article>';
+}
+function pendingCards(ids,now){
+  var out=[];
+  ids.forEach(function(id){var m=SPORTS.find(function(x){return x.id===id;}),sp=sport(id);if(!sp)return;
+    (sp.events||[]).forEach(function(ev){
+      if((ev.sessions||[]).some(function(s){return s.protected && started(s,now) && !isSeen(sp,ev,s) && !stale(s);}))
+        out.push({d:t((ev.sessions||[])[0]&&ev.sessions[0].start)||now,html:eventCard(m,sp,ev,now,{})});
+    });
+  });
+  out.sort(function(a,b){return b.d-a.d;});
+  return out.map(function(x){return x.html;}).join("");
+}
+function upcomingRows(ids,now,days,max){
+  var lim=new Date(now.getTime()+days*86400000), rows=[];
+  ids.forEach(function(id){var m=SPORTS.find(function(x){return x.id===id;}),sp=sport(id);if(!sp)return;
+    (sp.events||[]).forEach(function(ev){(ev.sessions||[]).forEach(function(s){var d=t(s.start);
+      if(d && d.getTime()+durMs(s)>now.getTime() && d<lim) rows.push({d:d,m:m,sp:sp,ev:ev,s:s});});});});
+  rows.sort(function(a,b){return a.d-b.d;});
+  if(max) rows=rows.slice(0,max);
+  return rows;
+}
+function agendaHtml(rows,now){
+  if(!rows.length) return '<div class="card"><div class="empty">Aucune session prévue sur cette période.</div></div>';
+  return '<div class="card agenda">'+rows.map(function(r){
+    var live=started(r.s,now)?' <span class="pill live">En cours</span>':'';
+    var skip=r.s.protected && seen[key(r.ev,r.s)]==="skip";
+    var tv=tvOf(r.sp,r.ev,r.s);
+    return '<div class="row'+(skip?' muted':'')+'" style="--c:var('+r.m.c+')"><div class="when">'+esc(when(r.s))+'</div><span class="tag">'+esc(r.m.label)+'</span><div>'+esc(r.ev.name)+' · '+esc(r.s.name)+live+(r.s.moved?' <span class="pill live">Horaire modifié</span>':'')+(skip?' <span class="pill">Pas dispo</span>':'')+(tv?'<span class="tvl"> · '+esc(tv)+'</span>':'')+'</div></div>';
+  }).join("")+'</div>';
+}
+function newsHtml(ids,now,max){
+  var items=[],hidden=[];
+  ids.forEach(function(id){var m=SPORTS.find(function(x){return x.id===id;}),sp=sport(id);if(!sp)return;var cut=cutoff(sp,now),h=0;
+    (sp.news||[]).forEach(function(n){if(newsVisible(sp,n,cut))items.push({n:n,m:m});else h++;});
+    if(h) hidden.push({m:m,h:h,cut:cut});
+  });
+  items.sort(function(a,b){return (t(b.n.date)||0)-(t(a.n.date)||0);});
+  if(max) items=items.slice(0,max);
+  var html="";
+  if(items.length) html+='<div class="card news">'+items.map(function(x){var u=safeUrl(x.n.url);if(!u)return "";var d=t(x.n.date);
+    return '<a href="'+esc(u)+'" target="_blank" rel="noopener" style="--c:var('+x.m.c+')"><span class="nd">'+(d?esc(fmtShort.format(d)):"")+'</span><span class="nt"><span class="tag">'+esc(x.m.label)+'</span>'+esc(x.n.title)+'</span><span class="ns">'+esc(x.n.source||"")+'</span></a>';}).join("")+'</div>';
+  else html+='<div class="card"><div class="empty">Pas encore de news ici. La mise à jour automatique en ajoute chaque jeudi.</div></div>';
+  hidden.forEach(function(x){
+    var why=x.cut?("tant que tu n'as pas coché « "+x.cut.ev.name+" · "+x.cut.s.name+" »"):"jusqu'à ce que tu aies vu l'épreuve concernée";
+    html+='<div class="tarp" style="margin-top:10px"><strong>'+esc(x.m.label)+' · '+x.h+' article'+(x.h>1?'s':'')+' masqué'+(x.h>1?'s':'')+'</strong>Titres cachés '+esc(why)+'.'+(x.cut?markBtns(x.cut.ev,x.cut.s):'')+'</div>';
+  });
+  return html;
+}
+// ---------- biathlon : catégories ----------
+var stdSub=(function(){try{return localStorage.getItem("sporttv-stdsub")||"H";}catch(e){return "H";}})();
+function bGender(title){var s=String(title||"").toLowerCase();if(/mixte|mixed/.test(s))return "M";if(/femme|dame/.test(s))return "F";if(/homme/.test(s))return "H";return "M";}
+function bSessGender(name){var s=String(name||"").toLowerCase();if(/mixte|mixed/.test(s))return "M";if(/\bf$/.test(s.trim()))return "F";if(/\bh$/.test(s.trim()))return "H";return "";}
+function bDisc(name){var s=String(name||"").toLowerCase();if(/mixte|mixed/.test(s))return "mixte";if(/relais/.test(s))return "relais";if(/sprint/.test(s))return "sprint";if(/poursuite|pursuit/.test(s))return "poursuite";if(/individuel/.test(s))return "individuel";if(/mass/.test(s))return "mass";if(/nation/.test(s))return "nations";if(/général|general/.test(s))return "general";return "";}
+function bMatch(title,sessName){
+  var g=bGender(title),d=bDisc(title),sg=bSessGender(sessName),sd=bDisc(sessName);
+  if(d==="mixte") return sd==="mixte";
+  if(sg!==g) return false;
+  if(d==="general") return ["sprint","poursuite","individuel","mass"].indexOf(sd)>=0;
+  if(d==="nations") return sd!=="mixte";
+  return sd===d;
+}
+function shortEv(ev){return String(ev.name||"").replace(/^Coupe du monde\s*·\s*/,"").replace(/\s*\([A-Z]{3}\)\s*$/,"");}
+function bContext(sp,title,asOf,now){
+  var lim=t(asOf),last=null,next=null;
+  (sp.events||[]).forEach(function(ev){(ev.sessions||[]).forEach(function(s){var d=t(s.start);if(!d||!bMatch(title,s.name))return;
+    if(lim && d<lim && (!last||d>last.d)) last={ev:ev,s:s,d:d};
+    if(!finished(s,now) && (!next||d<next.d)) next={ev:ev,s:s,d:d};});});
+  var f=function(x){return esc(shortEv(x.ev)+" · "+x.s.name)+' <span class="tvl">('+esc(fmtDay.format(x.d))+')</span>';};
+  return '<div class="ctx"><div><span>Dernière course :</span> '+(last?f(last):"aucune")+'</div><div><span>Prochaine :</span> '+(next?f(next):"pas encore au calendrier")+'</div></div>';
+}
+function standingsHtml(m,sp,now){
+  var cut=cutoff(sp,now),v=visibleStandings(sp,cut,now),html="";
+  if(v.hiddenNewer && v.blockers.length){
+    var bl=v.blockers.slice(0,8);
+    html+='<div class="tarp" style="margin-bottom:10px"><strong>Classement plus récent masqué</strong>'+(v.blockers.length>1?v.blockers.length+' sessions pas encore cochées le bloquent :':'Cette session pas encore cochée le bloque :')+
+      bl.map(function(b){var ek=esc(key(b.ev,b.s));return '<div style="display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:space-between;margin-top:8px"><span style="color:var(--ink)">'+esc(b.ev.name+" · "+b.s.name)+' <span class="tvl">'+esc(fmtDay.format(b.d))+'</span></span><span class="acts"><button class="btn ghost sm" data-seen="'+ek+'" data-v="skip">Pas dispo</button><button class="btn sm" data-seen="'+ek+'" data-v="1">J\'ai vu</button></span></div>';}).join("")+
+      (v.blockers.length>1?'<div style="margin-top:10px"><button class="btn ghost sm" data-unblock="'+esc(m.id)+'">Je ne les regarderai pas : tout débloquer ('+v.blockers.length+')</button></div>':'')+'</div>';
+  }
+  if(v.missing){
+    html+='<p class="status" style="margin:0 0 10px">Classement pas encore actualisé après « '+esc(v.missing.ev.name+" · "+v.missing.s.name)+' » : la prochaine mise à jour automatique l\'ajoutera.</p>';
+  }
+  var tables=v.tables;
+  if((m.id==="biathlon"||m.id==="skidefond") && tables.length){
+    var groups=[{id:"H",label:"Hommes"},{id:"F",label:"Femmes"},{id:"M",label:"Mixte"}].filter(function(g){return tables.some(function(x){return bGender(x.tb.title)===g.id;});});
+    if(!groups.some(function(g){return g.id===stdSub;})) stdSub=groups.length?groups[0].id:"H";
+    html+='<nav class="subtabs">'+groups.map(function(g){return '<button class="subtab" data-sub="'+g.id+'" aria-pressed="'+(g.id===stdSub)+'">'+esc(g.label)+'</button>';}).join("")+'</nav>';
+    tables=tables.filter(function(x){return bGender(x.tb.title)===stdSub;});
+  }
+  if(tables.length){
+    html+='<div class="std-grid">'+tables.map(function(x){var tb=x.tb;
+      var ctx=m.id==="biathlon"?bContext(sp,tb.title,x.asOf,now):"";
+      return '<div class="card"><h4>'+esc(tb.title)+'</h4>'+ctx+'<div class="note">'+esc(x.label)+'</div><div class="scroll"><table class="std"><thead><tr><th>#</th><th>'+esc(tb.nameCol||"Nom")+'</th>'+(tb.rows.some(function(r){return r.team;})?'<th>Équipe</th>':'')+'<th class="pts">Pts</th></tr></thead><tbody>'+
+        (tb.rows||[]).map(function(r){if(r.gap)return '<tr class="gap"><td colspan="4">…</td></tr>';return '<tr'+(r.fr?' class="fr"':'')+'><td class="pos">'+esc(r.pos)+'</td><td>'+esc(r.name)+'</td>'+(tb.rows.some(function(x){return x.team;})?'<td>'+esc(r.team||"")+'</td>':'')+'<td class="pts">'+esc(r.pts)+'</td></tr>';}).join("")+'</tbody></table></div></div>';
+    }).join("")+'</div>';
+  }
+  if(!v.tables.length && (sp.standings||[]).length && !v.blockers.length){
+    html+='<div class="tarp"><strong>Classement masqué</strong>'+(cut?esc("Il apparaîtra quand tu auras coché « "+cut.ev.name+" · "+cut.s.name+" »."):"")+(cut?markBtns(cut.ev,cut.s):"")+'</div>';
+  }
+  if(!html) html='<div class="card"><div class="empty">Classement pas encore chargé. La prochaine mise à jour l\'ajoute.</div></div>';
+  return html;
+}
+function calendarHtml(m,sp,now){
+  var evs=(sp.events||[]).slice();
+  var past=[],next=[];
+  evs.forEach(function(ev){var ss=ev.sessions||[];var last=ss[ss.length-1];if(last && finished(last,now))past.push(ev);else next.push(ev);});
+  var pend=function(ev){return (ev.sessions||[]).some(function(s){return s.protected&&started(s,now)&&!isSeen(sp,ev,s)&&!stale(s);});};
+  next=next.filter(function(ev){return !pend(ev);});
+  var html='<div class="stack">'+(next.length?next.slice(0,4).map(function(ev){return eventCard(m,sp,ev,now);}).join(""):'<div class="card"><div class="empty">Pas d\'autre épreuve chargée pour l\'instant.</div></div>')+'</div>';
+  if(next.length>4) html+='<details class="past"><summary>Calendrier complet ('+(next.length-4)+' autres)</summary><div class="card agenda">'+next.slice(4).map(function(ev){
+    return '<div class="row"><div class="when">'+esc(ev.dates||"")+'</div><span class="tag" style="--c:var('+m.c+')">'+esc(ev.round||"")+'</span><div>'+esc(ev.name)+(ev.location?' · '+esc(ev.location):'')+'</div></div>';}).join("")+'</div></details>';
+  var pastDone=past.filter(function(ev){return !pend(ev);});
+  if(pastDone.length) html+='<details class="past"><summary>Épreuves passées ('+pastDone.length+')</summary><div class="stack">'+pastDone.slice().reverse().map(function(ev){return eventCard(m,sp,ev,now);}).join("")+'</div></details>';
+  return html;
+}
+function localHtml(max){
+  var L=content.local; var items=(L&&L.items)||[];
+  items=items.slice().sort(function(a,b){return (t(a.sortDate)||new Date(8.64e15))-(t(b.sortDate)||new Date(8.64e15));});
+  if(max) items=items.slice(0,max);
+  if(!items.length) return '<div class="card"><div class="empty">Pas encore de course locale chargée.</div></div>';
+  return '<div class="card local">'+items.map(function(it){
+    var u=safeUrl(it.url);
+    return '<div class="it" style="--c:var(--local)"><span class="tag">'+esc(it.category||"Course")+'</span><h3>'+esc(it.name)+'</h3><div class="meta"><span>'+esc(it.dates||"")+'</span><span>'+esc(it.place||"")+'</span>'+(it.distance?'<span>'+esc(it.distance)+' de Niort</span>':'')+'</div>'+(it.price?'<div class="price">'+esc(it.price)+'</div>':'')+(u?'<div>'+link({label:it.linkLabel||"Infos et billets",url:u})+'</div>':'')+'</div>';
+  }).join("")+'</div>';
+}
+function quickLinks(){
+  var L=content.links; var items=(L&&L.items)||[];
+  if(!items.length) return "";
+  return '<section><h2>Liens rapides</h2><div class="ev-links card">'+items.map(link).join("")+'</div></section>';
+}
+
+// ---------- À découvrir : suggestions de sports (aucun résultat affiché ici) ----------
+var DISC_LBL={want:"Ça me tente",yes:"Vu",skip:"Pas dispo",no:"Pas envie"};
+function discKey(it){return "decouverte|"+it.id;}
+function discState(it){var v=seen[discKey(it)];if(v===true)return "yes";return (v==="want"||v==="skip"||v==="no")?v:"";}
+function discEnd(it){var d=t(it.start);if(!d)return 0;return d.getTime()+(it.dateOnly?86400000:(it.durationMin||120)*60000);}
+function discoverHtml(now){
+  var D=content.discover; var all=(D&&D.items)||[];
+  var items=all.filter(function(it){var d=t(it.start);if(!d)return false;
+    if(discEnd(it)<now.getTime()-3*86400000) return false;
+    if(d.getTime()>now.getTime()+16*86400000) return false;
+    return true;}).sort(function(a,b){return t(a.start)-t(b.start);});
+  var hiddenN=0;
+  items=items.filter(function(it){var s=discState(it);if(s==="no"||s==="skip"){hiddenN++;return !!revealed.disc;}return true;});
+  var html="";
+  if(!items.length) html+='<div class="card"><div class="empty">Pas de suggestion pour l\'instant. La mise à jour du jeudi en ajoute de nouvelles.</div></div>';
+  else html+='<div class="card disc">'+items.map(function(it){
+    var st=discState(it), ek=esc(discKey(it)), d=t(it.start), begun=d<=now, u=[];
+    var b=function(v,lbl,ghost){return '<button class="btn sm'+(ghost?' ghost':'')+'" data-disc="'+ek+'" data-v="'+v+'">'+lbl+'</button>';};
+    var acts;
+    if(st) acts='<button class="btn sm'+(st==="no"||st==="skip"?' ghost':' seen')+'" data-disc="'+ek+'" data-v="0" title="Annuler">'+esc(DISC_LBL[st])+' ✕</button>'+(st==="want"&&begun?b("yes","Vu")+b("skip","Pas dispo",1):"");
+    else if(begun) acts=b("no","Pas envie",1)+b("skip","Pas dispo",1)+b("yes","Vu");
+    else acts=b("no","Pas envie",1)+b("want","Ça me tente");
+    var links=(it.links||[]).map(link).filter(Boolean).join("");
+    return '<div class="it'+(st==="no"?' muted':'')+'"><span class="tag">'+esc(it.sport||"")+'</span><h3>'+esc(it.name)+'</h3><div class="meta"><span class="when">'+esc(when(it))+'</span>'+(it.place?'<span>'+esc(it.place)+'</span>':'')+(it.tv?'<span>TV : <span class="tv">'+esc(it.tv)+'</span></span>':'')+'</div>'+(it.why?'<div class="why">'+esc(it.why)+'</div>':'')+(it.note?'<div class="why">'+esc(it.note)+'</div>':'')+(st==="no"?'':(links?'<div class="links" style="display:flex;flex-wrap:wrap;gap:6px">'+links+'</div>':''))+'<span class="acts">'+acts+'</span></div>';
+  }).join("")+'</div>';
+  if(hiddenN) html+='<p class="disc-tally"><button class="btn ghost sm" data-reveal="disc">'+(revealed.disc?'Masquer les '+hiddenN+' « Pas dispo » / « Pas envie »':'Afficher les '+hiddenN+' masquées (« Pas dispo » / « Pas envie »)')+'</button></p>';
+  var tally={};
+  all.forEach(function(it){var st=discState(it);if(!st||st==="skip")return;var k=it.sport||"?";tally[k]=tally[k]||{y:0,n:0};if(st==="no")tally[k].n++;else tally[k].y++;});
+  var tk=Object.keys(tally);
+  if(tk.length) html+='<p class="disc-tally">Tes avis jusqu\'ici : '+tk.map(function(k){return esc(k)+' '+tally[k].y+' oui · '+tally[k].n+' non';}).join(" — ")+'</p>';
+  return html;
+}
+
+function render(){
+  try{renderInner();}catch(e){var a=document.getElementById("app");if(a)a.innerHTML='<section><div class="tarp"><strong>Erreur d\'affichage</strong>'+esc(String(e&&e.message||e))+'</div></section>';}
+}
+function renderInner(){
+  renderTabs();
+  var app=document.getElementById("app"), now=new Date(), r=route();
+  var meta=content.meta;
+  var upd=document.getElementById("upd");
+  if(meta && meta.updatedAt){var d=t(meta.updatedAt);upd.textContent="Mis à jour "+(d?fmtDay.format(d)+" "+fmtTime.format(d):"");}
+  if(!contentLoaded || !seenLoaded){return;}
+  var ids=SPORTS.map(function(x){return x.id;});
+  var html="";
+  if(r==="accueil"){
+    var pc=pendingCards(ids,now);
+    html+='<section><h2>À rattraper</h2><p class="lead">Ce que tu n\'as pas encore coché. Tant que c\'est le cas, résultats, classements et news de ce sport restent masqués. Les essais libres F1 ne sont jamais masqués. Une session non cochée 2 jours après sa fin sort de cette liste, mais classements et news ne bougent pas tant que tu n\'as pas indiqué « J\'ai vu » ou « Pas dispo ». « Pas dispo » veut dire que tu ne la regarderas pas : elle compte comme vue, et son résultat, les classements et les news s\'affichent aussitôt.</p><div class="stack">'+(pc||'<div class="card"><div class="empty">Tu es à jour. Rien à rattraper.</div></div>')+'</div></section>';
+    html+='<section><h2>Cette semaine</h2>'+agendaHtml(upcomingRows(ids,now,8,30),now)+'</section>';
+    html+='<section><h2>À découvrir</h2><p class="lead">Des courses où tout le monde part en même temps, dans des sports que tu ne suis pas encore. Dis-moi ce qui te tente : la mise à jour du jeudi s\'en sert pour choisir les suggestions suivantes. Aucun résultat n\'est affiché ici.</p>'+discoverHtml(now)+'</section>';
+    html+='<section><h2>News</h2>'+newsHtml(ids,now,10)+'</section>';
+    html+='<section><h2>Près de Niort</h2>'+localHtml(3)+'</section>';
+    html+=quickLinks();
+  } else if(r==="niort"){
+    html+='<section><h2>Courses près de Niort</h2><p class="lead">Circuits et épreuves à moins de 3 h de route, avec dates et prix quand ils sont publiés.</p>'+localHtml(0)+'</section>';
+  } else {
+    var m=SPORTS.find(function(x){return x.id===r;}), sp=sport(r);
+    if(!sp){html='<section><h2>'+esc(m.label)+'</h2><div class="card"><div class="empty">Données pas encore chargées.</div></div></section>';}
+    else{
+      var pc2=pendingCards([r],now);
+      if(pc2) html+='<section><h2>À rattraper</h2><div class="stack">'+pc2+'</div></section>';
+      html+='<section><h2>Prochaines sessions</h2>'+agendaHtml(upcomingRows([r],now,21,10),now)+'</section>';
+      html+='<section><h2>Classement</h2>'+standingsHtml(m,sp,now)+'</section>';
+      html+='<section><h2>News</h2>'+newsHtml([r],now,0)+'</section>';
+      html+='<section><h2>Calendrier</h2>'+calendarHtml(m,sp,now)+'</section>';
+      if(sp.note) html+='<p class="status">'+esc(sp.note)+'</p>';
+    }
+  }
+  app.innerHTML=html;
+}
+
+// champs ajoutés par fusion (sans réécrire les tableaux) : results {"eventId|sessionId":texte}, summaries {eventId:texte}, standingsById {id:instantané}
+// depuis février 2027 (et toujours pour le ski de fond), la clé d'une case est "sport:eventId|sessionId" ; avant, "eventId|sessionId"
+function normalize(raw,docId){
+  var d;
+  try{d=JSON.parse(JSON.stringify(raw));}catch(e){return raw;}
+  if(!d || !Array.isArray(d.events)) return d;
+  var R=d.results||{}, S=d.summaries||{};
+  var sid=String(docId||"").replace(/^sport-/,"");
+  d.events.forEach(function(ev){
+    var first=((ev.sessions||[])[0]||{}).start||"";
+    ev._k=(sid==="skidefond"||first>="2027-02-01")?sid+":":"";
+    if(!ev.summary && typeof S[ev.id]==="string") ev.summary=S[ev.id];
+    (ev.sessions||[]).forEach(function(s){var r=R[ev.id+"|"+s.id];if(!s.result && typeof r==="string") s.result=r;});
+  });
+  var extra=d.standingsById&&typeof d.standingsById==="object"?Object.keys(d.standingsById).map(function(k){return d.standingsById[k];}).filter(function(x){return x&&x.asOf;}):[];
+  d.standings=(Array.isArray(d.standings)?d.standings:[]).concat(extra);
+  return d;
+}
+// ---------- state & persistence ----------
+function toast(msg){var el=document.getElementById("toast");el.textContent=msg;el.hidden=false;clearTimeout(toast._t);toast._t=setTimeout(function(){el.hidden=true;},2200);}
+function saveLocal(){try{localStorage.setItem(LS_KEY,JSON.stringify(seen));}catch(e){}}
+function loadLocal(){try{var v=JSON.parse(localStorage.getItem(LS_KEY)||"{}");if(v&&typeof v==="object")return v;}catch(e){}return {};}
+// écrit seulement les cases modifiées (fusion), pour ne jamais écraser ce qu'un autre appareil a coché
+function persist(changes){
+  saveLocal();
+  if(!seenRef) return;
+  var now=new Date().toISOString();
+  writing=writing.then(function(){
+    return seenRef.update({s:changes,updatedAt:now}).catch(function(){return seenRef.set({s:Object.assign({},seen),updatedAt:now});});
+  }).catch(function(){toast("Pas pu enregistrer sur le serveur. Gardé sur cet appareil.");});
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest("[data-seen]");
+  if(b){var v=b.getAttribute("data-v"),bk=b.getAttribute("data-seen"),ch={};ch[bk]=v==="1"?true:(v==="skip"?"skip":false);seen[bk]=ch[bk];persist(ch);render();toast(v==="1"?"Noté comme vu · classements à jour":(v==="skip"?"Pas dispo · résultat et classements débloqués":"Remis en « pas vu »"));return;}
+  var db2=e.target.closest("[data-disc]");
+  if(db2){var dv=db2.getAttribute("data-v"),dk=db2.getAttribute("data-disc"),dch={};dch[dk]=dv==="yes"?true:(dv==="0"?false:dv);seen[dk]=dch[dk];persist(dch);render();toast(dv==="0"?"Avis retiré":"Noté : "+DISC_LBL[dv]);return;}
+  var sb=e.target.closest("[data-sub]");
+  if(sb){stdSub=sb.getAttribute("data-sub");try{localStorage.setItem("sporttv-stdsub",stdSub);}catch(x){}render();return;}
+  var ub=e.target.closest("[data-unblock]");
+  if(ub){var usp=sport(ub.getAttribute("data-unblock")),unow=new Date();if(!usp)return;var vv=visibleStandings(usp,cutoff(usp,unow),unow),uch={};
+    vv.blockers.forEach(function(b){var k=key(b.ev,b.s);seen[k]="skip";uch[k]="skip";});persist(uch);render();toast("Classements débloqués");return;}
+  var rv=e.target.closest("[data-reveal]");
+  if(rv){var rk=rv.getAttribute("data-reveal");revealed[rk]=!revealed[rk];render();return;}
+  var a=e.target.closest("[data-seenall]");
+  if(a){var p=a.getAttribute("data-seenall").split("::"),sp=sport(p[0]),now=new Date();if(!sp)return;var ev=(sp.events||[]).find(function(x){return x.id===p[1];});if(!ev)return;
+    var ch={};(ev.sessions||[]).forEach(function(s){if(s.protected&&started(s,now)){seen[key(ev,s)]=true;ch[key(ev,s)]=true;}});persist(ch);render();toast("Épreuve marquée comme vue");}
+});
+window.addEventListener("hashchange",function(){render();window.scrollTo(0,0);});
+renderTabs();
+
+var timer=setTimeout(function(){
+  if(!contentLoaded||!seenLoaded){document.getElementById("upd").textContent="Données injoignables pour l'instant";
+    document.getElementById("app").innerHTML='<section><h2>À rattraper</h2><div class="tarp"><strong>Données injoignables</strong>La page n\'arrive pas à joindre ses données. Par sécurité anti-spoil, rien n\'est affiché. Réessaie dans un moment.</div></section>';}
+},10000);
+
+(window.claude && window.claude.use ? window.claude.use("db") : Promise.resolve(null)).then(function(d){
+  db=d;
+  if(!db){clearTimeout(timer);document.getElementById("upd").textContent="Hors ligne";
+    document.getElementById("app").innerHTML='<section><h2>À rattraper</h2><div class="tarp"><strong>Connecte-toi pour voir la page</strong>Les données et tes cases « J\'ai vu » sont stockées avec ton compte Claude. Ouvre la page depuis claude.ai.</div></section>';return;}
+  db.collection("content").onSnapshot(function(snap){
+    var c={};snap.docs.forEach(function(doc){if(!doc.exists)return;var raw=doc.data();try{c[doc.id]=normalize(raw,doc.id);}catch(e){c[doc.id]=raw;}});content=c;contentLoaded=true;
+    if(seenLoaded)clearTimeout(timer);render();
+  },function(){contentLoaded=true;render();});
+  seenRef=db.collection("seen").doc("state");
+  seenRef.onSnapshot(function(doc){
+    var remote=(doc.exists && doc.data() && doc.data().s)||null;
+    if(remote){seen=Object.assign({},remote);saveLocal();}
+    else if(!seenLoaded){seen=loadLocal();}
+    seenLoaded=true; if(contentLoaded)clearTimeout(timer); render();
+  },function(){seen=loadLocal();seenLoaded=true;render();});
+});
+setInterval(render,60000);
+})();
+</script>
+
+</body></html>
