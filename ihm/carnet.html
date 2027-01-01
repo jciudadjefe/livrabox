@@ -1118,20 +1118,20 @@ let tele = null;
 const TELE_STATUS = CINE_STATUS.filter(s => s[0] !== "reserve");
 function teleFilms(){
   const st = new Map(cineState.map(d => [d.id, d])), rec = new Map(recos.map(r => [r.id, r]));
-  return ((tele && tele.films) || []).map(f => Object.assign({}, f, st.get(f.id) || {}, {inDb: st.has(f.id), kind:"film", quand: f.quand.filter(upcoming), liste: rec.get(f.id)}))
+  return ((tele && tele.films) || []).map(f => Object.assign({}, f, st.get(f.id) || {}, {inDb: st.has(f.id), kind:f.kind || "film", quand: f.quand.filter(upcoming), liste: rec.get(f.id)}))
     .filter(f => f.quand.length && !(f.liste && !isActive(f.liste)));
 }
 function teleCard(f){
   const facts = [f.genre, f.an ? "📅 " + f.an : null, f.duree ? fmtMin(f.duree) : null].filter(Boolean).join(" · ");
   return el("article",{class:"card"+(CINE_DONE.has(f.status)?" done":"")},
-    el("div",{class:"top"}, el("h3",{class:"title"}, icon("film", f.genre), f.title), f.note != null ? el("span",{class:"score"}, String(f.note).replace(".",",")+" / 20") : null),
+    el("div",{class:"top"}, el("h3",{class:"title"}, icon(f.kind, f.genre), f.title), f.note != null ? el("span",{class:"score"}, String(f.note).replace(".",",")+" / 20") : null),
     f.by ? el("div",{class:"by"}, f.by) : null,
     el("div",{class:"seances"}, f.quand.slice(0,3).map(s => el("div",{class:"sday"}, el("span",{class:"sdl"}, dayLab(s.d)), el("div",{class:"slist"}, el("span",{class:"seance"}, el("b",null, s.h.replace(":","h")), el("small",null, s.c)))))),
     facts ? el("div",{class:"facts"}, el("span",{class:"facts-txt"}, facts)) : null,
     recoLine(f.reco), whyList(f.why || []),
-    f.liste ? el("div",{class:"meta"}, el("a",{class:"tag ok",href:"#films",style:"text-decoration:none"},"Déjà dans ta liste Films")) : chips(TELE_STATUS, f.status || null, v => {
+    f.liste ? el("div",{class:"meta"}, el("a",{class:"tag ok",href:f.kind === "serie" ? "#series" : "#films",style:"text-decoration:none"},"Déjà dans ta liste " + (f.kind === "serie" ? "Séries" : "Films"))) : chips(TELE_STATUS, f.status || null, v => {
       if (v === "vu") open.add("c"+f.id);
-      write("cine/"+f.id, () => saveDoc("cine", f, Object.assign({status:v, title:f.title, updatedAt:now(), integre:false}, f.imdb ? {imdb:f.imdb} : {})));
+      write("cine/"+f.id, () => saveDoc("cine", f, Object.assign({status:v, kind:f.kind, title:f.title, updatedAt:now(), integre:false}, f.imdb ? {imdb:f.imdb} : {})));
     }, "Ton choix"),
     !f.liste && (f.status === "vu" || open.has("c"+f.id)) ? noteEditor(f, "cine") : null);
 }
@@ -1140,7 +1140,7 @@ function teleView(){
   const fini = f => CINE_DONE.has(f.status) ? 1 : 0;
   const list = teleFilms().sort((a,b) => fini(a) - fini(b) || (a.quand[0].d + a.quand[0].h).localeCompare(b.quand[0].d + b.quand[0].h));
   return [el("h2",null,"📺 À la télé cette semaine"),
-    el("div",{class:"scale"},"Sur la TNT gratuite et Canal+, jamais un film que tu as déjà vu. Programme connu jusqu'au soir du "+frDate(tele.jusquau)+"."),
+    el("div",{class:"scale"},"Films, séries et documentaires, sur la TNT gratuite et Canal+. Jamais ce que tu as déjà vu. Programme connu jusqu'au soir du "+frDate(tele.jusquau)+"."),
     list.length ? el("div",{class:"list"}, list.map(teleCard)) : el("div",{class:"empty"},"Rien d'assez bon pour toi d'ici là. Prochaine sélection vendredi soir."),
     el("h2",null,"🍿 Au ciné à Niort")];
 }

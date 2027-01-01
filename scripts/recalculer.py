@@ -62,7 +62,7 @@ def main():
 
     connus = {l[0] for f in ("series", "films", "livres") for l in lignes(f"data/notation_{f}.tsv")}
     vus = {t.lower() for s in json.load(open("data/bibliotheque.json"))["series"] for t in (s["t"], s.get("fr") or s["t"])}
-    sans = [i for i, d in docs.items() if i not in connus and str(d["data"].get("title")).lower() not in vus
+    sans = [i for i, d in docs.items() if i not in connus and d["data"].get("kind") != "doc" and str(d["data"].get("title")).lower() not in vus
             and (i not in recos or (d["data"].get("note") is not None and recos[i]["kind"] != "livre"))
             and (d["data"].get("note") is not None or d["data"].get("status") not in CLOS + ("vu", "pas_interesse"))]
     if sans:

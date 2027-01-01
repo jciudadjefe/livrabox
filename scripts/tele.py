@@ -1,4 +1,4 @@
-"""Films de la semaine à la télé qui collent aux goûts de Jérémy, pour la partie « À la télé » de Suivi Médias.
+"""Films, séries et documentaires de la semaine à la télé qui collent aux goûts de Jérémy, pour la partie « À la télé » de Suivi Médias.
 
 Usage : python3 scripts/tele.py <sortie.json> [--tout] [--garder "Titre exact|note|raison sans spoil" ...]
 
@@ -7,7 +7,10 @@ Tout est automatique, sans fiche à écrire :
   2. identifiant IMDb de chaque film : Wikidata, par réalisateur puis titre ;
   3. note et votes : title.ratings de datasets.imdbws.com ;
   4. note de reco : même calcul que les films de recos.md (noter_films_livres.py), moins les films déjà vus ou écartés.
---tout affiche aussi les films non retenus et les documentaires du soir ; --garder ajoute un de ces programmes (2 au plus).
+Séries : seulement celles qui démarrent en soirée (saison 1, épisode 1) et qu'il n'a jamais vues, ou la nouvelle saison d'une série qu'il suit ;
+note calculée comme dans noter_series.py, familles tirées des genres Wikidata.
+Documentaires : pas de note publique fiable, donc choisis à la main avec --garder (3 au plus, séries comprises).
+--tout affiche aussi ce qui n'est pas retenu et les documentaires du soir.
 Un film à ne pas proposer : une ligne dans data/tv/ecartes.tsv (id IMDb, titre, raison).
 """
 import collections
@@ -22,7 +25,10 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
+import numpy as np
+
 import noter_films_livres as nfl
+import noter_series as nse
 from cine import norm as _norm, slug
 from noter_series import fr, lignes, note_actuelle
 from recos_md import MD, parse
@@ -32,11 +38,16 @@ GUIDE = "https://raw.githubusercontent.com/Catch-up-TV-and-More/xmltv/master/tv_
 NOTES_IMDB = "https://datasets.imdbws.com/title.ratings.tsv.gz"
 WIKIDATA = "https://query.wikidata.org/sparql"
 ECARTES = "data/tv/ecartes.tsv"
+FAMILLES_SERIES = "data/tv/familles_series.tsv"  # corrige Wikidata, surtout « proc » (une affaire par épisode), qu'il ne signale pas
 PARIS = ZoneInfo("Europe/Paris")
 # Chaînes gratuites de la TNT, plus Canal+ (dans son abonnement)
 CHAINES = ["TF1", "France 2", "France 3", "Canal+", "France 5", "M6", "Arte", "La Chaîne Parlementaire", "W9", "TMC", "TFX", "NOVO19", "T18",
            "Gulli", "CSTAR", "France 4", "TF1 Séries Films", "L'Equipe", "6ter", "RMC Story", "RMC Découverte", "Chérie 25"]
 SEUIL, MAXI, VOTES = 7, 8, 5000  # note de reco minimale, nombre de films affichés, votes IMDb minimum
+MAXI_SERIES, VOTES_SERIE = 3, 1000
+FAMILLES = [("polici", "enq"), ("crime", "crime"), ("criminel", "crime"), ("thriller", "thriller"), ("science-fiction", "sf"), ("mystère", "myst"), ("horreur", "horreur"),
+            ("fantasy", "fantasy"), ("historique", "costume"), ("espionnage", "espion"), ("judiciaire", "jur"), ("médica", "med"), ("comédie", "com"),
+            ("sitcom", "com"), ("super-héros", "super"), ("adolescen", "teen"), ("dram", "drame"), ("animation", "anim")]
 ANCIEN = 1995  # avant cette année, ses notes sont 0,4 point sur 20 sous le calcul (79 films, 01/01/2027) : -0,5 sur 10
 GENRES = [("comédie policière", "Comédie policière"), ("comédie horrifique", "Comédie horrifique"), ("comédie romantique", "Comédie romantique"),
           ("comédie dramatique", "Comédie dramatique"), ("polici", "Policier"), ("crime", "Policier"), ("thriller", "Thriller"), ("science-fiction", "Science-Fiction"),
@@ -61,13 +72,13 @@ def heure(s):
 
 
 def programme():
-    """Diffusions à venir, hors pleine nuit (1 h à 8 h) : (films par titre et réalisateur, documentaires du soir, jour de fin)."""
+    """Diffusions à venir, hors pleine nuit (1 h à 8 h) : films, débuts de saison du soir, documentaires du soir, jour de fin."""
     racine = ET.fromstring(lire(GUIDE))
     noms = {c.get("id"): c.findtext("display-name") for c in racine.findall("channel")}
     manque = set(CHAINES) - set(noms.values())
     if manque:
         print("Chaînes absentes du guide :", ", ".join(sorted(manque)), file=sys.stderr)
-    films, docs, maintenant, fin = {}, {}, datetime.datetime.now(PARIS), None
+    films, series, docs, maintenant, fin = {}, {}, {}, datetime.datetime.now(PARIS), None
     for p in racine.findall("programme"):
         c, d = noms.get(p.get("channel")), heure(p.get("start"))
         if c not in CHAINES or d < maintenant:
@@ -83,13 +94,20 @@ def programme():
             annee = re.search(r"\d{4}", p.findtext("date") or "")
             f = films.setdefault((norm(t), norm(" ".join(reals))), {"title": t, "reals": reals, "an": annee and int(annee.group()), "duree": duree, "quand": []})
             f["quand"].append(diff)
+        elif genre == "serie" and 20 <= d.hour < 23:
+            m = re.match(r"\s*(\d+)\s*\.\s*0\s*\.", p.findtext("episode-num") or "")  # numérotation XMLTV : 0.0. = saison 1, épisode 1
+            if m:
+                annee = re.search(r"\d{4}", p.findtext("date") or "")
+                x = series.setdefault((norm(t), int(m.group(1)) + 1), {"title": t, "kind": "serie", "saison": int(m.group(1)) + 1, "an": annee and int(annee.group()),
+                                      "duree": duree, "pays": [c.text for c in p.findall("country")], "quand": []})
+                x["quand"].append(diff)
         elif genre == "documentaire" and duree >= 45 and 20 <= d.hour < 23:
-            docs.setdefault(norm(t), {"title": t, "duree": duree, "quand": []})["quand"].append(diff)
+            docs.setdefault(norm(t), {"title": t, "kind": "doc", "duree": duree, "quand": []})["quand"].append(diff)
     if not fin:
         sys.exit("Le guide TV ne contient aucune diffusion à venir : il n'est plus mis à jour. Garde le fichier précédent et dis-le à Jérémy.")
-    for f in [*films.values(), *docs.values()]:
+    for f in [*films.values(), *series.values(), *docs.values()]:
         f["quand"].sort(key=lambda x: (x["d"], x["h"]))
-    return list(films.values()), list(docs.values()), fin
+    return list(films.values()), list(series.values()), list(docs.values()), fin
 
 
 def identifier(films):
@@ -121,6 +139,63 @@ def identifier(films):
             f["genres"] = list(dict.fromkeys(g for cle, g in GENRES if any(cle in x for x in o["genres"])))[:3]
 
 
+def identifier_series(series):
+    """Ajoute imdb et familles d'après Wikidata : même titre, et pour une saison 1, première diffusion à un an près."""
+    if not series:
+        return
+    valeurs = " ".join(json.dumps(x["title"], ensure_ascii=False) + "@" + l for x in series for l in ("fr", "en", "mul"))
+    q = """SELECT ?imdb ?t ?g ?date WHERE { VALUES ?t { %s } ?f rdfs:label ?t; wdt:P345 ?imdb; wdt:P31/wdt:P279* wd:Q5398426.
+      OPTIONAL { ?f wdt:P580|wdt:P577 ?date } OPTIONAL { ?f wdt:P136/rdfs:label ?g FILTER(lang(?g)="fr") } }""" % valeurs
+    trouves = {}
+    for b in json.loads(lire(WIKIDATA, query=q, format="json"))["results"]["bindings"]:
+        o = trouves.setdefault(b["imdb"]["value"], {"titres": set(), "genres": set(), "ans": set()})
+        o["titres"].add(norm(b["t"]["value"]))
+        if "g" in b: o["genres"].add(b["g"]["value"].lower())
+        if "date" in b: o["ans"].add(int(b["date"]["value"][:4]))
+    for x in series:
+        bons = [(min([abs(a - x["an"]) for a in o["ans"]] or [9]) if x["an"] else 9, i, o) for i, o in trouves.items() if norm(x["title"]) in o["titres"]]
+        bons = [b for b in sorted(bons, key=lambda b: b[:2]) if x["saison"] > 1 or b[0] <= 1]
+        if bons:
+            x["imdb"], o = bons[0][1:]
+            x["familles"] = sorted({f for cle, f in FAMILLES if any(cle in g for g in o["genres"])} | ({"fr"} if "France" in x["pays"] else set()))
+
+
+def choisir_series(series, notes, recos, saisies, ecartes, rejets):
+    commencees = [x for x in nfl.biblio()["series"] if x["vus"] > 0]
+    vues = {x["imdb"]: x for x in commencees if x.get("imdb")}
+    par_titre = {norm(n): x for x in commencees for n in (x["t"], x.get("fr")) if n}
+    par_imdb = {l[2]: l[0] for l in lignes("data/notation_series.tsv")}
+    corrigees = {l[0]: l[2].split(",") for l in lignes(FAMILLES_SERIES)}
+    noms, mx, my = nse.modele()
+    predire, out = nse.ajuster(mx, my)[0], []
+    for x in series:
+        rid, vue = par_imdb.get(x.get("imdb")), vues.get(x.get("imdb")) or par_titre.get(norm(x["title"]))
+        x["id"] = rid if rid in recos else "c-serie-" + slug(x["title"])
+        x["genre"] = f"Série · saison {x['saison']}"
+        if x["id"] in saisies or x.get("imdb") in ecartes:
+            rejets["séries déjà vues ou écartées"].append(x["title"]); continue
+        if vue:  # nouvelle saison d'une série aimée, pas une rediffusion
+            if vue.get("note", 0) >= 16 and vue["statut"] != "Abandonnée" and x["saison"] > 1 and (x["an"] or 0) >= datetime.date.today().year - 1:
+                x["reco"], x["why"] = 8, [f"Nouvelle saison : tu as mis {fr(vue['note'])} à cette série."]
+                out.append(x)
+            else:
+                rejets["séries déjà vues ou écartées"].append(x["title"])
+            continue
+        if x["saison"] > 1:
+            continue
+        n, v = notes.get(x.get("imdb"), (0, 0))
+        if rid not in recos and v < VOTES_SERIE:
+            rejets["séries sans assez de votes IMDb"].append(x["title"]); continue
+        attendue = predire(np.array([2 * n] + [f in corrigees.get(x.get("imdb"), x.get("familles", [])) for f in noms], float))
+        proc = "proc" in corrigees.get(x.get("imdb"), [])  # -1, non testé sur ses notes : il n'en finit que 15 % (criteres.md)
+        x["reco"] = note_actuelle(recos[rid]) if rid in recos else round(max(1, min(5 + 1.6 * (attendue - 14) - proc, nse.PLAFOND)) * 2) / 2
+        if x["reco"] < SEUIL:
+            rejets["séries sous le seuil"].append(f"{x['title']} {fr(x['reco'])}"); continue
+        x["why"] = ["Elle commence au premier épisode."] + ([f"{fr(n)} sur IMDb."] if n else []) + (["Une affaire par épisode : tu finis rarement ce genre de série."] if proc else [])
+        out.append(x)
+    return sorted(out, key=lambda x: -x["reco"])[:MAXI_SERIES]
+
+
 def raisons(f, biblio):
     """Phrases tirées de ses vraies notes : le film du même réalisateur qu'il a le mieux noté."""
     im = nfl.imdb_films()
@@ -137,11 +212,12 @@ def main():
     if not args:
         return print(__doc__)
     sortie, tout = args[0], "--tout" in args
-    garder = [args[i + 1].split("|") for i, a in enumerate(args) if a == "--garder"][:2]
-    films, docs, fin = programme()
+    garder = [args[i + 1].split("|") for i, a in enumerate(args) if a == "--garder"][:3]
+    films, series, docs, fin = programme()
     identifier(films)
+    identifier_series(series)
     notes = {}
-    voulus = {f["imdb"] for f in films if "imdb" in f}
+    voulus = {f["imdb"] for f in [*films, *series] if "imdb" in f}
     for l in io.TextIOWrapper(gzip.GzipFile(fileobj=io.BytesIO(lire(NOTES_IMDB))), encoding="utf-8"):
         i, n, v = l.rstrip("\n").split("\t")
         if i in voulus:
@@ -171,17 +247,18 @@ def main():
             rejets["sous le seuil"].append(f"{f['title']} {fr(f['reco'])}"); continue
         retenus.append(f)
     retenus.sort(key=lambda f: (-f["reco"], -f["note_imdb"]))
-    out = [{"id": f["id"], "title": f["title"], "by": ", ".join(f["reals"]), "an": f["an"], "duree": f["duree"], "genre": ", ".join(f["genres"]),
+    out = [{"id": f["id"], "kind": "film", "title": f["title"], "by": ", ".join(f["reals"]), "an": f["an"], "duree": f["duree"], "genre": ", ".join(f["genres"]),
             "reco": f["reco"], "why": raisons(f, biblio), "imdb": f["imdb"], "quand": f["quand"]} for f in retenus[:MAXI]]
+    out += [{k: x.get(k) for k in ("id", "kind", "title", "duree", "genre", "reco", "why", "imdb", "quand")} for x in choisir_series(series, notes, recos, saisies, ecartes, rejets)]
     for titre, note, pourquoi in garder:
-        d = next((d for d in docs if norm(d["title"]) == norm(titre)), None)
+        d = next((d for d in [*docs, *series] if norm(d["title"]) == norm(titre)), None)
         if d:
-            out.append({"id": "c-tv-" + slug(titre), "title": d["title"], "duree": d["duree"], "genre": "Documentaire", "reco": float(note.replace(",", ".")), "why": [pourquoi], "quand": d["quand"]})
+            out.append({"id": "c-tv-" + slug(titre), "kind": d["kind"], "title": d["title"], "duree": d["duree"], "genre": d.get("genre") or "Documentaire", "reco": float(note.replace(",", ".")), "why": [pourquoi], "quand": d["quand"]})
         else:
             print("Programme introuvable :", titre, file=sys.stderr)
     json.dump({"updated": datetime.datetime.now(PARIS).date().isoformat(), "jusquau": (fin - datetime.timedelta(hours=8)).date().isoformat(), "films": out},
               open(sortie, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(len(films), "films au programme jusqu'au", fin.strftime("%d/%m %H:%M"), ";", len(out), "retenus")
+    print(len(films), "films et", len(series), "débuts de saison au programme jusqu'au", fin.strftime("%d/%m %H:%M"), ";", len(out), "retenus")
     for f in out:
         q = f["quand"][0]
         print(f"  {fr(f['reco'])}  {f['title']} ({f.get('an')}, {f['genre']}) {q['d']} {q['h']} {q['c']} {' '.join(f['why'])}")
