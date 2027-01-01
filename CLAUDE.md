@@ -2,6 +2,7 @@
 
 - Dès que tu apprends quelque chose sur les goûts de Jérémy (une note, un livre en cours, une préférence, un rejet), mets à jour `profil.md` sans attendre qu'il le demande, puis pousse sur `main`.
 - Zéro spoil : ne décris jamais l'intrigue ni le point de départ d'une œuvre. Justifie les recommandations par ses notes et des comparaisons qui parlent directement de ses notes : « Tu as mis 17 à X », la vraie note vérifiée dans les exports. Jamais « Pour qui a aimé X » ni « Si tu as aimé X » : il n'aime pas ces formulations (27/12/2026). Un argument positif ne cite qu'une note de 16 ou plus (15 « c'est pas extra dans mes notations », 01/01/2027), et une note basse proche (même réalisateur, scénariste, auteur ou genre) est toujours signalée : « mais seulement 13 à Y ». Pour une chaîne ou un artiste : « Dans l'esprit de X ».
+- Ne préviens jamais qu'une fin est délirante ou risque de ne pas lui plaire : c'est un spoil. Compte-le en silence dans la note (ajustement `fin`, 01/01/2027).
 - Nouveaux exports : fichiers bruts dans `data/<site>/AAAA-MM-JJ_<type>`. Recommandations dans `recommendations/AAAA-MM-JJ.md`. Ne recommande rien qui figure déjà dans les exports.
 - Réponds en français.
 - Git : Jérémy autorise les commits et push directement sur `main`, à chaque fois (01/01/2027). Pas de pull request à lui faire fusionner.

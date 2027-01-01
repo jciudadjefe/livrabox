@@ -3016,7 +3016,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 808
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/annihilation.html
-- pourquoi : Note de reco : 5/10. Par le réalisateur d'Ex Machina (16). Tu as mis 18 à Premier contact. 6,8 sur IMDb.
+- pourquoi : Note de reco : 4/10. Par le réalisateur d'Ex Machina (16). Tu as mis 18 à Premier contact. 6,8 sur IMDb.
 
 ### Blade Runner 2049
 - id : f-blade-runner-2049

@@ -182,7 +182,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
   - *Severance* (16) : saison 1 très cool, saison 2 moins, elle n'apportait pas de nouveauté. Je ne pense pas voir la suite : ne pas me la proposer (01/01/2027).
   - *Ozark* (16, arrêtée à 30 épisodes sur 44) : lassé, pas trop de nouveautés non plus (01/01/2027).
   - *2001, l'Odyssée de l'espace* (11) : lent, et une fin « what the fuck » (01/01/2027).
-  - **À retenir** : je lâche une série qui ne se renouvelle pas, même bien commencée. Préférer les miniséries et les séries qui tiennent jusqu'au bout, me prévenir si la suite est réputée moins bonne. Me prévenir aussi, sans spoil, quand une fin est réputée délirante ou incompréhensible.
+  - **À retenir** : je lâche une série qui ne se renouvelle pas, même bien commencée. Préférer les miniséries et les séries qui tiennent jusqu'au bout, et baisser la note quand la suite est réputée moins bonne. Une fin réputée délirante ou incompréhensible fait aussi baisser la note, mais **ne jamais me l'écrire ni me le laisser deviner** : dire qu'une fin ne va pas me plaire, c'est déjà un spoil.
   - Dernier vrai coup de cœur : *Projet Dernière Chance*, « juste incroyable », pour la connexion entre les personnages. La science-fiction et l'espace, j'adore.
 
 ## Pour les recommandations
