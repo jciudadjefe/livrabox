@@ -198,13 +198,17 @@ def choisir_series(series, notes, recos, saisies, ecartes, rejets):
 
 
 def raisons(f, biblio):
-    """Phrases tirées de ses vraies notes : le film du même réalisateur qu'il a le mieux noté."""
-    im = nfl.imdb_films()
-    memes = [x for x in biblio if x.get("note", 0) >= 15 and set(im.get(x["imdb"], (0, []))[1]) & set(f["pids"])]
+    """Phrases tirées de ses vraies notes : un bon argument n'est cité qu'à 16 et plus, et une note basse est signalée."""
+    reals = nfl.realisateurs()
+    memes = [x for x in biblio if x.get("note") and reals.get(x["imdb"], set()) & set(f["pids"])]
     out = [f"{fr(f['note_imdb'])} sur IMDb."]
     if memes:
-        m = max(memes, key=lambda x: x["note"])
-        out.append(f"Tu as mis {fr(m['note'])} à {m.get('fr') or m['t']}, du même réalisateur.")
+        haut, bas = max(memes, key=lambda x: x["note"]), min(memes, key=lambda x: x["note"])
+        cite = lambda x: f"{fr(x['note'])} à {x.get('fr') or x['t']}"
+        if haut["note"] >= 16:
+            out.append(f"Tu as mis {cite(haut)}" + (f", mais {cite(bas)}" if bas["note"] <= 14 else "") + ", du même réalisateur.")
+        elif bas["note"] <= 14:
+            out.append(f"Attention : tu n'as mis que {cite(bas)}, du même réalisateur.")
     return out
 
 

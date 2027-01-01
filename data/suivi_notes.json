@@ -27,6 +27,11 @@
   "status": "vu",
   "note": 15
  },
+ "f-comancheria": {
+  "kind": "film",
+  "title": "Comancheria (Hell or High Water)",
+  "status": "envie"
+ },
  "f-eeaao": {
   "kind": "film",
   "title": "Everything Everywhere All at Once",
@@ -116,6 +121,11 @@
   "title": "Dexter : Les Origines (Original Sin)",
   "status": "pas_pour_moi"
  },
+ "s-fallout": {
+  "kind": "serie",
+  "title": "Fallout",
+  "status": "envie"
+ },
  "s-fargo": {
   "kind": "serie",
   "title": "Fargo (fin de la saison 5, puis saison 4)",
@@ -183,6 +193,6 @@
  "web-serie-spotless": {
   "kind": "serie",
   "title": "Spotless",
-  "status": "en_cours"
+  "status": "plus_tard"
  }
 }

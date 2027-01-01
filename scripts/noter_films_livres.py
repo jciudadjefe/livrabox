@@ -26,7 +26,16 @@ def biblio():
 
 
 def imdb_films():
-    return {i: (float(n), d.split(",") if d else []) for i, n, _, d in lignes("data/seriebox/imdb_films.tsv")}
+    """{id: (note IMDb, réalisateurs puis scénaristes)}. Les scénaristes améliorent un peu le test à l'aveugle."""
+    out = {}
+    for i, n, _, reals, *scen in lignes("data/seriebox/imdb_films.tsv"):
+        noms = ",".join([reals, *scen]).split(",")
+        out[i] = (float(n), [x for x in dict.fromkeys(noms) if x])
+    return out
+
+
+def realisateurs():
+    return {l[0]: {x for x in l[3].split(",") if x} for l in lignes("data/seriebox/imdb_films.tsv")}
 
 
 def films():
@@ -70,7 +79,7 @@ def auteur_export(nom):
 
 
 def apprendre(lot, avec_genres):
-    """Moyenne + effet de la note publique (+ genres), puis écart habituel du réalisateur ou de l'auteur."""
+    """Moyenne + effet de la note publique (+ genres), puis écart habituel du réalisateur, du scénariste ou de l'auteur."""
     compte = collections.Counter(g for x in lot for g in x[0])
     noms = [g for g, n in compte.items() if n >= 6] if avec_genres else []
     vec = lambda x: np.array([2 * x[1]] + [g in x[0] for g in noms], float)

@@ -167,7 +167,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/surtensions.html
 - kindle : https://www.amazon.fr/s?k=Surtensions+Olivier+Norek&i=digital-text
 - pages : 501
-- pourquoi : Note de reco : 7,5/10. Tome 3 de la série Coste, après Code 93 (16) et Territoires (14). Moyenne de 17,5, la meilleure de la série.
+- pourquoi : Note de reco : 7,5/10. Tome 3 de la série Coste, après Code 93 (16), mais Territoires n'a eu que 14. Moyenne de 17,5, la meilleure de la série.
 
 ### Wild
 - id : l-wild
@@ -293,7 +293,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 855
 - lecteurs : 1290
 - pages : 348
-- pourquoi : Note de reco : 7/10. Déjà sur ton Kindle. Pour changer des thrillers : un roman d'émotion. Tu as mis 17 à Chère Ella et 14 à Avant toi. Tu veux lire Tout le bleu du ciel avant.
+- pourquoi : Note de reco : 7/10. Déjà sur ton Kindle. Pour changer des thrillers : un roman d'émotion. Tu as mis 17 à Chère Ella, mais 14 à Avant toi. Tu veux lire Tout le bleu du ciel avant.
 
 ### J'irai tuer pour vous
 - id : l-j-irai-tuer-pour-vous
@@ -418,7 +418,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 1905
 - lecteurs : 3561
 - pages : 412
-- pourquoi : Note de reco : 6/10. Une fantasy racontée par un seul narrateur, donc facile à suivre. Pour alterner après les thrillers. En fantasy, tu as mis 17 ou 18 aux Harry Potter et 15 au Puits des mémoires.
+- pourquoi : Note de reco : 6/10. Une fantasy racontée par un seul narrateur, donc facile à suivre. Pour alterner après les thrillers. En fantasy, tu as mis 17 ou 18 aux Harry Potter, mais 15 au Puits des mémoires.
 
 ### Ma vie sans gravité
 - id : l-ma-vie-sans-gravite
@@ -437,7 +437,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/ma-vie-sans-gravite.html
 - kindle : https://www.amazon.fr/s?k=Ma+vie+sans+gravit%C3%A9+Thomas+Pesquet&i=digital-text
 - pages : 402
-- pourquoi : Note de reco : 7/10. Moyenne de 17,5. Une histoire vraie. Côté espace, tu as mis 19 à Projet Dernière Chance et 15 à Seul sur Mars.
+- pourquoi : Note de reco : 7/10. Moyenne de 17,5. Une histoire vraie. Côté espace, tu as mis 19 à Projet Dernière Chance, mais 15 à Seul sur Mars.
 
 ### Leçons de chimie
 - id : l-lecons-de-chimie
@@ -488,7 +488,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - stats : Livraddict
 - livraddict : https://www.livraddict.com/biblio/livre/nous-sommes-bob-tome-1-nous-sommes-legion.html
 - pages : 384
-- pourquoi : Note de reco : 6,5/10. Tu as mis 19 à Projet Dernière Chance et 15 à Seul sur Mars.
+- pourquoi : Note de reco : 6,5/10. Tu as mis 19 à Projet Dernière Chance, mais 15 à Seul sur Mars.
 
 ### Surface
 - id : l-surface
@@ -525,7 +525,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - livraddict : https://www.livraddict.com/biblio/livre/upgrade.html
 - kindle : https://www.amazon.fr/s?k=Upgrade+Blake+Crouch&i=digital-text
 - pages : 440
-- pourquoi : Note de reco : 6,5/10. Même auteur que Dark Matter (17) et Récursion (15).
+- pourquoi : Note de reco : 6,5/10. Même auteur que Dark Matter (17), mais Récursion n'a eu que 15.
 
 ### Le Grand Bordel de l'évolution
 - id : l-grand-bordel-evolution
@@ -599,7 +599,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 1174
 - lecteurs : 1657
 - pages : 501
-- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict. Giebel : 15 pour Toutes blessent, la dernière tue. Plus resserré que Glen Affric (14).
+- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict. Attention, Giebel ne t'a pas emballé : 15 pour Toutes blessent, la dernière tue, et 14 pour Glen Affric. Celui-ci est plus resserré.
 
 ### Into the Wild (Voyage au bout de la solitude)
 - id : l-into-the-wild
@@ -655,7 +655,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 707
 - lecteurs : 981
 - livraddict : https://www.livraddict.com/biblio/livre/le-clan-bennett-tome-1-le-chant-du-loup.html
-- pourquoi : Note de reco : 5/10. Dans tes envies Livraddict, noté 17,7. Plus d'intrigue que La Maison au milieu de la mer céruléenne (13).
+- pourquoi : Note de reco : 5/10. Dans tes envies Livraddict, noté 17,7. Attention : du même auteur, La Maison au milieu de la mer céruléenne n'a eu que 13. Celui-ci a plus d'intrigue.
 
 ### Katie
 - id : l-katie
@@ -728,7 +728,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 1019
 - lecteurs : 1503
 - pages : 377
-- pourquoi : Note de reco : 7/10. Déjà sur ton Kindle. Grimaldi, dont tu as lu Il nous restera ça (15). Une lecture douce entre deux polars.
+- pourquoi : Note de reco : 7/10. Déjà sur ton Kindle. De Grimaldi, Il nous restera ça a eu 15 : correct, sans plus. Une lecture douce entre deux polars.
 
 ### Il est grand temps de rallumer les étoiles
 - id : l-rallumer-les-etoiles
@@ -745,7 +745,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 2600
 - lecteurs : 3805
 - pages : 387
-- pourquoi : Note de reco : 7/10. Déjà sur ton Kindle. Grimaldi en version road trip, pour alterner avec les thrillers.
+- pourquoi : Note de reco : 7/10. Déjà sur ton Kindle. Pour alterner avec les thrillers. De Grimaldi, Il nous restera ça a eu 15 : correct, sans plus.
 
 ### Et toujours les forêts
 - id : l-et-toujours-les-forets
@@ -955,7 +955,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 2148
 - lecteurs : 3094
 - livraddict : https://www.livraddict.com/biblio/livre/tout-le-bleu-du-ciel-1.html
-- pourquoi : Note de reco : 7,5/10. Dans tes envies Livraddict, noté 17,7. Un roman d'émotion, celui de Da Costa que tu veux lire en premier. Tu as mis 14 à Avant toi et 17 à Chère Ella.
+- pourquoi : Note de reco : 7,5/10. Dans tes envies Livraddict, noté 17,7. Un roman d'émotion, celui de Da Costa que tu veux lire en premier. Tu as mis 17 à Chère Ella, mais 14 à Avant toi.
 
 ### Le Tueur de l'ombre
 - id : l-tueur-de-l-ombre
@@ -1065,7 +1065,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 213
 - lecteurs : 310
 - pages : 390
-- pourquoi : Note de reco : 6/10. Déjà sur ton Kindle. Bussi, auteur de Nymphéas noirs (14). Plus court et plus direct.
+- pourquoi : Note de reco : 6/10. Déjà sur ton Kindle. Attention : de Bussi, Nymphéas noirs n'a eu que 14. Plus court et plus direct.
 
 ### The Night Circus (Le Cirque des rêves)
 - id : l-night-circus
@@ -1139,7 +1139,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 316
 - lecteurs : 477
 - livraddict : https://www.livraddict.com/biblio/livre/journal-d-un-assasynth-tome-1-defaillances-systemes.html
-- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict. Très court (149 pages). Tu as mis 15 à Seul sur Mars. Existe en français.
+- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict. Très court (149 pages). En SF spatiale, tu as mis 19 à Projet Dernière Chance, mais 15 à Seul sur Mars. Existe en français.
 
 ### Les Rivières pourpres
 - id : l-rivieres-pourpres
@@ -1215,7 +1215,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 152
 - lecteurs : 216
 - livraddict : https://www.livraddict.com/biblio/livre/spin.html
-- pourquoi : Note de reco : 7,5/10. Dans tes envies Livraddict. SF à grand concept. Tu as mis 17 à Dark Matter et 15 à Récursion.
+- pourquoi : Note de reco : 7,5/10. Dans tes envies Livraddict. SF à grand concept. Tu as mis 17 à Dark Matter, mais 15 à Récursion.
 
 ### La Ballade de Lila K
 - id : l-lila-k
@@ -1250,7 +1250,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 1
 - lecteurs : 2
 - stats : Livraddict
-- pourquoi : Note de reco : 5,5/10. Déjà sur ton Kindle. La suite d'Uluru, que tu as lu (14).
+- pourquoi : Note de reco : 5,5/10. Déjà sur ton Kindle. La suite d'Uluru, qui n'a eu que 14.
 
 ### Le Guide du voyageur galactique
 - id : l-h2g2
@@ -1278,7 +1278,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
 - ordre : 65
-- pourquoi : Note de reco : 6,5/10. Déjà sur ton Kindle. Un thriller français très sombre. Tu as mis 15 à Toutes blessent, la dernière tue, et tu n'évites pas les histoires dures.
+- pourquoi : Note de reco : 6,5/10. Déjà sur ton Kindle. Un thriller français très sombre. Tu n'évites pas les histoires dures, mais Toutes blessent, la dernière tue n'a eu que 15.
 
 ### Le Crime de l'Orient-Express
 - id : l-orient-express
@@ -1436,7 +1436,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 556
 - lecteurs : 976
 - pages : 571
-- pourquoi : Note de reco : 9/10. Même série que La Faille (18) et Gataca (15). Si tu veux suivre l'ordre, il te manque les tomes 3 à 5, dont Atomka.
+- pourquoi : Note de reco : 9/10. Même série que La Faille (18), mais Gataca n'a eu que 15. Si tu veux suivre l'ordre, il te manque les tomes 3 à 5, dont Atomka.
 
 ### La Nuit des temps
 - id : l-la-nuit-des-temps
@@ -1487,7 +1487,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 907
 - lecteurs : 1298
 - pages : 294
-- pourquoi : Note de reco : 6/10. Giebel, c'est 15 pour Toutes blessent, la dernière tue et 14 pour Glen Affric. Celui-ci est bien plus court.
+- pourquoi : Note de reco : 6/10. Attention, Giebel ne t'a pas emballé : 15 pour Toutes blessent, la dernière tue, et 14 pour Glen Affric. Celui-ci est bien plus court.
 
 ### Dans les brumes de Capelans (Victor Coste, tome 4)
 - id : l-brumes-de-capelans
@@ -1504,7 +1504,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 551
 - lecteurs : 784
 - pages : 422
-- pourquoi : Note de reco : 7,5/10. La suite de Code 93 (16) et Territoires (14). À lire après Surtensions, le tome 3, que tu n'as pas encore lu.
+- pourquoi : Note de reco : 7,5/10. La suite de Code 93 (16), mais Territoires n'a eu que 14. À lire après Surtensions, le tome 3, que tu n'as pas encore lu.
 
 ### Les Heures fragiles
 - id : l-les-heures-fragiles
@@ -1521,7 +1521,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 632
 - lecteurs : 934
 - pages : 328
-- pourquoi : Note de reco : 6,5/10. Grimaldi, c'est 15 pour Il nous restera ça. Une pause entre deux thrillers.
+- pourquoi : Note de reco : 6,5/10. De Grimaldi, Il nous restera ça a eu 15 : correct, sans plus. Une pause entre deux thrillers.
 
 ### Perdus sur la lune
 - id : l-perdus-sur-la-lune
@@ -1538,7 +1538,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 9
 - lecteurs : 10
 - pages : 355
-- pourquoi : Note de reco : 7/10. De la SF spatiale côté thriller. Tu as mis 15 à Seul sur Mars. Seulement 9 votes : un pari.
+- pourquoi : Note de reco : 7/10. De la SF spatiale côté thriller. Tu as mis 19 à Projet Dernière Chance, mais 15 à Seul sur Mars. Seulement 9 votes : un pari.
 
 ### Omnivore
 - id : l-omnivore
@@ -2245,7 +2245,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 77
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/slow-horses.html
-- pourquoi : Note de reco : 7/10. Pour l'amateur du Bureau des Légendes. 8,4 sur IMDb.
+- pourquoi : Note de reco : 7/10. Tu as mis 17 au Bureau des légendes. 8,4 sur IMDb.
 
 ### From
 - id : s-from
@@ -2413,7 +2413,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 179
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/the-residence.html
-- pourquoi : Note de reco : 4,5/10. Une enquête drôle avec plein de suspects, pour l'amateur de Loups Garous (18). Mais À couteaux tirés t'avait laissé mitigé. L'enquête se boucle en une saison. 7,7 sur IMDb.
+- pourquoi : Note de reco : 4,5/10. Une enquête drôle avec plein de suspects. Tu as mis 18 à Loups Garous, mais À couteaux tirés t'avait laissé mitigé. L'enquête se boucle en une saison. 7,7 sur IMDb.
 
 ### Adolescence
 - id : s-adolescence
@@ -2799,7 +2799,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 387
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/incendies.html
-- pourquoi : Note de reco : 7,5/10. Avant Prisoners et Premier contact (18 tous les deux). 8,3 sur IMDb.
+- pourquoi : Note de reco : 7,5/10. De Villeneuve, tu as mis 18 à Prisoners et à Premier contact, mais 14 à Dune et 13 à Sicario. 8,3 sur IMDb.
 
 ### Memories of Murder
 - id : f-memories-of-murder
@@ -2824,14 +2824,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar, drame
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 8
+- ordre : 3
 - durée : 114
 - plateformes : Paramount+
 - moyenne : 14,6
 - votes : 448
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/gone-baby-gone.html
-- pourquoi : Note de reco : 7/10. Tu as mis 16 à Mystic River et 18 à Prisoners. 7,6 sur IMDb.
+- pourquoi : Note de reco : 8,5/10. Tu as mis 18 à Shutter Island et 16 à Mystic River, tirés du même romancier. 7,6 sur IMDb.
 
 ### L'Accusé (Contratiempo)
 - id : f-contratiempo
@@ -2861,7 +2861,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 203
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/triangle.html
-- pourquoi : Note de reco : 6/10. Tu as mis 18 à Predestination et 15 à Coherence. 6,9 sur IMDb.
+- pourquoi : Note de reco : 6/10. Tu as mis 18 à Predestination, mais 15 à Coherence. 6,9 sur IMDb.
 
 ### Annihilation
 - id : f-annihilation
@@ -2877,7 +2877,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 808
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/annihilation.html
-- pourquoi : Note de reco : 6/10. Par le réalisateur d'Ex Machina. Tu as mis 18 à Premier contact. 6,8 sur IMDb.
+- pourquoi : Note de reco : 5/10. Par le réalisateur d'Ex Machina (16). Tu as mis 18 à Premier contact. 6,8 sur IMDb.
 
 ### Blade Runner 2049
 - id : f-blade-runner-2049
@@ -2886,14 +2886,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Science-fiction
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 5
+- ordre : 8
 - durée : 164
 - plateformes : Prime Video, HBO Max
 - moyenne : 14,7
 - votes : 1050
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/blade-runner-2049.html
-- pourquoi : Note de reco : 7/10. Villeneuve encore. Tu as vu le premier Blade Runner, mais pas la suite. 8,0 sur IMDb.
+- pourquoi : Note de reco : 6/10. De Villeneuve, tu as mis 18 à Prisoners et à Premier contact, mais 14 à Dune. Attention : le premier Blade Runner n'a eu que 11. 8,0 sur IMDb.
 
 ### Everything Everywhere All at Once
 - id : f-eeaao
@@ -2918,14 +2918,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar, western
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 3
+- ordre : 5
 - durée : 102
 - plateformes : Prime Video
 - moyenne : 14,6
 - votes : 292
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/cine/comancheria.html
-- pourquoi : Note de reco : 8,5/10. Un polar sec et court. Tu as mis 15 à No Country for Old Men. 7,6 sur IMDb.
+- pourquoi : Note de reco : 7/10. Un polar sec et court. Tu as mis 17 à Perfect Sense, du même réalisateur, mais seulement 13 à Sicario, du même scénariste. Dans ce genre, No Country for Old Men a eu 15. 7,6 sur IMDb.
 
 ### Mademoiselle
 - id : f-mademoiselle
@@ -2936,4 +2936,4 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - lot : 2026-11-28
 - ordre : 7
 - durée : 145
-- pourquoi : Note de reco : 7/10. Par le réalisateur d'Old Boy. 8,1 sur IMDb.
+- pourquoi : Note de reco : 7/10. Attention : Old Boy, du même réalisateur, n'a eu que 14. 8,1 sur IMDb.

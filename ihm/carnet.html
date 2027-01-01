@@ -1038,7 +1038,7 @@ const SCORE_PROMPT = (profil, works) => `Tu conseilles Jérémy en livres, films
 <profil>
 ${profil}
 </profil>
-Pour chaque œuvre ci-dessous, donne une note de recommandation sur 10 pour lui, sans complaisance (9-10 : coup de cœur probable ; 7-8 : très bon choix ; 5-6 : moyen ; en dessous : peu pour lui), et 2 ou 3 phrases très courtes en français qui la justifient par ses notes et des comparaisons directes (« Tu as mis 18 à X. »), jamais « Si tu as aimé X » ni « Pour qui a aimé X ».
+Pour chaque œuvre ci-dessous, donne une note de recommandation sur 10 pour lui, sans complaisance (9-10 : coup de cœur probable ; 7-8 : très bon choix ; 5-6 : moyen ; en dessous : peu pour lui), et 2 ou 3 phrases très courtes en français qui la justifient par ses notes et des comparaisons directes (« Tu as mis 18 à X. »), jamais « Si tu as aimé X » ni « Pour qui a aimé X ». Ne cite comme argument positif que ses notes de 16 ou plus, et signale une note basse sur une œuvre proche (« mais seulement 13 à Y »).
 Zéro spoil : ne décris jamais l'intrigue, le point de départ ni les personnages.
 Si le profil montre qu'il a déjà vu ou lu l'œuvre, mets "deja": true.
 Réponds uniquement avec ce JSON : {"items":[{"i":0,"score":7.5,"why":["phrase","phrase"],"deja":false}]}

@@ -70,11 +70,11 @@ Test sur les séries déjà notées, en cachant chaque fois la note à deviner :
 
 # Films
 
-Tirés de 701 films notés (22/12/2026), avec leur note IMDb et leur réalisateur (`data/seriebox/imdb_films.tsv`). Moyenne 14,4, dont 13 % à 17 et plus. Calcul : `python3 scripts/noter_films_livres.py` (`test`, `notes`, `appliquer`), entrées dans `data/notation_films.tsv`.
+Tirés de 701 films notés (22/12/2026), avec leur note IMDb, leur réalisateur et leurs scénaristes (`data/seriebox/imdb_films.tsv`). Moyenne 14,4, dont 13 % à 17 et plus. Calcul : `python3 scripts/noter_films_livres.py` (`test`, `notes`, `appliquer`), entrées dans `data/notation_films.tsv`.
 
 - **La note IMDb compte plus que le genre.** Sous 6,5, presque jamais de coup de cœur ; à 8,5 et plus, 38 % de notes à 17 et plus.
 - **Genres** : policier et biographie un peu au-dessus ; comédies policières et horrifiques, animation et comédies dramatiques en dessous.
-- **Réalisateur** : on ajoute l'écart habituel entre mes notes pour ses films et la note attendue.
+- **Réalisateur et scénaristes** : on ajoute l'écart habituel entre mes notes pour leurs films et la note attendue. Scénaristes ajoutés le 01/01/2027 (remarque sur *Comancheria* : 13 à *Sicario*, du même scénariste) : le test à l'aveugle s'améliore un peu (erreur de 1,32 à 1,31).
 - **Films d'avant 1960** : jamais proposés (dit le 01/01/2027).
 - **Non testé** : +0,5 pour les films à twist et +0,5 pour les polars, parce que je les aime.
 - **Test à l'aveugle** : 30 % de 17 et plus dans le quart le mieux classé, 2 % dans le dernier. Erreur moyenne de 1,3 point sur 20, contre 1,5 en donnant toujours ma moyenne.
