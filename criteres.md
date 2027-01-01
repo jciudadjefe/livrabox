@@ -91,3 +91,5 @@ Tirés de 82 livres notés (22/12/2026) : *Harry Potter*, *Lastman* et *Ramirez*
 - **Test à l'aveugle** (auteur et moyenne seulement) : 43 % de 17 et plus dans le quart le mieux classé, 5 % dans le dernier. Les deux quarts du milieu ne se distinguent pas, et l'erreur moyenne est presque la même qu'en donnant toujours ma moyenne (1,40 contre 1,43). La grille est donc **fragile** : elle repère surtout les auteurs sûrs et les livres à éviter.
 
 Les notes sur 10 suivent la même échelle que les séries : 14/20 donne 5, chaque point en plus ajoute 1,6, plafond à 9.
+- **Films français** : −0,5 (`francais`), « pas trop » son truc (dit le 01/01/2027). Ses notes vont dans ce sens, mais de peu : 14,3 de moyenne sur 130 films français, contre 14,6 pour les autres. Rien pour les séries françaises, qui lui réussissent.
+- **Notes revues de mémoire** : `data/notes_corrigees.tsv`, appliquées par `scripts/bibliotheque.py` sans toucher aux exports.

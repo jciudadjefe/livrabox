@@ -85,6 +85,19 @@ def livres(path):
     return out
 
 
+def corriger(data, chemin="data/notes_corrigees.tsv"):
+    """Notes revues de mémoire par Jérémy, sans toucher aux exports. Ignorées dès que l'export change de note."""
+    if not os.path.exists(chemin):
+        return
+    for l in open(chemin, encoding="utf-8"):
+        if l.startswith("#") or not l.strip():
+            continue
+        kind, titre, avant, apres, _ = l.rstrip("\n").split("\t")
+        for x in data[kind]:
+            if x["t"] == titre and x.get("note") == num(avant):
+                x["note"] = num(apres)
+
+
 def main():
     dest = sys.argv[1] if len(sys.argv) > 1 else "data/bibliotheque.json"
     src = {k: latest(p) for k, p in {
@@ -95,6 +108,7 @@ def main():
     data["films"] = films(src["films"]) if src["films"] else []
     data["livres"] = livres(src["livres"]) if src["livres"] else []
     data["wishlist"] = livres(src["wishlist"]) if src["wishlist"] else []
+    corriger(data)
     with open(dest, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
     print(dest, {k: len(v) for k, v in data.items() if isinstance(v, list)}, os.path.getsize(dest), "octets")
