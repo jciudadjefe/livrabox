@@ -333,7 +333,27 @@ function saveDoc(coll, item, fields){
 }
 function isOwned(r){ return r.owned != null ? !!r.owned : /kindle/i.test(r.source || ""); }
 function genresOf(r){ return (r.genre || "").split(/[,·\/]/).map(g => g.trim()).filter(g => g && !/^\d/.test(g)).map(g => g[0].toUpperCase() + g.slice(1).toLowerCase()); }
-function setFilt(k, v){ filt[k] = v; try { localStorage.setItem("suivi-filtres", JSON.stringify(filt)); } catch(e){} render(); }
+// Filtres Séries et Films : si un choix ne laisse aucun titre, on décoche les autres filtres qui le bloquent (jamais le dernier coché).
+let lastFilt = null, relaxMsg = "";
+const SF_LAB = {splats:"plateformes", sstat:"statut", spop:"popularité", sgenre:"genre", sdvd:"DVD"};
+function sfOn(f, k, kind){ return k === "splats" ? (f.splats||[]).length > 0 : k === "sstat" ? kind === "serie" && !!f.sstat : !!f[k]; }
+function sfMatch(r, kind, f){
+  return (!sfOn(f,"sstat",kind) || (f.sstat === "fin") === isEnded(r))
+    && (!f.sdvd || (f.sdvd === "oui" ? r.dvd === "oui" : dvdToCheck(r)))
+    && (!f.sgenre || genresOf(r).includes(f.sgenre))
+    && (!sfOn(f,"splats",kind) || platOf(r).some(p => f.splats.includes(p)))
+    && (!f.spop || (r.votes||0) >= 100);
+}
+function relaxFilters(items, kind){
+  if (!items.length || !loaded.recos || mdState === "wait" || items.some(r => sfMatch(r, kind, filt))) return;
+  const on = Object.keys(SF_LAB).filter(k => sfOn(filt, k, kind)), others = on.filter(k => k !== lastFilt);
+  const without = ks => Object.assign({}, filt, Object.fromEntries(ks.map(k => [k, null])));
+  const drop = [...others.map(k => [k]), others, on].find(ks => ks.length && items.some(r => sfMatch(r, kind, without(ks)))) || on;
+  filt = without(drop);
+  try { localStorage.setItem("suivi-filtres", JSON.stringify(filt)); } catch(e){}
+  relaxMsg = "Filtre décoché : " + drop.map(k => SF_LAB[k]).join(", ") + ". Aucun titre ne correspondait à tous tes choix à la fois.";
+}
+function setFilt(k, v){ filt[k] = v; lastFilt = k; relaxMsg = ""; try { localStorage.setItem("suivi-filtres", JSON.stringify(filt)); } catch(e){} render(); }
 // Plateformes proposées en filtre : Canal+ (formule Sport Premium, sans le catalogue « Canal+ Séries »), Prime Video, et Netflix à titre indicatif.
 // La plateforme se lit avant la parenthèse : « HBO Max (ou option HBO Max sur Prime Video) » est HBO Max, pas Prime.
 const MY_KEYS = {canal:"Canal+", prime:"Prime Video", netflix:"Netflix"};
@@ -1287,11 +1307,10 @@ function render(){
         const act = items.filter(r => !DONE_RECO.has(r.status) && r.status !== "en_cours");
         const visible = act;
         const hidden = [];
+        relaxFilters(visible, kind);
         kids.push(seriesBar(visible, kind));
-        shown = visible.filter(r => (kind !== "serie" || !filt.sstat || (filt.sstat === "fin") === isEnded(r))
-          && (!filt.sdvd || (filt.sdvd === "oui" ? r.dvd === "oui" : dvdToCheck(r)))
-          && (!filt.sgenre || genresOf(r).includes(filt.sgenre)) && (!(filt.splats||[]).length || platOf(r).some(p => filt.splats.includes(p)))
-          && (!filt.spop || (r.votes||0) >= 100));
+        if (relaxMsg) kids.push(el("div",{class:"scale",role:"status"}, relaxMsg));
+        shown = visible.filter(r => sfMatch(r, kind, filt));
         shown.sort((a,b) => (a.status === "en_cours" ? 0 : 1) - (b.status === "en_cours" ? 0 : 1) || scoreOf(b) - scoreOf(a) || (b.votes||0) - (a.votes||0));
         shown = shown.concat(items.filter(r => DONE_RECO.has(r.status)));
         if (hidden.length){
@@ -1342,7 +1361,7 @@ function listen(coll, key){
 function isTyping(){ const a = document.activeElement; return a && (a.tagName === "TEXTAREA" || (a.tagName === "INPUT" && a.type !== "button")) && a.value; }
 document.addEventListener("focusout", () => setTimeout(()=>{ if (pending && !isTyping()){ pending = false; render(); } }, 400));
 
-window.addEventListener("hashchange", render);
+window.addEventListener("hashchange", () => { relaxMsg = ""; lastFilt = null; render(); });
 // Le menu garde sa position quand on change d'onglet (et après un rechargement de la page)
 (() => { const nv = document.getElementById("tabs");
   try { const x = Number(sessionStorage.getItem("suivi-nav-x")); if (x) nv.scrollLeft = x; } catch(e){}
