@@ -58,7 +58,7 @@ Demande de Jérémy (01/01/2027) : ne plus rater une course avancée ou déplac�
 
 ## Sources
 
-- Biathlon et ski de fond : proxcskiing.com (programmes, classements, changements d'horaires), nordicmag.info, equipe-france.fr (place de tous les Français), ski-biathlon.fr, guide-ski.fr, biathlon.live. Chaînes du jour : matchs.tv/jour/2-janvier/ (horaires parfois périmés). TV : biathlon sur La Chaîne L'Équipe et Eurosport ; ski de fond sur Eurosport et HBO Max (option Sport).
+- Biathlon et ski de fond : proxcskiing.com (programmes, classements, changements d'horaires), nordicmag.info, equipe-france.fr (place de tous les Français), ski-biathlon.fr, guide-ski.fr, biathlon.live. Chaînes du jour : matchs.tv/jour/2-janvier/ (horaires parfois périmés). TV : biathlon sur La Chaîne L'Équipe et Eurosport ; ski de fond sur Eurosport. Jérémy a Eurosport 1 et 2 avec son Canal+ Sport, mais pas HBO Max (01/01/2027) : n'indique HBO Max que si c'est la seule diffusion, avec « pas dans tes abonnements », et préfère les courses qu'il peut voir.
 - F1 : FIA, autosport.com, crash.net. MotoGP : motogp.com, crash.net. IndyCar : indycar.com, racer.com. WEC / ELMS : fiawec.com, sportscar365.com, rnt-motorsports.com, pitdebrief.com.
 - Cyclo-cross : ucicyclocrossworldcup.com, cyclo-cross.fr. Formule E : fiaformulae.com. Près de Niort : ffmoto.org, ffsa.org, 24h-lemans.com, tourisme-vienne.com.
 - Les vidéos « MotoGP HIGHLIGHTS » sortent avec des semaines de retard. Auteur d'une vidéo : youtube.com/oembed.
