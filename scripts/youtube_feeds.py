@@ -93,18 +93,17 @@ DECOUVERTES = {
     "L'Œil du Paddock": ("UCoUAvoveOaQkrrHRnZVppmA", "sport auto"),
     "Urbexploreur": ("UCD4mPfLOVQYWshf9EPwycGw", "exploration"),
     # 01/01/2027 : aucune vidéo de la liste ne le tentait. Chaînes plus proches de ce qu'il regarde vraiment
-    # (défis entre potes, humour, auto, jeu vidéo, course à pied). À regarder avant les précédentes.
-    "Sylvain Lyve": ("UCB9gfNOymNLIm5J8lf4MhtA", "auto, humour"),
+    # (défis entre potes, humour, course à pied). À regarder avant les précédentes.
     "Natoo": ("UCtihF1ZtlYVzoaj_bKLQZ-Q", "humour, défi"),
     "Elian Ventre": ("UCdzO9mE0Fthril_5U0sn6zQ", "humour, défi"),
-    "madroz": ("UCFSvX2oTCfUrxKovzDggwgQ", "défi, coulisses"),
-    "TERO": ("UCvs886SjTVAUojZxDrfmF4w", "jeu vidéo, mystère"),
-    "Nuja": ("UCQHlzESFO2Yxc6pviTIvknw", "jeu vidéo, speedrun"),
-    "Mush": ("UCKygYscyPCRhDQmJmR4mOiQ", "esport, portraits"),
-    "Monsieur Plouf": ("UCrt_PUTF9LdJyuDfXweHwuQ", "jeu vidéo, humour"),
     "Simon Puech": ("UCMQSwUNSnMOP4IRysfeg8EA", "enquêtes légères"),
+    # Même soir : Sylvain Lyve, TERO et Nuja refusés ; il choisit des gens qui le font rire (Maxime Biaggi, Joyca).
+    "Maxime Biaggi": ("UCwsttsWPse6KzUzUbQDGRPA", "humour, défi"),
+    "Djilsi": ("UCEUZRSYr1a2hnBfnpWslFeQ", "humour, défi"),
+    "THEODORT": ("UC3TmGiSjX2Ix3qTjUnIIv4g", "humour, défi"),
+    "Mcfly et Carlito": ("UCDPK_MTu3uTUFJXRVcTJcEw", "humour"),
+    "GOTAGA": ("UCCFqUJYKT97UerMmb6DM0bw", "humour, défi"),
     "Mathieu Blanchard": ("UCEfnxfmu97bdAm1HI3xWoiQ", "course à pied, films"),
-    "Tev - Ici Japon": ("UCeGEv5MBdmGMgZFPrAlEmFA", "voyage, défi"),
 }
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
 
