@@ -94,7 +94,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 
 **Envie de découvertes** (25/12/2026) : je veux des youtubeurs différents, pas plusieurs vidéos des mêmes chaînes. Une seule vidéo par chaîne à la fois. Pas de reportage télé d'une heure (« Huissiers, saisies, expulsions », Immersion : non). Pas de sujet déjà traité par mes chaînes (Cicada 3301, déjà vu chez Feldup). J'arrive à ouvrir le lien de la playlist dans l'appli YouTube : ce format me va.
 
-**Recos YouTube** : je ne veux pas qu'on me propose les vidéos de mes abonnements, je les vois déjà. Je veux des vidéos de chaînes que je ne suis pas, choisies d'après mes goûts. Pas plus d'environ 25 vidéos à voir en même temps (12/12/2026) : mieux vaut remplacer les moins pertinentes par de meilleures que d'en ajouter.
+**Recos YouTube** : je ne veux pas qu'on me propose les vidéos de mes abonnements, je les vois déjà. Je veux des vidéos de chaînes que je ne suis pas, choisies d'après mes goûts. Pas plus d'environ 25 vidéos à voir en même temps (12/12/2026) : mieux vaut remplacer les moins pertinentes par de meilleures que d'en ajouter. 01/01/2027 : les recos actuelles ne me plaisent pas trop, et j'ai déjà d'autres vidéos à regarder.
 
 ### Podcasts (27/12/2026)
 
@@ -112,6 +112,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Les livres avec trop de personnages** : j'ai mis 16 au *Sang des innocents* (S. A. Cosby, fini fin novembre 2026, book club « USA »). Je l'ai bien aimé, mais il y avait beaucoup trop de personnages secondaires nommés (le fleuriste, la voisine, le boucher…) et j'étais perdu sur qui était qui, au point d'avoir oublié le dénouement deux semaines après. Éviter les romans chorals ou à très grande distribution.
 - **Silo** (Hugh Howey) : abandonné (novembre 2026). Trop long, l'histoire n'avançait pas, je m'ennuyais et je me forçais à lire.
 - **Les livres anciens** (27/12/2026) : *1984*, vraiment pas aimé. J'ai l'impression qu'aucun livre ancien ne m'a plu pour l'instant, mais je reste ouvert à en tenter un. (Contre-exemple dans mes notes : *Des fleurs pour Algernon*, 1966, 17.)
+- **Les livres scientifiques et documentaires** (01/01/2027) : pas envie en ce moment, je veux de la fiction (un roman à base de science, oui). *Le Grand Bordel de l'évolution* (Léo Grasset) : c'était bien, mais l'histoire autour de l'auteur me gêne ; je ne sais plus si je l'ai fini.
 - **Becky Chambers** : je n'aime pas. Ne plus me la proposer (22/12/2026). *L'Espace d'un an* ne m'a laissé aucun souvenir.
 - ***Dans la forêt*** (Jean Hegland, a priori ; acheté sur Kindle) : abandonné (décembre 2026), je ne compte pas le retenter (ma chérie l'a lu). Pour le thème faune et flore, je pense plutôt à du nature writing (« The Wild », titre à confirmer).
 - **Les suites sans le tome 1** : ne jamais me recommander un tome 2 ou plus si je n'ai pas lu le premier (remarque du 28/11/2026 sur *Il était deux fois*, tome 2 de la série Caleb Traskman de Thilliez). Recommander le tome 1 à la place.
@@ -190,12 +191,13 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Les Revenants* : voulais la commencer le 12/12/2026, mais elle n'est pas dans ma formule Canal+.
 - *Outreau, un cauchemar français* (Netflix, true crime) : arrêtée à 2 épisodes sur 4 (31/12/2026), faute d'accès à Netflix. Ce n'est pas un rejet.
 - *Le Chant du loup* (2019, François Civil) : vu avec ma chérie le 24/12/2026, **16-17** (16,5 retenu). Adoré : très prenant, très angoissant. L'émission *Legend* avec une « oreille d'or » de la Marine m'avait donné envie.
-- *Sirât* (Oliver Laxe, 2025, Canal+) : vu le 19/12/2026, pas encore noté. « Pas détestable, surprenant. » Je l'avais noté 3,5/10 en reco à cause de mes rejets du cinéma d'auteur provocant (Only God Forgives, The Substance) : c'était trop sévère, un film d'auteur sensoriel peut me surprendre.
+- *Sirât* (Oliver Laxe, 2025, Canal+) : vu le 19/12/2026, **14** « peut-être » (01/01/2027). « Pas détestable, surprenant. » Je l'avais noté 3,5/10 en reco à cause de mes rejets du cinéma d'auteur provocant (Only God Forgives, The Substance) : c'était trop sévère, un film d'auteur sensoriel peut me surprendre.
 - *Changer l'eau des fleurs* (Jeunet, 2026) : vu au cinéma en décembre 2026, **13** (27/12/2026). Sympa, mais trop : rebondissement sur rebondissement, l'impression d'être dans un film américain. En livre, ça aurait peut-être mieux marché. Ma chérie emprunte aussi des livres et des DVD à la bibliothèque. Je cherche un lecteur DVD pour ma télé Samsung (27/12/2026).
 - **Au ciné** : je vais au CGR Niort et au Moulin du Roc ; je veux l'affiche notée pour moi, filtrable par jour, heure et VF/VOSTFR (19/12/2026). Dans Suivi Médias, je ne veux pas de compteur à côté des onglets, et le menu ne doit pas bouger quand je change d'onglet.
 - **Films au ciné cochés** (19/12/2026) : *Karma* vu (15). *Jupiter* : 13 de mémoire (à vérifier sur Seriebox), bien mais un peu déçu, il n'y a pas de fin. *Dune : Troisième partie*, non : le premier était trop politique et trop long. *Avengers: Doomsday* : pas intéressé (raison à demander).
-- *Loups Garous* saison 3 (Canal+) : en cours, 1 épisode vu (remise « en cours » dans le Suivi Médias le 27/12/2026). J'ai « giga envie » de la binge-watcher (saisons 1 et 2 notées 18). 01/01/2027 : 3-4 épisodes vus, « trop bien, vraiment j'adore ». Sortie d'un épisode par semaine, ce qui me frustre : j'ai envie de la dévorer.
-- *Spotless* : marquée « en cours » dans le Suivi Médias (27/12/2026), pas encore d'avis.
+- *Loups Garous* saison 3 (Canal+) : en cours, 1 épisode vu (remise « en cours » dans le Suivi Médias le 27/12/2026). J'ai « giga envie » de la binge-watcher (saisons 1 et 2 notées 18). 01/01/2027 : 3-4 épisodes vus, « trop bien, vraiment j'adore ». Encore un épisode vu l'après-midi du 01/01, « vraiment bien » : je suis à jour. Sortie d'un épisode par semaine, ce qui me frustre : j'ai envie de la dévorer.
+- *Spotless* : marquée « en cours » dans le Suivi Médias (27/12/2026). 1 épisode vu, « ça avait l'air cool » (01/01/2027).
+- **Livres que je relirais demain** (01/01/2027) : *Hidden Pictures* (17), vu en promo Kindle en anglais, pour comprendre comment tout se mettait en place, et *Projet Dernière Chance* (19), même si je l'ai lu il n'y a pas longtemps. Pas de 3e en tête.
 - *Le Boyfriend* (McFadden) : pas en ce moment, à reproposer fin mars 2027 (27/12/2026).
 - *Dark* : revisionnage arrêté (31/12/2026), faute d'accès à Netflix. Ce n'est pas un rejet : la série reste à 19.
 - YouTube : regarde la vidéo de Bazar du Grenier où ils jouent un Jedi (12/12/2026), alors que le JDR *Cyberpunk* de la même chaîne avait été skippé.
