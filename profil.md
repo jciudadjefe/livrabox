@@ -183,7 +183,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Jurassic Park* (Crichton) : pas envie du livre, le film m'a beaucoup ennuyé (22/12/2026). Les dinosaures, ce n'est pas mon délire. Je préfère lire un livre qui a donné un film, plutôt qu'un livre tiré d'un film.
 - *Incendies* (Villeneuve) : envie de le voir (Suivi Médias, décembre 2026).
 - *Sur la route de Madison* (Clint Eastwood, 1995) : vu le 26/12/2026, **16**. Assez émouvant, « c'était cool » : les films d'émotion sobres me réussissent.
-- *The Devil's Hour* (Prime Video) : commencée, 1 épisode vu, « très cool » (25/12/2026). *The Missing* me tentait aussi.
+- *The Devil's Hour* (Prime Video) : commencée, 1 épisode vu, « très cool » (25/12/2026). *The Missing* me tentait aussi. À regarder plutôt le soir, pour son côté un peu horrifique (01/01/2027).
 - *Steins;Gate* : peut-être un jour, mais pas envie d'un animé en ce moment (22/12/2026). Mise de côté jusqu'au 22/03/2027.
 - *Atomka* (Thilliez) : je veux l'acheter, mais j'attends une promo Kindle. *Vertige* : déjà acheté (22/12/2026).
 - *Memories of Murder* et *Comancheria* : je ne les connais pas, donc pas d'avis (22/12/2026).
