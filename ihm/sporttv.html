@@ -126,6 +126,9 @@ details.past summary{cursor:pointer;color:var(--muted);font-size:14px;padding:6p
 .disc .it.muted{opacity:.5}
 .disc .meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
 .disc .meta .when{font-family:var(--mono);font-size:12.5px}
+.disc .fiche{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:4px 0;padding:8px 10px;background:var(--surface-2);border-radius:6px;font-size:13.5px}
+.disc .fiche dt{color:var(--muted)}
+.disc .fiche dd{margin:0;min-width:0}
 .disc .acts{justify-content:flex-start;margin-top:4px}
 .disc-tally{font-size:13px;color:var(--muted);margin:10px 0 0}
 :root{--disc:#6f7d00}
@@ -409,6 +412,11 @@ var DISC_LBL={want:"Ça me tente",yes:"Vu",skip:"Pas dispo",no:"Pas envie"};
 function discKey(it){return "decouverte|"+it.id;}
 function discState(it){var v=seen[discKey(it)];if(v===true)return "yes";return (v==="want"||v==="skip"||v==="no")?v:"";}
 function discEnd(it){var d=t(it.start);if(!d)return 0;return d.getTime()+(it.dateOnly?86400000:(it.durationMin||120)*60000);}
+// petite fiche pour un sport qu'il ne connaît pas ; ces champs ne sont jamais masqués, donc sans résultat ni classement en cours
+function ficheHtml(it){
+  var L=[["Durée",it.duree],["Pour la France",it.enjeu],["À suivre",it.athletes],["Au départ",it.participants]].filter(function(x){return x[1];});
+  return L.length?'<dl class="fiche">'+L.map(function(x){return '<dt>'+x[0]+'</dt><dd>'+esc(x[1])+'</dd>';}).join("")+'</dl>':"";
+}
 function discoverHtml(now){
   var D=content.discover; var all=(D&&D.items)||[];
   var items=all.filter(function(it){var d=t(it.start);if(!d)return false;
@@ -427,7 +435,7 @@ function discoverHtml(now){
     else if(begun) acts=b("no","Pas envie",1)+b("skip","Pas dispo",1)+b("yes","Vu");
     else acts=b("no","Pas envie",1)+b("want","Ça me tente");
     var links=(it.links||[]).map(link).filter(Boolean).join("");
-    return '<div class="it'+(st==="no"?' muted':'')+'"><span class="tag">'+esc(it.sport||"")+'</span><h3>'+esc(it.name)+'</h3><div class="meta"><span class="when">'+esc(when(it))+'</span>'+(it.place?'<span>'+esc(it.place)+'</span>':'')+(it.tv?'<span>TV : <span class="tv">'+esc(it.tv)+'</span></span>':'')+'</div>'+(it.why?'<div class="why">'+esc(it.why)+'</div>':'')+(it.note?'<div class="why">'+esc(it.note)+'</div>':'')+(st==="no"?'':(links?'<div class="links" style="display:flex;flex-wrap:wrap;gap:6px">'+links+'</div>':''))+'<span class="acts">'+acts+'</span></div>';
+    return '<div class="it'+(st==="no"?' muted':'')+'"><span class="tag">'+esc(it.sport||"")+'</span><h3>'+esc(it.name)+'</h3><div class="meta"><span class="when">'+esc(when(it))+'</span>'+(it.place?'<span>'+esc(it.place)+'</span>':'')+(it.tv?'<span>TV : <span class="tv">'+esc(it.tv)+'</span></span>':'')+'</div>'+(it.why?'<div class="why">'+esc(it.why)+'</div>':'')+ficheHtml(it)+(it.note?'<div class="why">'+esc(it.note)+'</div>':'')+(st==="no"?'':(links?'<div class="links" style="display:flex;flex-wrap:wrap;gap:6px">'+links+'</div>':''))+'<span class="acts">'+acts+'</span></div>';
   }).join("")+'</div>';
   if(hiddenN) html+='<p class="disc-tally"><button class="btn ghost sm" data-reveal="disc">'+(revealed.disc?'Masquer les '+hiddenN+' « Pas dispo » / « Pas envie »':'Afficher les '+hiddenN+' masquées (« Pas dispo » / « Pas envie »)')+'</button></p>';
   var tally={};
