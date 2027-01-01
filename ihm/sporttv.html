@@ -128,7 +128,9 @@ details.past summary{cursor:pointer;color:var(--muted);font-size:14px;padding:6p
 .disc .meta .when{font-family:var(--mono);font-size:12.5px}
 .disc .fiche{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:4px 0;padding:8px 10px;background:var(--surface-2);border-radius:6px;font-size:13.5px}
 .disc .fiche dt{color:var(--muted)}
-.disc .fiche dd{margin:0;min-width:0;white-space:pre-line}
+.disc .fiche dd{margin:0;min-width:0}
+.disc .fiche dd div+div{margin-top:5px}
+.disc .fiche b{font-weight:600}
 .disc .acts{justify-content:flex-start;margin-top:4px}
 .disc-tally{font-size:13px;color:var(--muted);margin:10px 0 0}
 :root{--disc:#6f7d00}
@@ -415,7 +417,7 @@ function discEnd(it){var d=t(it.start);if(!d)return 0;return d.getTime()+(it.dat
 // petite fiche pour un sport qu'il ne connaît pas ; ces champs ne sont jamais masqués, donc sans résultat ni classement en cours
 function ficheHtml(it){
   var L=[["Durée",it.duree],["Pour la France",it.enjeu],["À suivre",it.athletes],["Au départ",it.participants]].filter(function(x){return x[1];});
-  return L.length?'<dl class="fiche">'+L.map(function(x){return '<dt>'+x[0]+'</dt><dd>'+esc(x[1])+'</dd>';}).join("")+'</dl>':"";
+  return L.length?'<dl class="fiche">'+L.map(function(x){return '<dt>'+x[0]+'</dt><dd>'+String(x[1]).split("\n").map(function(l){var i=x[0]==="À suivre"?l.indexOf(" : "):-1;return '<div>'+(i>0?'<b>'+esc(l.slice(0,i))+'</b>'+esc(l.slice(i)):esc(l))+'</div>';}).join("")+'</dd>';}).join("")+'</dl>':"";
 }
 function discoverHtml(now){
   var D=content.discover; var all=(D&&D.items)||[];
