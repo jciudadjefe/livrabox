@@ -42,8 +42,8 @@ def main():
     for i, d in recos_db.items():
         x = d["data"]
         if i in recos:
-            maj = {k: recos[i].get(k) for k in ("why", "order") if recos[i].get(k) != x.get(k)}
-            if "why" not in maj:  # l'ordre seul ne change rien à l'affichage
+            maj = {k: recos[i].get(k) for k in ("why", "order", "price", "priceDate") if recos[i].get(k) != x.get(k)}
+            if not maj.keys() & {"why", "price", "priceDate"}:  # l'ordre seul ne change rien à l'affichage
                 maj = {}
         else:  # fiche créée par la recherche, qui n'existe qu'en base
             why = re.sub(r"Note de reco : [\d,]+/10", f"Note de reco : {fr(calcul[i])}/10", x.get("why") or "") if i in calcul else x.get("why")
