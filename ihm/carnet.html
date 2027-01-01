@@ -315,7 +315,7 @@ function parseMd(text){
   return out.filter(r => r.id && /^[\w-]+$/.test(r.id));
 }
 // Le contenu vient du .md, l'état (statut, note, épisode vu) de la base.
-const STATE = ["status","note","comment","integre","progress","link","updatedAt","snoozeUntil"];
+const STATE = ["dvd","status","note","comment","integre","progress","link","updatedAt","snoozeUntil"];
 function mergeRecos(){
   if (!mdRecos){ recos = dbRecos; return; }
   const byId = new Map(dbRecos.map(d => [d.id, d]));
@@ -351,14 +351,14 @@ function seriesBar(items, kind){
   const grp = (lab, kids) => el("div",{class:"fgroup",role:"group","aria-label":lab}, el("div",{class:"fgroup-lab"}, lab), el("div",{class:"chips"}, kids));
   const plats = ["Canal+","Prime Video","Netflix"].filter(p => cnt(r => platOf(r).includes(p)));
   const sel = Array.isArray(filt.splats) ? filt.splats : [];
-  const any = sel.length || filt.sstat || filt.spop || filt.sgenre;
+  const any = sel.length || filt.sstat || filt.spop || filt.sgenre || filt.sdvd;
   const togP = p => () => setFilt("splats", sel.includes(p) ? sel.filter(x => x !== p) : sel.concat(p));
   const tv = ["Canal+","Prime Video"].filter(p => plats.includes(p));
   const tvOn = tv.length === 2 && sel.length === 2 && tv.every(p => sel.includes(p));
   const inSel = list => r => platOf(r).some(p => list.includes(p));
   return el("div",{class:"filters"},
     el("div",{class:"chips"},
-      fchip(!any, "Tous ("+items.length+")", () => { filt.splats = []; filt.sstat = filt.spop = filt.sgenre = null; setFilt("dispo", false); })),
+      fchip(!any, "Tous ("+items.length+")", () => { filt.splats = []; filt.sstat = filt.spop = filt.sgenre = filt.sdvd = null; setFilt("dispo", false); })),
     grp(kind === "serie" ? "Statut" : "Popularité", [
       kind === "serie" ? fchip(filt.sstat === "fin", "Terminées ("+cnt(isEnded)+")", tog("sstat","fin")) : null,
       kind === "serie" ? fchip(filt.sstat === "cours", "Encore en diffusion ("+cnt(r => !isEnded(r))+")", tog("sstat","cours")) : null,
@@ -366,6 +366,9 @@ function seriesBar(items, kind){
     plats.length ? grp("Plateformes (plusieurs choix possibles)", [
       tv.length === 2 ? fchip(tvOn, "📺 Ma télé : Canal+ et Prime ("+cnt(inSel(tv))+")", () => setFilt("splats", tvOn ? [] : tv.slice())) : null,
       ...plats.map(p => fchip(sel.includes(p), p+" ("+cnt(r => platOf(r).includes(p))+")", togP(p)))]) : null,
+    grp("DVD à la médiathèque", [
+      fchip(filt.sdvd === "oui", "📀 À emprunter ("+cnt(r => r.dvd === "oui")+")", tog("sdvd","oui")),
+      fchip(filt.sdvd === "verif", "À vérifier ("+cnt(dvdToCheck)+")", tog("sdvd","verif"))]),
     gs.length ? grp("Genre", gs.map(([g,n]) => fchip(filt.sgenre === g, g+" ("+n+")", tog("sgenre", g)))) : null);
 }
 // Durée de route en minutes, lue dans "≈ 1h40 de Niort", "≈ 10 h de route"…
@@ -502,6 +505,19 @@ function trackerBlock(r){
 }
 
 function gsite(site, q){ return "https://www.google.com/search?q=" + encodeURIComponent("site:" + site + " " + q); }
+// Catalogue DVD des médiathèques Niort Agglo. Le site refuse les connexions hors de France : Jérémy vérifie lui-même et coche (champ dvd : oui|non).
+const DVD_SEARCH = null; // adresse de recherche du catalogue, le titre s'ajoute à la fin
+function dvdUrl(r){ const q = r.title.replace(/\s*\(.*?\)/g, "").trim(); return DVD_SEARCH ? DVD_SEARCH + encodeURIComponent(q) : gsite("mediatheques.niortagglo.fr", q); }
+function dvdToCheck(r){ return r.kind !== "livre" && !r.dvd && !onMySubs(r); }
+function dvdLine(r){
+  if (r.kind === "livre" || DONE_RECO.has(r.status) || (!r.dvd && onMySubs(r))) return null;
+  const set = v => () => write("recos/"+r.id, () => saveDoc("recos", r, {dvd:v, updatedAt:now()}));
+  const b = (v, txt) => el("button",{type:"button",class:"chip","aria-pressed":String(r.dvd === v),disabled:readOnly,onclick:set(r.dvd === v ? null : v)}, txt);
+  return el("div",{class:"facts"},
+    r.dvd === "oui" ? el("span",{class:"tag ok"},"📀 À emprunter en DVD") : null,
+    el("a",{class:"site-link",href:dvdUrl(r),target:"_blank",rel:"noopener"}, (r.dvd === "oui" ? "Réserver à la médiathèque" : "📀 Chercher en DVD à la médiathèque") + " ↗"),
+    b("oui","DVD trouvé"), b("non","Pas au catalogue"));
+}
 function siteLinks(r){
   const q = r.title + (r.by && r.kind === "livre" ? " " + r.by : "");
   const L = [];
@@ -647,6 +663,7 @@ function recoCard(r){
     r.by ? el("div",{class:"by"}, r.year ? r.by.replace(new RegExp(",\\s*" + r.year + "$"), "") : r.by) : null,
     statsLine(r),
     factsLine(r),
+    dvdLine(r),
     recoLine(pw.reco),
     whyList(pw.lines),
     el("div",{class:"meta"},
@@ -1272,6 +1289,7 @@ function render(){
         const hidden = [];
         kids.push(seriesBar(visible, kind));
         shown = visible.filter(r => (kind !== "serie" || !filt.sstat || (filt.sstat === "fin") === isEnded(r))
+          && (!filt.sdvd || (filt.sdvd === "oui" ? r.dvd === "oui" : dvdToCheck(r)))
           && (!filt.sgenre || genresOf(r).includes(filt.sgenre)) && (!(filt.splats||[]).length || platOf(r).some(p => filt.splats.includes(p)))
           && (!filt.spop || (r.votes||0) >= 100));
         shown.sort((a,b) => (a.status === "en_cours" ? 0 : 1) - (b.status === "en_cours" ? 0 : 1) || scoreOf(b) - scoreOf(a) || (b.votes||0) - (a.votes||0));
