@@ -141,6 +141,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 ## Mes habitudes
 
 - **Lecture** : surtout en ebook et en français, avec des relectures en anglais (*Harry Potter*). Je suis ouvert à lire en anglais si le niveau n'est pas difficile (vocabulaire courant, style direct). Je lis les séries policières dans l'ordre.
+- **La lecture d'abord** (01/01/2027) : en ce moment, je pense lire plus que je ne regarde de séries ou de films. Lire le soir dans mon lit est un gros bonheur. Je ne me souviens pas toujours de ce que j'ai lu, et ça ne me dérange pas : ce qui compte, c'est de passer un bon moment.
 - **Alterner** : je change généralement de style d'un livre à l'autre (un thriller, puis une SF, puis une romance…).
 - **Où je note** : je laisse un avis sur Livraddict pour chaque livre lu (les exports Livraddict contiennent donc mes avis). Films et séries : je note uniquement sur Seriebox, pas sur SensCritique ni Letterboxd. Je donne le thème du book club chaque mois.
 - **Formulations** (27/12/2026) : je n'aime pas « Pour qui a aimé X ». Me parler directement de mes notes : « Tu as mis 17 à X ». Un 15 n'est pas extra dans mes notations : ne pas s'en servir comme argument, et me dire aussi les notes basses sur des œuvres proches (01/01/2027).
