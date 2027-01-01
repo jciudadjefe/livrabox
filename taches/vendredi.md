@@ -51,7 +51,7 @@ Règles YouTube :
    - au ciné : les 2 ou 3 films à l'affiche les mieux notés pour lui cette semaine (note de reco) ;
    - à la télé : les 2 ou 3 meilleurs programmes de `data/tv/tele.json`, avec jour, heure et chaîne (rien s'il n'y en a pas) ;
    - promos des abonnements vidéo : une ligne par nouvelle promo de l'étape 9 quinquies, avec prix, prix après, engagement, date de fin et « réservé aux nouveaux abonnés » si c'est le cas (rien s'il n'y en a pas) ; l'offre Canal+ avec la F1 en premier. Pour les autres plateformes, c'est une information, ne pousse pas ;
-   - DVD : les films et séries marqués `dvd: "oui"` dans `recos` et pas encore vus, 3 au plus, avec leur lien `https://mediatheques.niortagglo.fr/recherche---catalogue?f%5B0%5D=support%3A648113&mt=<titre>` (rien s'il n'y en a pas). Ne modifie jamais `dvd` : c'est Jérémy qui vérifie, le site du catalogue refuse les connexions d'ici ;
+   - DVD : les films et séries marqués `dvd: "oui"` dans `recos` et pas encore vus, 3 au plus, avec leur lien `https://mediatheques.niortagglo.fr/recherche---catalogue?f%5B0%5D=categorie%3AFilm&f%5B1%5D=support%3A648113&mt=<titre>` (`categorie%3AS%C3%A9rie%20DVD` pour une série) (rien s'il n'y en a pas). Ne modifie jamais `dvd` : c'est Jérémy qui vérifie, le site du catalogue refuse les connexions d'ici ;
    - « À me raconter, en vocal si tu veux » : 5 titres au plus, numérotés, avec la question de l'étape 9 quater (rien s'il n'y a rien à détailler) ;
    - en une ligne : historique Takeout lu ou non, vidéos remplacées.
    Termine par un lien vers le Suivi Médias. Pas plus de 20 lignes.
