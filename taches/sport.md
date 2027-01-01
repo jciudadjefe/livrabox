@@ -10,19 +10,19 @@ Une seule tâche récurrente, chaque matin : partie A tous les jours, puis parti
 - La page masque seulement : `result` / `results`, `summary` / `summaries`, `standings` / `standingsById`, et les news sans `safe`. Ne sont JAMAIS masqués : `note`, `tv`, `moved`, noms d'épreuves et de sessions, libellés de liens, tout `content/discover`.
 - `seen/state` : lecture seule, seule la page l'écrit. `true` = vu, `"skip"` = pas dispo (compte comme vu), `"want"` = ça me tente, `"no"` = pas envie.
 - Ne change jamais un id d'épreuve ou de session existant : la case cochée serait perdue. Une course déplacée garde son id, seul `start` change.
-- Clé d'une case : `sport:eventId|sessionId` pour le ski de fond et toute épreuve commençant à partir du 01/02/2027 ; `eventId|sessionId` avant (F1 et MotoGP partageaient leurs cases). Dans `results`, la clé reste toujours `eventId|sessionId`, sans préfixe.
+- Clé d'une case : `sport:eventId|sessionId` pour toute épreuve commençant à partir du 01/02/2027 ; `eventId|sessionId` avant (F1 et MotoGP partageaient leurs cases). Dans `results`, la clé reste toujours `eventId|sessionId`, sans préfixe.
 
 ## Ce que Jérémy suit
 
-- F1 (priorité n°1 ; essais libres `protected:false`, tout le reste protégé), biathlon (Coupe du monde et Mondiaux), ski de fond (Coupe du monde et Mondiaux), MotoGP (course seulement, jamais de sprint), IndyCar, WEC / ELMS, courses près de Niort.
+- F1 (priorité n°1 ; essais libres `protected:false`, tout le reste protégé), biathlon (Coupe du monde et Mondiaux), MotoGP (course seulement, jamais de sprint), IndyCar, WEC / ELMS, courses près de Niort.
 - Résultats : top 5 et tous les Français, hommes et femmes. Liens YouTube `https://www.youtube.com/watch?v=ID` ou Canal+, jamais formula1.com. Libellés neutres (« Highlights qualifs · YouTube »).
 - Il aime les courses où tout le monde part en même temps. Jamais de rallye, slalom, ski alpin, saut à ski ni sport d'équipe.
 
 ## Données (collection `content`)
 
-- `sport-f1`, `sport-biathlon`, `sport-skidefond`, `sport-motogp`, `sport-indycar`, `sport-endurance` : {name, season, seenUntil, tv, note, events, standings, news, results, summaries, standingsById}
+- `sport-f1`, `sport-biathlon`, `sport-motogp`, `sport-indycar`, `sport-endurance` : {name, season, seenUntil, tv, note, events, standings, news, results, summaries, standingsById}
 - event : {id, round, name, location, dates, tv?, sessions, links, summary?} ; sessions dans l'ordre chronologique.
-- session : {id, name, start (ISO UTC), durationMin, dateOnly?, protected, tv?, note?, moved?, result?, links:[{label,url}]}. `moved: true` affiche « Horaire modifié ». Biathlon et ski de fond : le nom finit par « H » ou « F ».
+- session : {id, name, start (ISO UTC), durationMin, dateOnly?, protected, tv?, note?, moved?, result?, links:[{label,url}]}. `moved: true` affiche « Horaire modifié ». Biathlon : le nom finit par « H » ou « F ».
 - standings : {asOf (ISO, fin de la dernière course comptée), label, tables:[{title, nameCol, rows:[{pos,name,team?,pts,fr?}|{gap:true}]}]}. La page fusionne par titre de tableau : garde des titres identiques (« Général hommes », « Sprint femmes »…).
 - Pour ajouter résultats et classements, préfère les champs fusionnables (op `update`, sans réécrire les tableaux) : `results` {"eventId|sessionId": texte}, `summaries` {eventId: texte}, `standingsById` {"apres-<eventId>-<sessionId>": instantané}.
 - news : {date, title, url, source, eventId?, safe?}. `discover` : {updatedAt, items:[{id, sport, name, start, durationMin, dateOnly?, place, tv, why, note?, links}]}. `local` : {items:[{name, category, dates, sortDate, place, distance, price, url, linkLabel}]}. `meta` : {updatedAt}.
@@ -41,10 +41,10 @@ Demande de Jérémy (01/01/2027) : ne plus rater une course avancée ou déplac�
 ## B. Le jeudi : mise à jour de la semaine
 
 1. Calendrier de chaque sport : horaires des 3 prochaines semaines, `dateOnly` transformés en sessions détaillées, saison suivante quand elle est annoncée, chaîne TV française. F1 : EL1 à EL3 ou qualifs Sprint + Sprint, qualifs, course.
-2. Résultats manquants des 30 derniers jours, résumés des épreuves finies, classements après chaque épreuve : F1 pilotes et constructeurs ; MotoGP pilotes, équipes, constructeurs ; IndyCar pilotes ; WEC Hypercar et LMGT3, ELMS par catégorie ; biathlon et ski de fond : général H et F, chaque discipline H et F, Coupe des nations. Top 5, `{"gap":true}`, puis tous les Français avec `fr:true`. Garde les instantanés de la saison en cours ; au-delà de 150 Ko, retire les plus vieux.
-3. Liens directs vers les highlights YouTube officiels (Formula 1, MotoGP, INDYCAR, FIA WEC, IBU, FIS Cross-Country, Eurosport France, L'Équipe).
+2. Résultats manquants des 30 derniers jours, résumés des épreuves finies, classements après chaque épreuve : F1 pilotes et constructeurs ; MotoGP pilotes, équipes, constructeurs ; IndyCar pilotes ; WEC Hypercar et LMGT3, ELMS par catégorie ; biathlon : général H et F, chaque discipline H et F, Coupe des nations. Top 5, `{"gap":true}`, puis tous les Français avec `fr:true`. Garde les instantanés de la saison en cours ; au-delà de 150 Ko, retire les plus vieux.
+3. Liens directs vers les highlights YouTube officiels (Formula 1, MotoGP, INDYCAR, FIA WEC, IBU, Eurosport France, L'Équipe).
 4. News : 5 à 10 par sport, titre réel, `safe:true` seulement sans résultat ni réaction. Retire celles de plus de 30 jours.
-5. « À découvrir » : 4 à 8 épreuves des 14 prochains jours, dont au moins 3 ou 4 pour le week-end qui vient, dans des sports à départ groupé qu'il ne suit pas encore : cyclo-cross, cyclisme sur route, VTT XC, short-track (trouvé sympa aux JO), ski cross, snowboard cross, voile au large, trail, marathon, demi-fond, natation, Formule E, WSBK, NASCAR, Super Formula, DTM. Plus de sports avec « want » ou `true`, moins de ceux avec « no », plus du tout après 3 « no » sans oui. Ids uniques, jamais réutilisés ; garde 6 semaines d'historique. Aucun résultat.
+5. « À découvrir » : 4 à 8 épreuves des 14 prochains jours, dont au moins 3 ou 4 pour le week-end qui vient, surtout des sports à départ groupé qu'il ne suit pas encore : ski de fond (il est tombé dessus par hasard et ça peut l'intéresser ; pas d'onglet dédié, il ne le veut pas, 01/01/2027), cyclo-cross, cyclisme sur route, VTT XC, short-track (trouvé sympa aux JO), ski cross, snowboard cross, voile au large, trail, marathon, demi-fond, natation, Formule E, WSBK, NASCAR, Super Formula, DTM. Plus de sports avec « want » ou `true`, moins de ceux avec « no », plus du tout après 3 « no » sans oui. Ids uniques, jamais réutilisés ; garde 6 semaines d'historique. Ajoute aussi les grands événements sportifs diffusés à la télé qui peuvent lui plaire (demande du 01/01/2027), y compris une équipe de France en phase finale. Aucun résultat.
 6. `local` : sport mécanique à moins de 3 h de Niort (Val de Vienne, Haute Saintonge, Le Mans, courses de côte 79/86/17/16/85, karting, motocross) ; dates, prix, lien officiel. Retire le passé.
 7. `meta.updatedAt` = maintenant. Aucun message à Jérémy, sauf s'il doit faire quelque chose.
 
