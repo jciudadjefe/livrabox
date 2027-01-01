@@ -156,6 +156,11 @@
   "title": "Outreau, un cauchemar français",
   "status": "abandonne"
  },
+ "s-sharp-objects": {
+  "kind": "serie",
+  "title": "Sharp Objects",
+  "status": "pas_pour_moi"
+ },
  "s-steins-gate": {
   "kind": "serie",
   "title": "Steins;Gate",
@@ -165,6 +170,11 @@
   "kind": "serie",
   "title": "The Devil's Hour",
   "status": "en_cours"
+ },
+ "s-watchmen": {
+  "kind": "serie",
+  "title": "Watchmen",
+  "status": "envie"
  },
  "web-film-changer-l-eau-des-fleurs": {
   "kind": "film",

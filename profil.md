@@ -91,6 +91,8 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - Lot du 25/12/2026 (tâche du vendredi) : ajoutées, Qin Hui (Dark Web), Ælyn (subreddits), Le Sous-Texte (Seven), Guibar (croisière), Tibi Jones (bidonville), Conkerax (collector GTA 6). Retirées, Better Call Saul (Le Sous-Texte) et deux vidéos du Réseau, dont un Short.
 - Vu le 22/12/2026 : « La quête du monde virtuel parfait (GTA) » (Le Règlement), pas encore d'avis.
 - Scilabus et Le Règlement ne sont pas des découvertes pour moi : je les regardais déjà.
+- Regardée le 01/01/2027 au soir, de mon propre choix : « Comment nos ancêtres ont pu survivre sans ces objets ? » (Les Revues du Monde, 31 min), pas encore d'avis.
+- Vue le 01/01/2027 au soir : « Les évènements les plus sombres de la TV. » (Vzion, 1 h 09). Très marqué par l'affaire Chris Watts, « incroyable » : le true crime raconté par une chaîne que je suis me prend toujours.
 
 **Envie de découvertes** (25/12/2026) : je veux des youtubeurs différents, pas plusieurs vidéos des mêmes chaînes. Une seule vidéo par chaîne à la fois. Pas de reportage télé d'une heure (« Huissiers, saisies, expulsions », Immersion : non). Pas de sujet déjà traité par mes chaînes (Cicada 3301, déjà vu chez Feldup). J'arrive à ouvrir le lien de la playlist dans l'appli YouTube : ce format me va.
 
@@ -186,7 +188,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Jurassic Park* (Crichton) : pas envie du livre, le film m'a beaucoup ennuyé (22/12/2026). Les dinosaures, ce n'est pas mon délire. Je préfère lire un livre qui a donné un film, plutôt qu'un livre tiré d'un film.
 - *Incendies* (Villeneuve) : envie de le voir (Suivi Médias, décembre 2026).
 - *Sur la route de Madison* (Clint Eastwood, 1995) : vu le 26/12/2026, **16**. Assez émouvant, « c'était cool » : les films d'émotion sobres me réussissent.
-- *The Devil's Hour* (Prime Video) : commencée, 1 épisode vu, « très cool » (25/12/2026). *The Missing* me tentait aussi. À regarder plutôt le soir, pour son côté un peu horrifique (01/01/2027).
+- *The Devil's Hour* (Prime Video) : commencée, 1 épisode vu, « très cool » (25/12/2026). *The Missing* me tentait aussi. À regarder plutôt le soir, pour son côté un peu horrifique (01/01/2027). 01/01/2027 : 4 épisodes vus, j'aime bien la série, mais j'étais un peu perdu à l'épisode 4 (nouveaux personnages introduits très vite).
 - *Steins;Gate* : peut-être un jour, mais pas envie d'un animé en ce moment (22/12/2026). Mise de côté jusqu'au 22/03/2027.
 - *Atomka* (Thilliez) : je veux l'acheter, mais j'attends une promo Kindle. *Vertige* : déjà acheté (22/12/2026).
 - *Memories of Murder* et *Comancheria* : je ne les connais pas, donc pas d'avis (22/12/2026). *Comancheria* : je vais y jeter un œil (01/01/2027).
@@ -200,6 +202,9 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - **Films au ciné cochés** (19/12/2026) : *Karma* vu (15). *Jupiter* : 13 de mémoire (à vérifier sur Seriebox), bien mais un peu déçu, il n'y a pas de fin. *Dune : Troisième partie*, non : le premier était trop politique et trop long. *Avengers: Doomsday* : pas intéressé (raison à demander).
 - *Loups Garous* saison 3 (Canal+) : en cours, 1 épisode vu (remise « en cours » dans le Suivi Médias le 27/12/2026). J'ai « giga envie » de la binge-watcher (saisons 1 et 2 notées 18). 01/01/2027 : 3-4 épisodes vus, « trop bien, vraiment j'adore ». Encore un épisode vu l'après-midi du 01/01, « vraiment bien » : je suis à jour. Sortie d'un épisode par semaine, ce qui me frustre : j'ai envie de la dévorer.
 - *Spotless* : marquée « en cours » dans le Suivi Médias (27/12/2026). 1 épisode vu, « ça avait l'air cool » (01/01/2027). Pas envie de la payer en VOD : ne plus la pousser tant qu'elle n'est pas dans mes abonnements.
+- *L'Adversaire* (Emmanuel Carrère) : je veux le lire (01/01/2027), ajouté au Suivi Médias. Le true crime fait exception à mon envie de fiction.
+- *Les Apparences* (Gillian Flynn) : envie de le lire, même si je connais déjà l'histoire par le film (01/01/2027).
+- *The Cell Next Door* (Dylan Tallman) : à ne pas proposer (01/01/2027).
 - **Livres que je relirais demain** (01/01/2027) : *Hidden Pictures* (17), vu en promo Kindle en anglais, pour comprendre comment tout se mettait en place, et *Projet Dernière Chance* (19), même si je l'ai lu il n'y a pas longtemps. Pas de 3e en tête.
 - *Le Boyfriend* (McFadden) : pas en ce moment, à reproposer fin mars 2027 (27/12/2026).
 - *Dark* : revisionnage arrêté (31/12/2026), faute d'accès à Netflix. Ce n'est pas un rejet : la série reste à 19.

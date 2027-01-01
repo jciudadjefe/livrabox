@@ -177,7 +177,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 83
+- ordre : 84
 - moyenne : 17,4
 - stats : Livraddict
 - votes : 627
@@ -393,7 +393,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 88
+- ordre : 89
 - moyenne : 17,0
 - stats : Livraddict
 - votes : 469
@@ -411,7 +411,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais, la trilogie entière)
 - lot : 2026-11-28
-- ordre : 77
+- ordre : 78
 - livraddict : https://www.livraddict.com/biblio/livre/l-assassin-royal-tome-01-l-apprenti-assassin.html
 - moyenne : 17,2
 - stats : Livraddict
@@ -609,7 +609,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 94
+- ordre : 95
 - moyenne : 15,6
 - stats : Livraddict
 - votes : 568
@@ -647,7 +647,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 90
+- ordre : 91
 - moyenne : 17,7
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le+Chant+du+loup+TJ+Klune&i=digital-text
@@ -684,7 +684,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 78
+- ordre : 79
 - moyenne : 15,8
 - stats : Livraddict
 - votes : 1043
@@ -773,7 +773,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais)
 - lot : 2026-11-28
-- ordre : 76
+- ordre : 77
 - livraddict : https://www.livraddict.com/biblio/livre/le-meurtre-de-roger-ackroyd.html
 - moyenne : 16,9
 - stats : Livraddict
@@ -799,7 +799,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 942
 - lecteurs : 1393
 - livraddict : https://www.livraddict.com/biblio/livre/les-apparences.html
-- pourquoi : Note de reco : 7,5/10. Dans tes envies Livraddict. Le livre du Gone Girl de Fincher, que tu as vu.
+- pourquoi : Note de reco : 7,5/10. Dans tes envies Livraddict. Tu as mis 18 à Gone Girl, le film qui en est tiré : tu connais l'histoire, mais tu as envie de le lire.
 
 ### Dans son silence
 - id : l-dans-son-silence
@@ -935,7 +935,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 84
+- ordre : 85
 - pourquoi : Note de reco : 5,5/10. Déjà sur ton Kindle. Chambers : 15 pour Apprendre, si par bonheur. Le tome 1 de sa série la plus aimée, plus vivant que Histoires de moine et de robot (12).
 
 ### Tout le bleu du ciel
@@ -1058,7 +1058,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 79
+- ordre : 80
 - livraddict : https://www.livraddict.com/biblio/livre/mon-coeur-a-demenage.html
 - moyenne : 15,9
 - stats : Livraddict
@@ -1075,7 +1075,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 91
+- ordre : 92
 - livraddict : https://www.livraddict.com/biblio/livre/le-cirque-des-reves.html
 - moyenne : 16,5
 - stats : Livraddict
@@ -1244,7 +1244,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 85
+- ordre : 86
 - livraddict : https://www.livraddict.com/biblio/livre/le-prix-des-etoiles-tome-2-olympus.html
 - moyenne : 20,0
 - votes : 1
@@ -1307,7 +1307,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 86
+- ordre : 87
 - pourquoi : Note de reco : 5/10. Déjà sur ton Kindle. Un essai de vulgarisation sur le cerveau. Tu as mis 16 à Fouloscopie.
 
 ### Le Portrait de Dorian Gray
@@ -1319,7 +1319,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 89
+- ordre : 90
 - moyenne : 16,0
 - stats : Livraddict
 - votes : 1880
@@ -1362,7 +1362,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : En cours
 - lot : 2026-11-28
-- ordre : 92
+- ordre : 93
 - moyenne : 17,1
 - votes : 208
 - lecteurs : 275
@@ -1378,7 +1378,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 93
+- ordre : 94
 - livraddict : https://www.livraddict.com/biblio/livre/silo-tome-1.html
 - moyenne : 16,3
 - stats : Livraddict
@@ -1480,7 +1480,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Ta PAL Livraddict
 - lot : 2026-12-27
-- ordre : 82
+- ordre : 83
 - livraddict : https://www.livraddict.com/biblio/livre/les-morsures-de-l-ombre.html
 - moyenne : 16,1
 - stats : Livraddict
@@ -1616,7 +1616,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-12-27
-- ordre : 81
+- ordre : 82
 - livraddict : https://www.livraddict.com/biblio/livre/mon-invulnerable-tueur.html
 - moyenne : 16,7
 - stats : Livraddict
@@ -1633,7 +1633,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-12-27
-- ordre : 87
+- ordre : 88
 - livraddict : https://www.livraddict.com/biblio/livre/il-n-y-a-pas-de-hasard-que-des-rendez-vous.html
 - moyenne : 16,6
 - stats : Livraddict
@@ -1650,12 +1650,31 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-12-27
-- ordre : 80
+- ordre : 81
 - livraddict : https://www.livraddict.com/biblio/livre/crime-et-chatiment-integrale.html
 - moyenne : 17,0
 - stats : Livraddict
 - votes : 192
 - pourquoi : Note de reco : 6/10. Un grand classique, dense et lent. Tu préfères les histoires qui avancent : à garder pour une envie de classique.
+
+### L'Adversaire
+- id : l-l-adversaire
+- par : Emmanuel Carrère
+- année : 2000
+- genre : Histoire vraie, true crime
+- possédé : non
+- envie livraddict : oui
+- source : Ta liste d'envies
+- lot : 2027-01-01
+- ordre : 76
+- moyenne : 15,2
+- stats : Livraddict
+- kindle : https://www.amazon.fr/s?k=L%27Adversaire+Emmanuel+Carr%C3%A8re&i=digital-text
+- pages : 221
+- votes : 491
+- lecteurs : 926
+- livraddict : https://www.livraddict.com/biblio/livre/l-adversaire.html
+- pourquoi : Note de reco : 6,5/10. Dans tes envies Livraddict. Court : 221 pages. Côté true crime, tu as mis 19 à Making a Murderer. Attention : la moyenne est basse, et le récit vrai Vous n'aurez pas ma haine n'a eu que 12.
 
 ## Séries
 
