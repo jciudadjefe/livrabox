@@ -39,6 +39,7 @@ Règles YouTube :
    - la playlist : si l'étape 8 bis a marché, « Ta playlist « À voir (Claude) » est à jour dans l'appli YouTube (Bibliothèque) » avec son lien `https://www.youtube.com/playlist?list=…` ; sinon le lien `https://www.youtube.com/watch_videos?video_ids=ID1,ID2,…` (50 max). Ajoute le nombre de vidéos et 2 ou 3 titres phares ;
    - recos recalculées : les 3 plus gros changements de note et la raison en quelques mots (rien si aucune note n'a bougé d'au moins 1 point) ;
    - au ciné : les 2 ou 3 films à l'affiche les mieux notés pour lui cette semaine (note de reco) ;
+   - DVD : les films et séries marqués `dvd: "oui"` dans `recos` et pas encore vus, 3 au plus, avec leur lien `https://mediatheques.niortagglo.fr/recherche---catalogue?mt=<titre>` (rien s'il n'y en a pas). Ne modifie jamais `dvd` : c'est Jérémy qui vérifie, le site du catalogue refuse les connexions d'ici ;
    - « À me raconter, en vocal si tu veux » : 5 titres au plus, numérotés, avec la question de l'étape 9 quater (rien s'il n'y a rien à détailler) ;
    - en une ligne : historique Takeout lu ou non, vidéos remplacées.
    Termine par un lien vers le Suivi Médias. Pas plus de 18 lignes.
