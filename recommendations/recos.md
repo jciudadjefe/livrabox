@@ -887,7 +887,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 345
 - prix : 6,49
 - prix relevé le : 2027-01-01
-- pourquoi : Note de reco : 7/10. Moyenne de 15,9. Tu as mis 17 à Des fleurs pour Algernon.
+- pourquoi : Note de reco : 7/10. Moyenne de 15,9. Tu as mis 17 à Des fleurs pour Algernon. L'ebook n'existe qu'en anglais, à ma connaissance.
 
 ### Celle qui sait
 - id : l-celle-qui-sait
