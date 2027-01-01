@@ -176,6 +176,10 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
   - Langue : je regarde en VO anglaise, en général sous-titrée en français, parfois en anglais.
   - Animé : pas en ce moment.
   - J'abandonne surtout par ennui, quand je trouve que la série perd en qualité. *Stranger Things* : suivre des ados ne m'intéresse plus trop. *Bron* : seule la saison 1 m'a paru intéressante, pas envie de voir la suite.
+  - *Donnie Darko* (11) : la fin était trop « what the fuck », je crois, comme *Everything Everywhere All at Once* (01/01/2027).
+  - *Westworld* (16, arrêtée à 20 épisodes sur 36) : regardée en anglais sous-titré anglais, je ne captais rien, et il y avait trop de personnages. Ce n'est pas un rejet du genre (01/01/2027).
+  - *Les Guerriers de l'hiver* (Norek, 13) : c'est le côté historique qui n'a pas pris. Ça ne compte pas contre ses policiers (01/01/2027).
+  - Questions posées, réponses attendues (01/01/2027) : *Severance*, *Ozark*, *2001*.
   - Dernier vrai coup de cœur : *Projet Dernière Chance*, « juste incroyable », pour la connexion entre les personnages. La science-fiction et l'espace, j'adore.
 
 ## Pour les recommandations
