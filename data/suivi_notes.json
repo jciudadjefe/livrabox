@@ -62,6 +62,11 @@
   "title": "Jurassic Park",
   "status": "pas_pour_moi"
  },
+ "l-la-nuit-des-temps": {
+  "kind": "livre",
+  "title": "La Nuit des temps",
+  "status": "en_cours"
+ },
  "l-le-boyfriend": {
   "kind": "livre",
   "title": "Le Boyfriend",
@@ -76,7 +81,8 @@
  "l-on-etait-des-loups": {
   "kind": "livre",
   "title": "On était des loups",
-  "status": "en_cours"
+  "status": "fini",
+  "note": 16.5
  },
  "l-sang-des-innocents": {
   "kind": "livre",
@@ -94,10 +100,15 @@
   "title": "Silo",
   "status": "abandonne"
  },
+ "l-tout-le-bleu-du-ciel": {
+  "kind": "livre",
+  "title": "Tout le bleu du ciel",
+  "status": "envie"
+ },
  "s-dark-revisionnage": {
   "kind": "serie",
   "title": "Dark",
-  "status": "en_cours",
+  "status": "deja",
   "note": 19
  },
  "s-dexter-original-sin": {
@@ -128,12 +139,12 @@
  "s-loups-garous": {
   "kind": "serie",
   "title": "Loups Garous (saison 3)",
-  "status": "fini"
+  "status": "en_cours"
  },
  "s-outreau": {
   "kind": "serie",
   "title": "Outreau, un cauchemar français",
-  "status": "en_cours"
+  "status": "abandonne"
  },
  "s-steins-gate": {
   "kind": "serie",
@@ -167,5 +178,10 @@
   "title": "Sur la route de Madison",
   "status": "fini",
   "note": 16
+ },
+ "web-serie-spotless": {
+  "kind": "serie",
+  "title": "Spotless",
+  "status": "en_cours"
  }
 }

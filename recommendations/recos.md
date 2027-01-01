@@ -105,7 +105,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 52
+- ordre : 54
 - moyenne : 16,5
 - stats : Livraddict
 - votes : 651
@@ -140,7 +140,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 58
+- ordre : 60
 - moyenne : 15,7
 - stats : Livraddict
 - votes : 334
@@ -177,7 +177,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 68
+- ordre : 70
 - moyenne : 17,4
 - stats : Livraddict
 - votes : 627
@@ -231,7 +231,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 59
+- ordre : 61
 - livraddict : https://www.livraddict.com/biblio/livre/l-ame-du-mal.html
 - moyenne : 16,8
 - stats : Livraddict
@@ -411,7 +411,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais, la trilogie entière)
 - lot : 2026-11-28
-- ordre : 76
+- ordre : 78
 - livraddict : https://www.livraddict.com/biblio/livre/l-assassin-royal-tome-01-l-apprenti-assassin.html
 - moyenne : 17,2
 - stats : Livraddict
@@ -463,7 +463,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 69
+- ordre : 71
 - moyenne : 15,6
 - stats : Livraddict
 - votes : 588
@@ -481,7 +481,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 65
+- ordre : 67
 - moyenne : 15,3
 - votes : 39
 - lecteurs : 63
@@ -517,7 +517,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 60
+- ordre : 62
 - moyenne : 15,8
 - votes : 40
 - lecteurs : 54
@@ -535,7 +535,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-12-12
-- ordre : 61
+- ordre : 63
 - moyenne : 16,7
 - stats : Livraddict
 - votes : 15
@@ -591,7 +591,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 54
+- ordre : 56
 - kindle : https://www.amazon.fr/s?k=Juste+une+ombre+Karine+Giebel&i=digital-text
 - livraddict : https://www.livraddict.com/biblio/livre/juste-une-ombre.html
 - moyenne : 17,1
@@ -684,7 +684,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 78
+- ordre : 79
 - moyenne : 15,8
 - stats : Livraddict
 - votes : 1043
@@ -755,7 +755,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 77
+- ordre : 51
 - moyenne : 16,0
 - stats : Livraddict
 - votes : 202
@@ -763,7 +763,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 334
 - livraddict : https://www.livraddict.com/biblio/livre/et-toujours-les-forets.html
 - kindle : https://www.amazon.fr/s?k=Et+toujours+les+forêts+Sandrine+Collette&i=digital-text
-- pourquoi : Note de reco : 6/10. Book club faune et flore. Collette côté SF post-apocalyptique. À garder si On était des loups t'a plu.
+- pourquoi : Note de reco : 7/10. Book club faune et flore. Collette côté SF post-apocalyptique. Tu as mis 16,5 à On était des loups, de la même autrice.
 
 ### Le Meurtre de Roger Ackroyd (The Murder of Roger Ackroyd)
 - id : l-roger-ackroyd
@@ -773,7 +773,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais)
 - lot : 2026-11-28
-- ordre : 75
+- ordre : 77
 - livraddict : https://www.livraddict.com/biblio/livre/le-meurtre-de-roger-ackroyd.html
 - moyenne : 16,9
 - stats : Livraddict
@@ -810,7 +810,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 55
+- ordre : 57
 - moyenne : 16,0
 - votes : 646
 - lecteurs : 843
@@ -828,7 +828,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 79
+- ordre : 52
 - moyenne : 15,3
 - stats : Livraddict
 - votes : 93
@@ -836,7 +836,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 288
 - livraddict : https://www.livraddict.com/biblio/livre/animal-1.html
 - kindle : https://www.amazon.fr/s?k=Animal+Sandrine+Collette&i=digital-text
-- pourquoi : Note de reco : 6/10. Book club faune et flore, version thriller. La moyenne la plus basse de la sélection.
+- pourquoi : Note de reco : 7/10. Book club faune et flore, version thriller. La moyenne la plus basse de la sélection.
 
 ### Replay
 - id : l-replay
@@ -847,7 +847,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 62
+- ordre : 64
 - moyenne : 15,9
 - votes : 256
 - lecteurs : 390
@@ -866,7 +866,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 56
+- ordre : 58
 - moyenne : 16,0
 - stats : Livraddict (ta liste d'envies)
 - livraddict : https://www.livraddict.com/biblio/livre/celle-qui-sait.html
@@ -1002,7 +1002,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 67
+- ordre : 69
 - moyenne : 17,3
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Les+Fianc%C3%A9s+de+l%27hiver+Christelle+Dabos&i=digital-text
@@ -1131,7 +1131,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 66
+- ordre : 68
 - moyenne : 15,9
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=D%C3%A9faillances+syst%C3%A8mes+Martha+Wells&i=digital-text
@@ -1260,7 +1260,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 57
+- ordre : 59
 - livraddict : https://www.livraddict.com/biblio/livre/le-guide-galactique-h2g2-tome-1-guide-du-routard-galactique-le-guide-galactique-le-routard-galactique-le-guide-du-voyageur-galactique.html
 - moyenne : 16,0
 - stats : Livraddict
@@ -1277,7 +1277,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 63
+- ordre : 65
 - pourquoi : Note de reco : 6,5/10. Déjà sur ton Kindle. Un thriller français très sombre. Tu as mis 15 à Toutes blessent, la dernière tue, et tu n'évites pas les histoires dures.
 
 ### Le Crime de l'Orient-Express
@@ -1289,7 +1289,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 53
+- ordre : 55
 - moyenne : 16,9
 - stats : Livraddict
 - kindle : https://www.amazon.fr/s?k=Le+Crime+de+l%27Orient-Express+Agatha+Christie&i=digital-text
@@ -1335,7 +1335,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 64
+- ordre : 66
 - pourquoi : Note de reco : 6,5/10. Déjà sur ton Kindle. Un thriller court et rapide, de la même veine que La Fille dans le brouillard (16).
 
 ### Les Secrets de la femme de ménage
@@ -1446,7 +1446,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Ta PAL Livraddict
 - lot : 2026-12-27
-- ordre : 51
+- ordre : 53
 - livraddict : https://www.livraddict.com/biblio/livre/la-nuit-des-temps.html
 - moyenne : 16,3
 - stats : Livraddict
@@ -1463,7 +1463,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Ta PAL Livraddict
 - lot : 2026-12-27
-- ordre : 73
+- ordre : 75
 - livraddict : https://www.livraddict.com/biblio/livre/seul-le-silence.html
 - moyenne : 16,0
 - stats : Livraddict
@@ -1514,7 +1514,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-12-27
-- ordre : 71
+- ordre : 73
 - livraddict : https://www.livraddict.com/biblio/livre/les-heures-fragiles.html
 - moyenne : 16,7
 - stats : Livraddict
@@ -1548,7 +1548,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-12-27
-- ordre : 72
+- ordre : 74
 - livraddict : https://www.livraddict.com/biblio/livre/omnivore.html
 - moyenne : 15,7
 - stats : Livraddict
@@ -1582,7 +1582,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-12-27
-- ordre : 70
+- ordre : 72
 - livraddict : https://www.livraddict.com/biblio/livre/anna-9.html
 - moyenne : 17,0
 - stats : Livraddict
@@ -1599,7 +1599,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Ta PAL Livraddict
 - lot : 2026-12-27
-- ordre : 74
+- ordre : 76
 - livraddict : https://www.livraddict.com/biblio/livre/une-survivante.html
 - moyenne : 15,0
 - stats : Livraddict
@@ -1672,7 +1672,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - statut : minisérie terminée
 - nombre de saisons : 1
 - épisodes : 4
-- pourquoi : En cours avec ta chérie : 2 épisodes vus sur 4.
+- pourquoi : 2 épisodes vus sur 4, mise en pause.
 
 ### Loups Garous (saison 3)
 - id : s-loups-garous
@@ -1683,7 +1683,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - ordre : 0
 - plateformes : Canal+
 - statut : en cours
-- pourquoi : Tu as mis 18 aux deux premières saisons. Tu attends de la regarder avec ta chérie.
+- pourquoi : Tu as mis 18 aux deux premières saisons. Un épisode vu.
 
 ### We Own This City
 - id : s-we-own-this-city
@@ -1692,7 +1692,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame policier
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 35
+- ordre : 28
 - plateformes : Canal+ Séries, HBO Max
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -1711,7 +1711,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame médical
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 16
+- ordre : 14
 - plateformes : Canal+ (2 saisons), HBO Max
 - statut : en cours
 - nombre de saisons : 2
@@ -1730,7 +1730,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame carcéral
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 13
+- ordre : 12
 - plateformes : Canal+
 - statut : anthologie, 2 saisons indépendantes
 - nombre de saisons : 2
@@ -1768,7 +1768,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 10
+- ordre : 9
 - plateformes : Canal+, Paramount+
 - statut : saison unique (série arrêtée)
 - nombre de saisons : 1
@@ -1787,7 +1787,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 7
+- ordre : 6
 - plateformes : Canal+ Séries (pas dans ta formule Canal+ Sport Premium)
 - statut : terminée
 - nombre de saisons : 8
@@ -1802,7 +1802,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Crime
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 19
+- ordre : 16
 - plateformes : Canal+
 - statut : terminée
 - nombre de saisons : 5
@@ -1821,7 +1821,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame psychologique
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 24
+- ordre : 19
 - plateformes : Canal+
 - statut : 1 saison
 - nombre de saisons : 1
@@ -1840,7 +1840,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Anticipation
 - source : Ta liste d'envies
 - lot : 2026-12-12
-- ordre : 17
+- ordre : 15
 - plateformes : Canal+ (pas dans ta formule Canal+ Sport Premium)
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -1859,7 +1859,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Crime
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 42
+- ordre : 36
 - plateformes : Canal+
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -1878,7 +1878,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Mystère, thriller
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 45
+- ordre : 43
 - plateformes : Canal+ (3 saisons sur 4), Paramount+
 - statut : 4 saisons, dont 3 sur Canal+
 - nombre de saisons : 4
@@ -1897,7 +1897,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 36
+- ordre : 29
 - plateformes : Canal+ (2 saisons)
 - statut : en cours
 - nombre de saisons : 4
@@ -1916,7 +1916,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar historique
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 41
+- ordre : 35
 - plateformes : Canal+ (4 saisons)
 - statut : 5 saisons, dont 4 sur Canal+
 - nombre de saisons : 5
@@ -1954,7 +1954,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Satire, drame
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 44
+- ordre : 38
 - plateformes : Canal+, HBO Max
 - statut : anthologie en cours
 - nombre de saisons : 3
@@ -1973,7 +1973,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Espionnage
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 47
+- ordre : 45
 - plateformes : Canal+ (2 saisons)
 - statut : en cours
 - nombre de saisons : 2
@@ -1992,7 +1992,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame, musique
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 46
+- ordre : 44
 - plateformes : Canal+, Netflix (2 saisons)
 - statut : 3 saisons
 - nombre de saisons : 3
@@ -2011,7 +2011,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 54
+- ordre : 53
 - plateformes : Canal+
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2030,7 +2030,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 49
+- ordre : 48
 - plateformes : Canal+
 - statut : 2 saisons
 - nombre de saisons : 2
@@ -2049,7 +2049,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 43
+- ordre : 37
 - plateformes : Canal+
 - statut : minisérie
 - nombre de saisons : 1
@@ -2083,7 +2083,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller d'action
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 55
+- ordre : 54
 - plateformes : Canal+
 - statut : 1 saison
 - nombre de saisons : 1
@@ -2102,7 +2102,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 58
+- ordre : 57
 - plateformes : Canal+ (saison 1)
 - statut : en cours
 - nombre de saisons : 2
@@ -2121,7 +2121,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller
 - source : Nouveau
 - lot : 2026-12-12
-- ordre : 56
+- ordre : 55
 - plateformes : Canal+
 - statut : minisérie
 - nombre de saisons : 1
@@ -2160,7 +2160,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Espionnage, science-fiction
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 6
+- ordre : 5
 - statut : terminée
 - nombre de saisons : 2
 - épisodes : 20
@@ -2178,7 +2178,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Horreur
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 23
+- ordre : 41
 - plateformes : Netflix
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2188,7 +2188,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 190
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/midnight-mass.html
-- pourquoi : Note de reco : 7,5/10. Après Hill House (17) et Bly Manor (16). 7,7 sur IMDb.
+- pourquoi : Note de reco : 5,5/10. Après Hill House (17) et Bly Manor (16). 7,7 sur IMDb.
 
 ### Happy Valley
 - id : s-happy-valley
@@ -2197,7 +2197,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar britannique
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 8
+- ordre : 7
 - plateformes : TF1+, Arte (gratuit)
 - statut : terminée
 - nombre de saisons : 3
@@ -2216,7 +2216,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 9
+- ordre : 8
 - plateformes : HBO Max
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2235,7 +2235,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Espionnage
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 29
+- ordre : 24
 - plateformes : Apple TV+
 - statut : en cours
 - nombre de saisons : 6
@@ -2254,7 +2254,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Horreur, mystère
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 31
+- ordre : 26
 - plateformes : Paramount+, Netflix (3 saisons)
 - statut : en cours
 - nombre de saisons : 4
@@ -2273,7 +2273,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Anime, science-fiction
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 3
+- ordre : 2
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 1
@@ -2293,7 +2293,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Mystère, fantastique
 - source : Ta liste d'envies
 - lot : 2026-12-12
-- ordre : 5
+- ordre : 4
 - plateformes : Canal+ Séries (pas dans ta formule Canal+ Sport Premium)
 - statut : terminée
 - nombre de saisons : 2
@@ -2312,7 +2312,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller, mystère
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 11
+- ordre : 10
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 3
@@ -2331,7 +2331,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar, drame
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 20
+- ordre : 17
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 2
@@ -2346,7 +2346,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Western, mystère, science-fiction
 - source : Nouveau
 - lot : 2026-11-28
-- ordre : 48
+- ordre : 46
 - plateformes : Prime Video
 - statut : arrêtée après 2 saisons
 - nombre de saisons : 2
@@ -2365,7 +2365,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame médical
 - source : Ta liste d'envies
 - lot : 2026-12-12
-- ordre : 30
+- ordre : 25
 - plateformes : Canal+ (vérifié dans ta formule)
 - nombre de saisons : 3
 - épisodes : 22
@@ -2384,7 +2384,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Science-fiction, anthologie
 - source : Ta liste Seriebox (en attente)
 - lot : 2026-12-14
-- ordre : 1
+- ordre : 21
 - plateformes : Netflix
 - statut : en cours (saison 8 annoncée)
 - nombre de saisons : 7
@@ -2394,7 +2394,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 1326
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/black-mirror.html
-- pourquoi : Note de reco : 9/10. Tu en as vu 28 épisodes et mis 18. Il te reste surtout la saison 7. Épisodes indépendants : parfait à deux, un soir à la fois. 8,7 sur IMDb.
+- pourquoi : Note de reco : 7/10. Tu en as vu 28 épisodes et mis 18. Il te reste surtout la saison 7. Épisodes indépendants. 8,7 sur IMDb.
 
 ### La Résidence (The Residence)
 - id : s-la-residence
@@ -2403,7 +2403,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Enquête, comédie
 - source : Nouveau
 - lot : 2026-12-14
-- ordre : 34
+- ordre : 49
 - plateformes : Netflix
 - statut : arrêtée après 1 saison (enquête bouclée)
 - nombre de saisons : 1
@@ -2413,7 +2413,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 179
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/the-residence.html
-- pourquoi : Note de reco : 6,5/10. Une enquête drôle avec plein de suspects, pour l'amateur de Loups Garous (18). Mais À couteaux tirés t'avait laissé mitigé. L'enquête se boucle en une saison. 7,7 sur IMDb.
+- pourquoi : Note de reco : 4,5/10. Une enquête drôle avec plein de suspects, pour l'amateur de Loups Garous (18). Mais À couteaux tirés t'avait laissé mitigé. L'enquête se boucle en une saison. 7,7 sur IMDb.
 
 ### Adolescence
 - id : s-adolescence
@@ -2422,7 +2422,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame, policier
 - source : Nouveau
 - lot : 2026-12-14
-- ordre : 21
+- ordre : 40
 - plateformes : Netflix
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2432,7 +2432,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 409
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/adolescence.html
-- pourquoi : Note de reco : 7,5/10. Quatre épisodes seulement. Tu as mis 17 à Mindhunter et 16 à Unbelievable. Pas de mafia ni de gangs. 8,1 sur IMDb.
+- pourquoi : Note de reco : 5,5/10. Quatre épisodes seulement. Tu as mis 17 à Mindhunter et 16 à Unbelievable. Pas de mafia ni de gangs. 8,1 sur IMDb.
 
 ### Fallout
 - id : s-fallout
@@ -2441,7 +2441,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Science-fiction, aventure
 - source : Nouveau
 - lot : 2026-12-14
-- ordre : 32
+- ordre : 27
 - plateformes : Prime Video
 - statut : en cours (saison 3 annoncée)
 - nombre de saisons : 2
@@ -2460,7 +2460,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Mystère, science-fiction
 - source : Ta liste d'envies
 - lot : 2026-12-14
-- ordre : 33
+- ordre : 47
 - plateformes : Netflix
 - statut : arrêtée après 1 saison
 - nombre de saisons : 1
@@ -2470,7 +2470,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 211
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/1899.html
-- pourquoi : Note de reco : 7/10. Par les créateurs de Dark (19). Dans ta liste d'envies. Une seule saison, arrêtée sans la suite prévue. 7,3 sur IMDb.
+- pourquoi : Note de reco : 5/10. Par les créateurs de Dark (19). Dans ta liste d'envies. Une seule saison, arrêtée sans la suite prévue. 7,3 sur IMDb.
 
 ### Bodies
 - id : s-bodies
@@ -2479,7 +2479,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Mystère, science-fiction, polar
 - source : Ta liste d'envies
 - lot : 2026-12-14
-- ordre : 18
+- ordre : 39
 - plateformes : Netflix
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2489,7 +2489,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 224
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/bodies.html
-- pourquoi : Note de reco : 7,5/10. Dans ta liste d'envies. Minisérie avec une fin écrite. Tu as mis 19 à Dark et 18 à Fringe. 7,3 sur IMDb.
+- pourquoi : Note de reco : 5,5/10. Dans ta liste d'envies. Minisérie avec une fin écrite. Tu as mis 19 à Dark et 18 à Fringe. 7,3 sur IMDb.
 
 ### La Chute de la maison Usher
 - id : s-usher
@@ -2498,7 +2498,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Horreur, drame
 - source : Nouveau
 - lot : 2026-12-14
-- ordre : 14
+- ordre : 34
 - plateformes : Netflix
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2508,7 +2508,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 201
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/the-fall-of-the-house-of-usher.html
-- pourquoi : Note de reco : 8/10. Par Mike Flanagan. Tu as mis 17 à Hill House et 16 à Bly Manor. 7,9 sur IMDb.
+- pourquoi : Note de reco : 6/10. Par Mike Flanagan. Tu as mis 17 à Hill House et 16 à Bly Manor. 7,9 sur IMDb.
 
 ### Double piège (Fool Me Once)
 - id : s-double-piege
@@ -2517,7 +2517,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller
 - source : Nouveau
 - lot : 2026-12-14
-- ordre : 53
+- ordre : 58
 - plateformes : Netflix
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2527,7 +2527,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 155
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/fool-me-once.html
-- pourquoi : Note de reco : 4/10. D'après Harlan Coben, comme Safe, que tu as finie mais notée 14. Facile à regarder à deux. 6,8 sur IMDb.
+- pourquoi : Note de reco : 2/10. D'après Harlan Coben, comme Safe, que tu as finie mais notée 14. 6,8 sur IMDb.
 
 ### Invincible
 - id : s-invincible
@@ -2536,7 +2536,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Animation, super-héros
 - source : Ta liste d'envies
 - lot : 2026-12-14
-- ordre : 40
+- ordre : 33
 - plateformes : Prime Video
 - statut : en cours
 - nombre de saisons : 4
@@ -2555,7 +2555,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar, humour noir, anthologie
 - source : Ta liste Seriebox (en attente)
 - lot : 2026-12-19
-- ordre : 2
+- ordre : 1
 - plateformes : Prime Video, Netflix, Canal+ (à vérifier dans ta formule)
 - statut : anthologie, 5 saisons indépendantes
 - nombre de saisons : 5
@@ -2574,7 +2574,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Comédie, drame
 - source : Ta liste d'envies
 - lot : 2026-12-19
-- ordre : 12
+- ordre : 11
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 2
@@ -2593,7 +2593,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller, espionnage
 - source : Nouveau
 - lot : 2026-12-19
-- ordre : 38
+- ordre : 31
 - plateformes : Prime Video
 - statut : en cours (saison 2 en diffusion)
 - nombre de saisons : 2
@@ -2612,7 +2612,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller, polar
 - source : Ta liste d'envies
 - lot : 2026-12-19
-- ordre : 15
+- ordre : 13
 - plateformes : HBO Max (ou option HBO Max sur Prime Video), achat Canal VOD
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2631,7 +2631,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Science-fiction, mystère
 - source : Ta liste d'envies
 - lot : 2026-12-19
-- ordre : 4
+- ordre : 3
 - plateformes : HBO Max (ou option HBO Max sur Prime Video), location Canal VOD
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2650,7 +2650,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame, musique
 - source : Nouveau
 - lot : 2026-12-19
-- ordre : 27
+- ordre : 22
 - plateformes : Prime Video
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2669,7 +2669,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame judiciaire, thriller
 - source : Nouveau
 - lot : 2026-12-19
-- ordre : 37
+- ordre : 30
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 4
@@ -2688,7 +2688,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar
 - source : Nouveau
 - lot : 2026-12-19
-- ordre : 22
+- ordre : 18
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 3
@@ -2707,7 +2707,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Science-fiction, uchronie
 - source : Ta liste Seriebox (abandonnée)
 - lot : 2026-12-19
-- ordre : 39
+- ordre : 32
 - plateformes : Prime Video
 - statut : terminée
 - nombre de saisons : 4
@@ -2726,7 +2726,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Thriller, espionnage
 - source : Ta liste d'envies
 - lot : 2026-12-19
-- ordre : 26
+- ordre : 42
 - plateformes : Netflix
 - statut : terminée
 - nombre de saisons : 4
@@ -2736,7 +2736,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - votes : 268
 - stats : Seriebox
 - seriebox : https://www.seriebox.com/serie/killing-eve.html
-- pourquoi : Note de reco : 7,5/10. Dans ta liste d'envies. Terminée. Sur le Netflix de ta chérie. 8,0 sur IMDb.
+- pourquoi : Note de reco : 5,5/10. Dans ta liste d'envies. Terminée. 8,0 sur IMDb.
 
 ### Little Bird
 - id : s-little-bird
@@ -2745,7 +2745,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame
 - source : Conseillée par un proche
 - lot : 2026-12-22
-- ordre : 25
+- ordre : 20
 - plateformes : aucune offre en France pour l'instant (Arte, replay terminé)
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2760,7 +2760,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Polar, thriller
 - source : Conseillée par un proche
 - lot : 2026-12-22
-- ordre : 28
+- ordre : 23
 - plateformes : Canal+ Séries (pas dans ta formule Canal+ Sport Premium)
 - statut : minisérie terminée
 - nombre de saisons : 1
@@ -2775,7 +2775,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - genre : Drame historique
 - source : Conseillée par un proche
 - lot : 2026-12-22
-- ordre : 57
+- ordre : 56
 - plateformes : Canal+ Séries (pas dans ta formule Canal+ Sport Premium)
 - statut : arrêtée après 2 saisons
 - nombre de saisons : 2

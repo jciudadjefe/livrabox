@@ -22,8 +22,8 @@ s-prisoner	thriller,uk	tt34273502
 s-plaine-orientale	enq,fr	tt29199351	mafia encours
 s-possessions	thriller,fr	tt10569810	court
 s-counterpart	espion,myst	tt4643084	court
-s-midnight-mass	horreur	tt10574558	court createur+
-s-usher	horreur	tt15567174	court createur+
+s-midnight-mass	horreur	tt10574558	court createur+ netflix
+s-usher	horreur	tt15567174	court createur+ netflix
 s-happy-valley	enq,uk	tt3428912	court
 s-mare-of-easttown	enq	tt10155688	court
 s-slow-horses	espion,uk	tt5875444	encours
@@ -34,12 +34,12 @@ s-the-devils-hour	myst,enq,uk	tt14379784	court
 s-the-missing	enq,uk	tt3877200	court
 s-outer-range	myst,sf	tt11685912	sansfin
 s-hippocrate	med,fr	tt9350920	encours
-s-la-residence	enq,com	tt8740614	court
-s-adolescence	drame,enq	tt31806037	court
+s-la-residence	enq,com	tt8740614	court netflix
+s-adolescence	drame,enq	tt31806037	court netflix
 s-fallout	sf	tt12637874	encours
-s-1899	myst	tt9319668	createur+ sansfin
-s-bodies	myst,enq	tt18347622	court
-s-double-piege	thriller	tt5611024	court createur-
+s-1899	myst	tt9319668	createur+ sansfin netflix
+s-bodies	myst,enq	tt18347622	court netflix
+s-double-piege	thriller	tt5611024	court createur- netflix
 s-invincible	anim,super	tt6741278	encours
 s-day-of-the-jackal	espion,uk	tt24053860	encours
 s-sharp-objects	enq,thriller	tt2649356	court
@@ -47,7 +47,7 @@ s-watchmen	myst,sf,super	tt7049682	court createur+
 s-daisy-jones	drame	tt8749198	court
 s-goliath	jur	tt4687880	
 s-pagan-peak	enq	tt6905756	court
-s-killing-eve	espion,thriller,uk	tt7016936	
+s-killing-eve	espion,thriller,uk	tt7016936	netflix
 s-little-bird	drame,reel	tt22750834	court proche
 s-jour-polaire	enq,thriller	tt4836846	court proche
 s-maison-close	costume,fr	tt1521186	sansfin proche

@@ -240,12 +240,12 @@ const MD_PATH = "livrabox/recommendations/recos.md";
 const MD_KEYS = {"id":"id","par":"by","genre":"genre","possédé":"owned","envie livraddict":"wish","source":"source","lot":"batch","ordre":"order","moyenne":"avg","votes":"votes","lecteurs":"readers","stats":"statsSource","saisons":"seasons","livraddict":"livraddict","seriebox":"seriebox","kindle":"shop","prix":"price","prix relevé le":"priceDate","année":"year","années":"years","pages":"pages","durée":"runtime","plateformes":"platforms","statut":"showStatus","nombre de saisons":"nSeasons","épisodes":"episodes","durée épisode":"epRuntime","pourquoi":"why"};
 const MY_SUBS = /canal\+|prime video/i; // ses abonnements actuels (profil.md)
 // Plateformes de streaming en France. Prix relevés le 19/12/2026 (resilier.com 03/12/2026, bbox-mag 07/10/2026), indicatifs.
-// mine : "oui" (son abonnement), "cherie" (Netflix de sa compagne), "gratuit". price : prix mini par mois, null = inconnu.
+// mine : "oui" (son abonnement), "gratuit". price : prix mini par mois, null = inconnu.
 const PRICE_DATE = "2026-12-19";
 const PLATFORMS = [
   {k:"canal", name:"Canal+", ico:"⚫", color:"#111", mine:"oui", price:null, formules:["Ta formule : Canal+ Sport Premium"], note:"Une partie du catalogue rangé « Canal+ » par JustWatch n'est pas dans ta formule.", jw:"canal-plus"},
   {k:"prime", name:"Prime Video", ico:"📦", color:"#1A98FF", mine:"oui", price:6.99, formules:["Avec pub 6,99 € (ou 69,90 €/an, livraisons Amazon incluses)","Sans pub : 1,99 € de plus"], note:"Ton abonnement Prime arrive bientôt à échéance.", jw:"amazon-prime-video"},
-  {k:"netflix", name:"Netflix", ico:"🟥", color:"#E50914", mine:"cherie", price:7.99, formules:["Avec pub 7,99 €","Standard 14,99 €"], note:"Celui de ta chérie : pour les séries à deux.", jw:"netflix"},
+  {k:"netflix", name:"Netflix", ico:"🟥", color:"#E50914", price:7.99, formules:["Avec pub 7,99 €","Standard 14,99 €"], note:"Gardé à titre indicatif.", jw:"netflix"},
   {k:"hbo", name:"HBO Max", ico:"🟪", color:"#5822B4", price:6.99, formules:["Basic avec pub 6,99 €","Standard 10,99 €","Premium 15,99 €"], note:"Existe aussi en option dans Prime Video (HBO Max Amazon Channel).", jw:"hbo-max"},
   {k:"paramount", name:"Paramount+", ico:"⛰️", color:"#0064FF", price:7.99, formules:["Standard 7,99 €"], note:"Existe aussi en option dans Prime Video.", jw:"paramount-plus"},
   {k:"apple", name:"Apple TV", ico:"🍎", color:"#555", price:9.99, formules:["Formule unique 9,99 €, sans pub"], jw:"apple-tv-plus"},
@@ -271,7 +271,7 @@ function platKey(x){
   return "autre";
 }
 function platKeys(r){ return [...new Set(platformsOf(r).map(platKey))]; }
-const SEEN_BY_ME = new Set(["canal","prime","netflix","free"]);
+const SEEN_BY_ME = new Set(["canal","prime","free"]);
 function fmtEur(n){ return n === 0 ? "Gratuit" : n.toFixed(2).replace(".",",") + " €"; }
 function norm(s){ return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
 let bib = null, bibState = "wait", query = "", sfilt = {kind:null, from:null};
@@ -334,7 +334,7 @@ function saveDoc(coll, item, fields){
 function isOwned(r){ return r.owned != null ? !!r.owned : /kindle/i.test(r.source || ""); }
 function genresOf(r){ return (r.genre || "").split(/[,·\/]/).map(g => g.trim()).filter(g => g && !/^\d/.test(g)).map(g => g[0].toUpperCase() + g.slice(1).toLowerCase()); }
 function setFilt(k, v){ filt[k] = v; try { localStorage.setItem("suivi-filtres", JSON.stringify(filt)); } catch(e){} render(); }
-// Ce qu'il peut voir : Canal+ (formule Sport Premium, sans le catalogue « Canal+ Séries »), Prime Video, Netflix (via sa compagne).
+// Plateformes proposées en filtre : Canal+ (formule Sport Premium, sans le catalogue « Canal+ Séries »), Prime Video, et Netflix à titre indicatif.
 // La plateforme se lit avant la parenthèse : « HBO Max (ou option HBO Max sur Prime Video) » est HBO Max, pas Prime.
 const MY_KEYS = {canal:"Canal+", prime:"Prime Video", netflix:"Netflix"};
 function canSeeP(x){ return platKey(x) in MY_KEYS || platKey(x) === "free"; }
@@ -599,7 +599,7 @@ function factsLine(r){
   if (bits.length) out.push(el("div",{class:"facts"}, el("span",{class:"facts-txt"}, bits.join(" · "))));
   if (r.kind !== "livre"){
     const kids = [el("span",{class:"facts-txt"},"📺 Où :")];
-    if (pf.length) for (const x of pf) kids.push(el("span",{class:"tag"+(["canal","prime","free"].includes(platKey(x))?" ok":platKey(x)==="netflix"?"":" muted")}, x));
+    if (pf.length) for (const x of pf) kids.push(el("span",{class:"tag"+(["canal","prime","free"].includes(platKey(x))?" ok":" muted")}, x));
     else kids.push(el("span",{class:"tag muted"}, "platforms" in r ? "Pas en streaming en France" : "Plateforme pas encore relevée"));
     if (pf.length || "platforms" in r) kids.push(onMySubs(r) ? el("span",{class:"subs yes"},"✓ Dans tes abonnements") : el("span",{class:"subs"},"Pas sur Canal+ ni Prime"));
     out.push(el("div",{class:"facts"}, kids));
@@ -830,7 +830,7 @@ function platformsView(){
   // Le bon plan : l'abonnement payant hors des tiens qui débloque le plus de titres introuvables ailleurs, par euro.
   const cands = PLATFORMS.filter(p => !p.mine && p.price && stat(p.k).only).map(p => ({p, s: stat(p.k)})).sort((a,b) => b.s.only / b.p.price - a.s.only / a.p.price);
   const nOut = wanted.filter(outside).length;
-  const plan = [el("div",null, el("b",null, wanted.length+" séries et films")," te sont conseillés avec une plateforme connue. ", el("b",null, (wanted.length - nOut)+""), " sont déjà dans tes abonnements (Canal+, Prime Video, Netflix de ta chérie, gratuits).")];
+  const plan = [el("div",null, el("b",null, wanted.length+" séries et films")," te sont conseillés avec une plateforme connue. ", el("b",null, (wanted.length - nOut)+""), " sont déjà dans tes abonnements (Canal+, Prime Video, gratuits).")];
   if (cands.length){
     const c = cands[0];
     plan.push(el("div",null,"💡 Le bon plan : ", el("b",null, c.p.name), " dès "+fmtEur(c.p.price)+"/mois débloquerait "+c.s.only+" titre"+(c.s.only>1?"s":"")+" introuvable"+(c.s.only>1?"s":"")+" chez toi, soit ≈ "+fmtEur(c.p.price / c.s.only)+" par titre pour un mois."));
@@ -839,12 +839,12 @@ function platformsView(){
   const bundleSet = new Set(wanted.filter(r => outside(r) && platKeys(r).some(k => b.bundle.includes(k))));
   if (bundleSet.size) plan.push(el("div",null,"📦 Le bouquet Canal+ Ciné Séries (34,99 €/mois sans engagement) couvrirait "+bundleSet.size+" de ces "+nOut+" titres."));
   out.push(el("div",{class:"plan"}, plan));
-  const rank = p => (p.mine === "oui" ? 0 : p.mine === "cherie" ? 1 : p.mine === "gratuit" ? 2 : 3);
+  const rank = p => (p.mine === "oui" ? 0 : p.mine === "gratuit" ? 1 : 2);
   const list = [...PLATFORMS].sort((a,b) => rank(a) - rank(b) || stat(b.k).n - stat(a.k).n);
   const shownP = list.filter(p => p.mine || stat(p.k).n || p.price);
   out.push(el("div",{class:"list"}, shownP.map(p => {
     const st = stat(p.k), arr = by.get(p.k);
-    const badge = p.mine === "oui" ? el("span",{class:"tag ok"},"✓ Ton abonnement") : p.mine === "cherie" ? el("span",{class:"tag ok"},"Via ta chérie") : p.mine === "gratuit" ? el("span",{class:"tag ok"},"Gratuit") : el("span",{class:"tag muted"},"Pas abonné");
+    const badge = p.mine === "oui" ? el("span",{class:"tag ok"},"✓ Ton abonnement") : p.mine === "gratuit" ? el("span",{class:"tag ok"},"Gratuit") : el("span",{class:"tag muted"},"Pas abonné");
     const big = [el("div",null, el("b",null, String(st.n)), el("span",null, "titre"+(st.n>1?"s":"")+" pour toi"))];
     if (!p.mine) big.push(el("div",null, el("b",null, String(st.only)), el("span",null,"introuvable"+(st.only>1?"s":"")+" chez toi")));
     if (st.n) big.push(el("div",null, el("b",null, st.avg.toFixed(1).replace(".",",")), el("span",null,"note de reco moyenne")));

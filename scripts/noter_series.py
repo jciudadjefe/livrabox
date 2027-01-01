@@ -19,7 +19,7 @@ from suivi import closes, suivi
 
 # Points sur 10, pour ce que les notes ne permettent pas de tester (voir criteres.md).
 AJUST = {"court": .5, "encours": -.5, "coupee_offre": -.5, "sansfin": -.5, "ados": -1, "createur+": 1, "createur-": -1,
-         "mafia": -2, "proche": .5}
+         "mafia": -2, "proche": .5, "netflix": -2}
 RIDGE = 3  # freine l'effet des familles qui ont peu de séries
 PLAFOND = 9
 

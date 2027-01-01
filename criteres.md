@@ -47,6 +47,7 @@ Tirés le 22/12/2026 de mes 286 séries commencées (export Seriebox du 28/11/20
    - en cours, ou saisons manquantes sur la plateforme : -0,5 ; arrêtée sans vraie fin : -0,5 (ce n'est pas un non d'office) ;
    - centrée sur des ados : -1 (ça ne m'intéresse plus trop, d'où l'abandon de *Stranger Things*) ;
    - créateur dont j'ai aimé une série (17 et plus) : +1 ; créateur qui m'a laissé froid (14 et moins) : -1 ;
+   - disponible seulement sur Netflix : -2 (je n'y ai plus accès depuis le 31/12/2026) ;
    - mafia et crime organisé : -2 (rejet que j'ai exprimé) ; conseillée par un proche : +0,5.
 4. Plafond à 9, arrondi au demi-point.
 
