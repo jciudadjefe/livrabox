@@ -98,11 +98,9 @@ DECOUVERTES = {
     "Elian Ventre": ("UCdzO9mE0Fthril_5U0sn6zQ", "humour, défi"),
     "Simon Puech": ("UCMQSwUNSnMOP4IRysfeg8EA", "enquêtes légères"),
     # Même soir : Sylvain Lyve, TERO et Nuja refusés ; il choisit des gens qui le font rire (Maxime Biaggi, Joyca).
+    # Exclus : Mcfly et Carlito (n'aime pas), Théodort (ne supporte pas), y compris au casting d'une autre chaîne.
     "Maxime Biaggi": ("UCwsttsWPse6KzUzUbQDGRPA", "humour, défi"),
     "Djilsi": ("UCEUZRSYr1a2hnBfnpWslFeQ", "humour, défi"),
-    "THEODORT": ("UC3TmGiSjX2Ix3qTjUnIIv4g", "humour, défi"),
-    "Mcfly et Carlito": ("UCDPK_MTu3uTUFJXRVcTJcEw", "humour"),
-    "GOTAGA": ("UCCFqUJYKT97UerMmb6DM0bw", "humour, défi"),
     "Mathieu Blanchard": ("UCEfnxfmu97bdAm1HI3xWoiQ", "course à pied, films"),
 }
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
