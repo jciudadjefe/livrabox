@@ -1,6 +1,6 @@
 # Promos sur les abonnements vidéo déjà signalées à Jérémy
 
-Lu et complété par la tâche du vendredi (étape 9 quinquies). Une promo notée ici n'est plus signalée, sauf nouveau prix ou nouvelles conditions.
+Lu et complété par la tâche du vendredi (étape 9 quinquies). Une promo notée ici n'est plus signalée, sauf nouveau prix ou nouvelles conditions, et sauf l'offre Canal+ avec la F1 en avril et mai 2027.
 
 | Signalée le | Offre | Prix | Après | Conditions | Fin |
 |---|---|---|---|---|---|
