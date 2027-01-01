@@ -1,0 +1,105 @@
+{
+ "updated": "2027-01-01",
+ "jusquau": "2027-01-06",
+ "films": [
+  {
+   "id": "c-boulevard-du-crepuscule",
+   "title": "Boulevard du crépuscule",
+   "by": "Billy Wilder",
+   "an": 1950,
+   "duree": 110,
+   "genre": "Drame",
+   "reco": 7.0,
+   "why": [
+    "8,4 sur IMDb."
+   ],
+   "imdb": "tt0043014",
+   "quand": [
+    {
+     "d": "2027-01-01",
+     "h": "21:00",
+     "c": "Arte"
+    }
+   ]
+  },
+  {
+   "id": "c-rio-bravo",
+   "title": "Rio Bravo",
+   "by": "Howard Hawks",
+   "an": 1959,
+   "duree": 135,
+   "genre": "Western",
+   "reco": 7.0,
+   "why": [
+    "7,9 sur IMDb."
+   ],
+   "imdb": "tt0053221",
+   "quand": [
+    {
+     "d": "2027-01-05",
+     "h": "13:35",
+     "c": "Arte"
+    }
+   ]
+  },
+  {
+   "id": "c-josey-wales-hors-la-loi",
+   "title": "Josey Wales hors-la-loi",
+   "by": "Clint Eastwood",
+   "an": 1976,
+   "duree": 135,
+   "genre": "Western",
+   "reco": 7.0,
+   "why": [
+    "7,8 sur IMDb.",
+    "Tu as mis 16 à Mystic River, du même réalisateur."
+   ],
+   "imdb": "tt0075029",
+   "quand": [
+    {
+     "d": "2027-01-02",
+     "h": "13:30",
+     "c": "Arte"
+    }
+   ]
+  },
+  {
+   "id": "c-bullet-train",
+   "title": "Bullet Train",
+   "by": "David Leitch",
+   "an": 2022,
+   "duree": 135,
+   "genre": "Thriller, Action, Comédie",
+   "reco": 7.0,
+   "why": [
+    "7,3 sur IMDb.",
+    "Tu as mis 17 à Deadpool 2, du même réalisateur."
+   ],
+   "imdb": "tt12593682",
+   "quand": [
+    {
+     "d": "2027-01-03",
+     "h": "21:10",
+     "c": "TF1"
+    }
+   ]
+  },
+  {
+   "id": "c-tv-jim-jones-le-pasteur-tyrannique-aux-913-morts",
+   "title": "Jim Jones : le pasteur tyrannique aux 913 morts",
+   "duree": 70,
+   "genre": "Documentaire",
+   "reco": 6.5,
+   "why": [
+    "Tu as mis 17 à Don't F**k with Cats, autre documentaire sur une affaire vraie."
+   ],
+   "quand": [
+    {
+     "d": "2027-01-06",
+     "h": "22:15",
+     "c": "RMC Story"
+    }
+   ]
+  }
+ ]
+}
