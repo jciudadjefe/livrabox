@@ -18,7 +18,9 @@ Une seule tâche récurrente, chaque matin : partie A tous les jours, puis parti
 - Résultats : top 5 et tous les Français, hommes et femmes. Liens YouTube `https://www.youtube.com/watch?v=ID` ou Canal+, jamais formula1.com. Libellés neutres (« Highlights qualifs · YouTube »).
 - Il aime les courses où tout le monde part en même temps. Jamais de rallye, slalom, ski alpin, saut à ski ni sport d'équipe.
 - Sports qu'il ne connaît pas : la présence de Français est un vrai plus (01/01/2027). À niveau égal, choisis la course où il y en a, et dis-le.
-- Abonnement : Canal+ Sport (avec Eurosport) résilié au 31/05/2027. À partir de juin 2027, privilégie le gratuit (YouTube, L'Équipe, france.tv) et n'indique plus Canal+ ni Eurosport comme chaînes qu'il a.
+- Abonnement : Canal+ Sport (avec Eurosport) en cours jusqu'au 31/05/2027. Il ne compte pas se passer de Canal+ ensuite, à cause de la F1 (01/01/2027) : ne change rien aux chaînes, le point se fait en avril.
+- Dakar 2027 (9 au 23 janvier) : dans « À découvrir » seulement, sans onglet. Il le suit un peu, pour Fernando Alonso ; le rallye en général ne lui plaît pas. Jamais de position, d'abandon ni de classement dans la fiche ; n'y change que les horaires.
+- Cross du Campaccio (6 janvier 2027) : cherche la diffusion la veille et complète `tv`.
 
 ## Onglet Cyclo-cross (`sport-cyclocross`)
 
