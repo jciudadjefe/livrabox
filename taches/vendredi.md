@@ -2,6 +2,8 @@
 
 Pour Jérémy. Réponds en français, ZÉRO SPOIL. Lis d'abord CLAUDE.md et profil.md (sections YouTube et « Musique et concerts »). Jérémy veut que tu sois force de proposition : propose, il fera des retours.
 
+> **Exception du vendredi 01/01/2027 seulement** : la sélection YouTube est renouvelée à la main ce soir, dans le fil « Renouveler mes recos YouTube », à la demande de Jérémy. Ce soir-là, saute les étapes 2, 6, 7 et 8 : n'ajoute, ne remplace et n'expire aucune vidéo, et ne touche à aucun document de `youtube` en `a_voir`. Fais le reste normalement. Dans le message final, pas de sélection de vidéos : une ligne qui renvoie à l'onglet YouTube. Supprime ce paragraphe au passage suivant.
+
 Règles YouTube :
 - Ne propose JAMAIS de vidéos de ses abonnements (liste CHAINES de scripts/youtube_feeds.py). Il veut des vidéos de chaînes qu'il ne suit pas. Jamais de politique ni de géopolitique.
 - Ne supprime JAMAIS un document de la collection `youtube`. Chaque videoId déjà présent, quel que soit son statut (a_voir, vu, skippe, supprime, expire…), ne doit plus jamais être reproposé. `supprime` = retirée par Jérémy.
