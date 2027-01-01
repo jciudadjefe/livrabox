@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>SportTV</title>
-<meta name="claude:search" content="Suivi personnel du sport à la télé, sans spoil : F1, biathlon, MotoGP, IndyCar, WEC et ELMS. Agenda de la semaine avec chaînes, cases « J'ai vu » et « Pas dispo » qui débloquent résultats et classements, suggestions de courses à découvrir, courses près de Niort.">
+<meta name="claude:search" content="Suivi personnel du sport à la télé, sans spoil : F1, biathlon, cyclo-cross, MotoGP, IndyCar, WEC et ELMS. Agenda de la semaine avec chaînes, cases « J'ai vu » et « Pas dispo » qui débloquent résultats et classements, suggestions de courses à découvrir, courses près de Niort.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
@@ -90,7 +90,7 @@ table.std tr.gap td{color:var(--muted);text-align:center;padding:2px}
 .scroll{overflow-x:auto}
 .subtabs{display:flex;gap:6px;margin:0 0 12px}
 .subtab{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:.06em;text-transform:uppercase;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}
-.subtab[aria-pressed="true"]{background:var(--biathlon);border-color:var(--biathlon);color:#fff}
+.subtab[aria-pressed="true"]{background:var(--sub,var(--biathlon));border-color:var(--sub,var(--biathlon));color:#fff}
 .std-grid .card .ctx{padding:0 12px 6px;font-size:13px;display:grid;gap:1px}
 .std-grid .card .ctx span{color:var(--muted)}
 .news{display:grid;gap:0}
@@ -126,16 +126,19 @@ details.past summary{cursor:pointer;color:var(--muted);font-size:14px;padding:6p
 .disc .it.muted{opacity:.5}
 .disc .meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
 .disc .meta .when{font-family:var(--mono);font-size:12.5px}
-.disc .fiche{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:4px 0;padding:8px 10px;background:var(--surface-2);border-radius:6px;font-size:13.5px}
-.disc .fiche dt{color:var(--muted)}
-.disc .fiche dd{margin:0;min-width:0}
-.disc .fiche dd div+div{margin-top:5px}
-.disc .fiche b{font-weight:600}
+.fiche{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:4px 0;padding:8px 10px;background:var(--surface-2);border-radius:6px;font-size:13.5px}
+.fiche dt{color:var(--muted)}
+.fiche dd{margin:0;min-width:0}
+.fiche dd div+div{margin-top:5px}
+.fiche b{font-weight:600}
 .disc .acts{justify-content:flex-start;margin-top:4px}
+.card>details.plus{border-top:1px solid var(--line);padding:4px 14px 8px}
+details.plus summary{cursor:pointer;color:var(--muted);font-size:14px;padding:4px 0}
+.guide{display:grid;gap:8px;font-size:14px;padding:12px 14px}
 .disc-tally{font-size:13px;color:var(--muted);margin:10px 0 0}
-:root{--disc:#6f7d00}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--disc:#c6d65a}}
-:root[data-theme="dark"]{--disc:#c6d65a}
+:root{--disc:#6f7d00;--cyclocross:#96552b}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--disc:#c6d65a;--cyclocross:#dd9a68}}
+:root[data-theme="dark"]{--disc:#c6d65a;--cyclocross:#dd9a68}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:6px;font-size:14px;z-index:20}
 @media (max-width:560px){
   .sess{grid-template-columns:1fr auto}
@@ -164,6 +167,7 @@ details.past summary{cursor:pointer;color:var(--muted);font-size:14px;padding:6p
 var SPORTS=[
   {id:"f1",label:"F1",c:"--f1"},
   {id:"biathlon",label:"Biathlon",c:"--biathlon"},
+  {id:"cyclocross",label:"Cyclo-cross",c:"--cyclocross"},
   {id:"motogp",label:"MotoGP",c:"--motogp"},
   {id:"indycar",label:"IndyCar",c:"--indycar"},
   {id:"endurance",label:"WEC / ELMS",c:"--endurance"}
@@ -277,8 +281,8 @@ function eventCard(spMeta,sp,ev,now,opts){
   var summary="";
   if(ev.summary && eventSeen(sp,ev)) summary='<div class="sess"><div class="when">Résumé</div><div class="name" style="grid-column:2 / -1;white-space:pre-line">'+esc(ev.summary)+'</div></div>';
   var foot=pending.length>1?'<div class="ev-foot"><button class="btn ghost" data-seenall="'+esc(spMeta.id+"::"+ev.id)+'">Tout marquer vu ('+pending.length+')</button></div>':'';
-  return '<article class="card" style="--c:var('+spMeta.c+')"><div class="ev-head"><div class="t"><span class="tag">'+esc(spMeta.label)+(ev.round?' · '+esc(ev.round):'')+'</span><h3>'+esc(ev.name)+'</h3><div class="sub">'+esc([ev.location,dates].filter(Boolean).join(" · "))+'</div>'+(tvOf(sp,ev)?'<div class="sub">TV : <span class="tv">'+esc(tvOf(sp,ev))+'</span></div>':'')+'</div></div>'+
-    sess.map(function(s){return sessRow(sp,ev,s,now);}).join("")+summary+(evLinks?'<div class="ev-links">'+evLinks+'</div>':'')+foot+'</article>';
+  return '<article class="card" style="--c:var('+spMeta.c+')"><div class="ev-head"><div class="t"><span class="tag">'+esc(spMeta.label)+(ev.round?' · '+esc(ev.round):'')+'</span><h3>'+esc(ev.name)+'</h3><div class="sub">'+esc([ev.location,dates].filter(Boolean).join(" · "))+'</div>'+(tvOf(sp,ev)?'<div class="sub">TV : <span class="tv">'+esc(tvOf(sp,ev))+'</span></div>':'')+''+(ev.interet?'<div class="sub"><span class="pill'+(ev.interet==="Facultatif"?'':' free')+'">'+esc(ev.interet)+'</span> '+esc(ev.interetWhy||"")+'</div>':'')+'</div></div>'+
+    sess.map(function(s){return sessRow(sp,ev,s,now);}).join("")+summary+(ficheHtml(ev)?'<details class="plus"><summary>La course en bref</summary>'+(ev.why?'<div>'+esc(ev.why)+'</div>':'')+ficheHtml(ev)+'</details>':'')+(evLinks?'<div class="ev-links">'+evLinks+'</div>':'')+foot+'</article>';
 }
 function pendingCards(ids,now){
   var out=[];
@@ -349,7 +353,37 @@ function bContext(sp,title,asOf,now){
   var f=function(x){return esc(shortEv(x.ev)+" · "+x.s.name)+' <span class="tvl">('+esc(fmtDay.format(x.d))+')</span>';};
   return '<div class="ctx"><div><span>Dernière course :</span> '+(last?f(last):"aucune")+'</div><div><span>Prochaine :</span> '+(next?f(next):"pas encore au calendrier")+'</div></div>';
 }
+function tableCard(m,sp,x,now){var tb=x.tb;
+  var ctx=m.id==="biathlon"?bContext(sp,tb.title,x.asOf,now):"";
+      return '<div class="card"><h4>'+esc(tb.title)+'</h4>'+ctx+'<div class="note">'+esc(x.label)+'</div><div class="scroll"><table class="std"><thead><tr><th>#</th><th>'+esc(tb.nameCol||"Nom")+'</th>'+(tb.rows.some(function(r){return r.team;})?'<th>Équipe</th>':'')+'<th class="pts">'+esc(tb.ptsCol||"Pts")+'</th></tr></thead><tbody>'+
+        (tb.rows||[]).map(function(r){if(r.gap)return '<tr class="gap"><td colspan="4">…</td></tr>';return '<tr'+(r.fr?' class="fr"':'')+'><td class="pos">'+esc(r.pos)+'</td><td>'+esc(r.name)+'</td>'+(tb.rows.some(function(x){return x.team;})?'<td>'+esc(r.team||"")+'</td>':'')+'<td class="pts">'+esc(r.pts)+'</td></tr>';}).join("")+'</tbody></table></div></div>';
+}
+// ---------- cyclo-cross ----------
+// Les classements s'affichent directement (demande de Jérémy, 01/01/2027). Seule exception : un tableau qui compte une course
+// pas cochée de la même série et du même genre attend la case, ou 2 jours après la course (sauf strict:true : jamais sans la case).
+function cxSerie(title){var s=String(title||"").toLowerCase();return /superprestige/.test(s)?"sp":/x2o/.test(s)?"x2o":/coupe du monde/.test(s)?"cm":"";}
+function cxStandingsHtml(m,sp,now){
+  var by={},order=[],wait={};
+  (sp.standings||[]).filter(function(x){return t(x.asOf);}).sort(function(a,b){return t(b.asOf)-t(a.asOf);}).forEach(function(snap){(snap.tables||[]).forEach(function(tb){
+    var k=tableKey(tb),se=cxSerie(tb.title),g=bGender(tb.title),bl=[];
+    (sp.events||[]).forEach(function(ev){(ev.sessions||[]).forEach(function(s){
+      if(s.protected && (!se || ev.serie===se) && bSessGender(s.name)===g && t(s.start)<t(snap.asOf) && !isSeen(sp,ev,s) && (s.strict||!stale(s))) bl.push({ev:ev,s:s});});});
+    if(by[k]) return;
+    if(bl.length){wait[k]=wait[k]||bl;return;}
+    by[k]={tb:tb,label:snap.label||"",asOf:snap.asOf,wait:wait[k]};order.push(k);
+  });});
+  var card=function(x){return tableCard(m,sp,x,now)+(x.wait?x.wait.map(function(b){return '<div class="tarp"><strong>Plus récent masqué</strong>Il compte « '+esc(b.ev.name+" · "+b.s.name)+' ».'+markBtns(b.ev,b.s)+'</div>';}).join(""):"");};
+  if(stdSub==="M") stdSub="H";
+  var html='<nav class="subtabs" style="--sub:var(--cyclocross)">'+[["H","Hommes"],["F","Femmes"]].map(function(g){return '<button class="subtab" data-sub="'+g[0]+'" aria-pressed="'+(g[0]===stdSub)+'">'+g[1]+'</button>';}).join("")+'</nav>';
+  var mine=order.map(function(k){return by[k];}).filter(function(x){return bGender(x.tb.title)===stdSub;});
+  html+='<div class="stack">'+mine.filter(function(x){return cxSerie(x.tb.title)==="cm";}).map(card).join("")+'</div>';
+  var oth=mine.filter(function(x){return cxSerie(x.tb.title)!=="cm";});
+  if(oth.length) html+='<details class="past"'+(revealed.cx?' open':'')+' data-keep="cx"><summary>Les deux autres challenges : Superprestige et X2O Trofee</summary><div class="stack">'+oth.map(card).join("")+'</div></details>';
+  if(sp.guide) html+='<details class="past"'+(revealed.cxg?' open':'')+' data-keep="cxg"><summary>Comment ça marche</summary><div class="card guide">'+sp.guide.split("\n").map(function(l){var i=l.indexOf(" : ");return '<div>'+(i>0&&i<45?'<b>'+esc(l.slice(0,i))+'</b>'+esc(l.slice(i)):esc(l))+'</div>';}).join("")+'</div></details>';
+  return html;
+}
 function standingsHtml(m,sp,now){
+  if(m.id==="cyclocross") return cxStandingsHtml(m,sp,now);
   var cut=cutoff(sp,now),v=visibleStandings(sp,cut,now),html="";
   if(v.hiddenNewer && v.blockers.length){
     var bl=v.blockers.slice(0,8);
@@ -368,11 +402,7 @@ function standingsHtml(m,sp,now){
     tables=tables.filter(function(x){return bGender(x.tb.title)===stdSub;});
   }
   if(tables.length){
-    html+='<div class="std-grid">'+tables.map(function(x){var tb=x.tb;
-      var ctx=m.id==="biathlon"?bContext(sp,tb.title,x.asOf,now):"";
-      return '<div class="card"><h4>'+esc(tb.title)+'</h4>'+ctx+'<div class="note">'+esc(x.label)+'</div><div class="scroll"><table class="std"><thead><tr><th>#</th><th>'+esc(tb.nameCol||"Nom")+'</th>'+(tb.rows.some(function(r){return r.team;})?'<th>Équipe</th>':'')+'<th class="pts">Pts</th></tr></thead><tbody>'+
-        (tb.rows||[]).map(function(r){if(r.gap)return '<tr class="gap"><td colspan="4">…</td></tr>';return '<tr'+(r.fr?' class="fr"':'')+'><td class="pos">'+esc(r.pos)+'</td><td>'+esc(r.name)+'</td>'+(tb.rows.some(function(x){return x.team;})?'<td>'+esc(r.team||"")+'</td>':'')+'<td class="pts">'+esc(r.pts)+'</td></tr>';}).join("")+'</tbody></table></div></div>';
-    }).join("")+'</div>';
+    html+='<div class="std-grid">'+tables.map(function(x){return tableCard(m,sp,x,now);}).join("")+'</div>';
   }
   if(!v.tables.length && (sp.standings||[]).length && !v.blockers.length){
     html+='<div class="tarp"><strong>Classement masqué</strong>'+(cut?esc("Il apparaîtra quand tu auras coché « "+cut.ev.name+" · "+cut.s.name+" »."):"")+(cut?markBtns(cut.ev,cut.s):"")+'</div>';
@@ -437,7 +467,7 @@ function discoverHtml(now){
     else if(begun) acts=b("no","Pas envie",1)+b("skip","Pas dispo",1)+b("yes","Vu");
     else acts=b("no","Pas envie",1)+b("want","Ça me tente");
     var links=(it.links||[]).map(link).filter(Boolean).join("");
-    return '<div class="it'+(st==="no"?' muted':'')+'"><span class="tag">'+esc(it.sport||"")+'</span><h3>'+esc(it.name)+'</h3><div class="meta"><span class="when">'+esc(when(it))+'</span>'+(it.place?'<span>'+esc(it.place)+'</span>':'')+(it.tv?'<span>TV : <span class="tv">'+esc(it.tv)+'</span></span>':'')+'</div>'+(it.why?'<div class="why">'+esc(it.why)+'</div>':'')+ficheHtml(it)+(it.note?'<div class="why">'+esc(it.note)+'</div>':'')+(st==="no"?'':(links?'<div class="links" style="display:flex;flex-wrap:wrap;gap:6px">'+links+'</div>':''))+'<span class="acts">'+acts+'</span></div>';
+    return '<div class="it'+(st==="no"?' muted':'')+'"><span class="tag">'+esc(it.sport||"")+'</span><h3>'+esc(it.name)+'</h3><div class="meta"><span class="when">'+esc(when(it))+'</span>'+(it.youtube?'<span class="pill free">Gratuit sur YouTube</span>':'')+(it.place?'<span>'+esc(it.place)+'</span>':'')+(it.tv?'<span>TV : <span class="tv">'+esc(it.tv)+'</span></span>':'')+'</div>'+(it.why?'<div class="why">'+esc(it.why)+'</div>':'')+ficheHtml(it)+(it.note?'<div class="why">'+esc(it.note)+'</div>':'')+(st==="no"?'':(links?'<div class="links" style="display:flex;flex-wrap:wrap;gap:6px">'+links+'</div>':''))+'<span class="acts">'+acts+'</span></div>';
   }).join("")+'</div>';
   if(hiddenN) html+='<p class="disc-tally"><button class="btn ghost sm" data-reveal="disc">'+(revealed.disc?'Masquer les '+hiddenN+' « Pas dispo » / « Pas envie »':'Afficher les '+hiddenN+' masquées (« Pas dispo » / « Pas envie »)')+'</button></p>';
   var tally={};
@@ -463,7 +493,7 @@ function renderInner(){
     var pc=pendingCards(ids,now);
     html+='<section><h2>À rattraper</h2><p class="lead">Ce que tu n\'as pas encore coché. Tant que c\'est le cas, résultats, classements et news de ce sport restent masqués. Les essais libres F1 ne sont jamais masqués. Une session non cochée 2 jours après sa fin sort de cette liste, mais classements et news ne bougent pas tant que tu n\'as pas indiqué « J\'ai vu » ou « Pas dispo ». « Pas dispo » veut dire que tu ne la regarderas pas : elle compte comme vue, et son résultat, les classements et les news s\'affichent aussitôt.</p><div class="stack">'+(pc||'<div class="card"><div class="empty">Tu es à jour. Rien à rattraper.</div></div>')+'</div></section>';
     html+='<section><h2>Cette semaine</h2>'+agendaHtml(upcomingRows(ids,now,8,30),now)+'</section>';
-    html+='<section><h2>À découvrir</h2><p class="lead">Des courses où tout le monde part en même temps, dans des sports que tu ne suis pas encore. Dis-moi ce qui te tente : la mise à jour du jeudi s\'en sert pour choisir les suggestions suivantes. Aucun résultat n\'est affiché ici.</p>'+discoverHtml(now)+'</section>';
+    html+='<section><h2>À découvrir</h2><p class="lead">Des courses où tout le monde part en même temps, dans des sports que tu ne suis pas encore. Le cyclo-cross a maintenant son onglet. Dis-moi ce qui te tente : la mise à jour du jeudi s\'en sert pour choisir les suggestions suivantes. Aucun résultat n\'est affiché ici.</p>'+discoverHtml(now)+'</section>';
     html+='<section><h2>News</h2>'+newsHtml(ids,now,10)+'</section>';
     html+='<section><h2>Près de Niort</h2>'+localHtml(3)+'</section>';
     html+=quickLinks();
@@ -477,7 +507,7 @@ function renderInner(){
       if(pc2) html+='<section><h2>À rattraper</h2><div class="stack">'+pc2+'</div></section>';
       html+='<section><h2>Prochaines sessions</h2>'+agendaHtml(upcomingRows([r],now,21,10),now)+'</section>';
       html+='<section><h2>Classement</h2>'+standingsHtml(m,sp,now)+'</section>';
-      html+='<section><h2>News</h2>'+newsHtml([r],now,0)+'</section>';
+      if(r!=="cyclocross" || (sp.news||[]).length) html+='<section><h2>News</h2>'+newsHtml([r],now,0)+'</section>';
       html+='<section><h2>Calendrier</h2>'+calendarHtml(m,sp,now)+'</section>';
       if(sp.note) html+='<p class="status">'+esc(sp.note)+'</p>';
     }
@@ -486,7 +516,7 @@ function renderInner(){
 }
 
 // champs ajoutés par fusion (sans réécrire les tableaux) : results {"eventId|sessionId":texte}, summaries {eventId:texte}, standingsById {id:instantané}
-// depuis février 2027, la clé d'une case est "sport:eventId|sessionId" ; avant, "eventId|sessionId"
+// depuis février 2027 (et pour tout le cyclo-cross), la clé d'une case est "sport:eventId|sessionId" ; avant, "eventId|sessionId"
 function normalize(raw,docId){
   var d;
   try{d=JSON.parse(JSON.stringify(raw));}catch(e){return raw;}
@@ -495,7 +525,7 @@ function normalize(raw,docId){
   var sid=String(docId||"").replace(/^sport-/,"");
   d.events.forEach(function(ev){
     var first=((ev.sessions||[])[0]||{}).start||"";
-    ev._k=(first>="2027-02-01")?sid+":":"";
+    ev._k=(sid==="cyclocross"||first>="2027-02-01")?sid+":":"";
     if(!ev.summary && typeof S[ev.id]==="string") ev.summary=S[ev.id];
     (ev.sessions||[]).forEach(function(s){var r=R[ev.id+"|"+s.id];if(!s.result && typeof r==="string") s.result=r;});
   });
@@ -532,6 +562,8 @@ document.addEventListener("click",function(e){
   if(a){var p=a.getAttribute("data-seenall").split("::"),sp=sport(p[0]),now=new Date();if(!sp)return;var ev=(sp.events||[]).find(function(x){return x.id===p[1];});if(!ev)return;
     var ch={};(ev.sessions||[]).forEach(function(s){if(s.protected&&started(s,now)){seen[key(ev,s)]=true;ch[key(ev,s)]=true;}});persist(ch);render();toast("Épreuve marquée comme vue");}
 });
+// garde ouverts les blocs dépliés quand la page se redessine
+document.addEventListener("toggle",function(e){var k=e.target.getAttribute&&e.target.getAttribute("data-keep");if(k)revealed[k]=e.target.open;},true);
 window.addEventListener("hashchange",function(){render();window.scrollTo(0,0);});
 renderTabs();
 
