@@ -49,6 +49,7 @@ FAMILLES = [("polici", "enq"), ("crime", "crime"), ("criminel", "crime"), ("thri
             ("fantasy", "fantasy"), ("historique", "costume"), ("espionnage", "espion"), ("judiciaire", "jur"), ("médica", "med"), ("comédie", "com"),
             ("sitcom", "com"), ("super-héros", "super"), ("adolescen", "teen"), ("dram", "drame"), ("animation", "anim")]
 ANCIEN = 1995  # avant cette année, ses notes sont 0,4 point sur 20 sous le calcul (79 films, 01/01/2027) : -0,5 sur 10
+TROP_VIEUX = 1960  # « film des années 50, non, pas du tout » (01/01/2027)
 GENRES = [("comédie policière", "Comédie policière"), ("comédie horrifique", "Comédie horrifique"), ("comédie romantique", "Comédie romantique"),
           ("comédie dramatique", "Comédie dramatique"), ("polici", "Policier"), ("crime", "Policier"), ("thriller", "Thriller"), ("science-fiction", "Science-Fiction"),
           ("horreur", "Horreur"), ("fantastique", "Fantastique"), ("fantasy", "Fantasy"), ("biograph", "Biographie"), ("guerre", "Guerre"), ("western", "Western"),
@@ -239,6 +240,8 @@ def main():
         f["note_imdb"], f["votes"] = notes[f["imdb"]]
         if f["imdb"] in vus or f["id"] in saisies or f["imdb"] in ecartes:
             rejets["déjà vus ou écartés"].append(f["title"]); continue
+        if (f["an"] or 9999) < TROP_VIEUX:
+            rejets["trop vieux"].append(f["title"]); continue
         if f["votes"] < VOTES:
             rejets["trop peu de votes"].append(f["title"]); continue
         adj = "polar" if {"Policier", "Comédie policière"} & set(f["genres"]) else ""

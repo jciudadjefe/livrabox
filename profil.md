@@ -113,6 +113,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Silo** (Hugh Howey) : abandonné (novembre 2026). Trop long, l'histoire n'avançait pas, je m'ennuyais et je me forçais à lire.
 - **Les livres anciens** (27/12/2026) : *1984*, vraiment pas aimé. J'ai l'impression qu'aucun livre ancien ne m'a plu pour l'instant, mais je reste ouvert à en tenter un. (Contre-exemple dans mes notes : *Des fleurs pour Algernon*, 1966, 17.)
 - **Les livres scientifiques et documentaires** (01/01/2027) : pas envie en ce moment, je veux de la fiction (un roman à base de science, oui). *Le Grand Bordel de l'évolution* (Léo Grasset) : c'était bien, mais l'histoire autour de l'auteur me gêne ; je ne sais plus si je l'ai fini.
+- **Les films des années 50** et plus vieux : non, pas du tout (01/01/2027, à propos de *Boulevard du crépuscule* à la télé).
 - **Becky Chambers** : je n'aime pas. Ne plus me la proposer (22/12/2026). *L'Espace d'un an* ne m'a laissé aucun souvenir.
 - ***Dans la forêt*** (Jean Hegland, a priori ; acheté sur Kindle) : abandonné (décembre 2026), je ne compte pas le retenter (ma chérie l'a lu). Pour le thème faune et flore, je pense plutôt à du nature writing (« The Wild », titre à confirmer).
 - **Les suites sans le tome 1** : ne jamais me recommander un tome 2 ou plus si je n'ai pas lu le premier (remarque du 28/11/2026 sur *Il était deux fois*, tome 2 de la série Caleb Traskman de Thilliez). Recommander le tome 1 à la place.
@@ -187,7 +188,8 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *The Devil's Hour* (Prime Video) : commencée, 1 épisode vu, « très cool » (25/12/2026). *The Missing* me tentait aussi. À regarder plutôt le soir, pour son côté un peu horrifique (01/01/2027).
 - *Steins;Gate* : peut-être un jour, mais pas envie d'un animé en ce moment (22/12/2026). Mise de côté jusqu'au 22/03/2027.
 - *Atomka* (Thilliez) : je veux l'acheter, mais j'attends une promo Kindle. *Vertige* : déjà acheté (22/12/2026).
-- *Memories of Murder* et *Comancheria* : je ne les connais pas, donc pas d'avis (22/12/2026).
+- *Memories of Murder* et *Comancheria* : je ne les connais pas, donc pas d'avis (22/12/2026). *Comancheria* : je vais y jeter un œil (01/01/2027).
+- *Fallout* (Prime Video) : je vais y jeter un œil (01/01/2027), même si le jeu de base ne me tentait pas spécialement.
 - *Les Revenants* : voulais la commencer le 12/12/2026, mais elle n'est pas dans ma formule Canal+.
 - *Outreau, un cauchemar français* (Netflix, true crime) : arrêtée à 2 épisodes sur 4 (31/12/2026), faute d'accès à Netflix. Ce n'est pas un rejet.
 - *Le Chant du loup* (2019, François Civil) : vu avec ma chérie le 24/12/2026, **16-17** (16,5 retenu). Adoré : très prenant, très angoissant. L'émission *Legend* avec une « oreille d'or » de la Marine m'avait donné envie.
@@ -196,7 +198,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - **Au ciné** : je vais au CGR Niort et au Moulin du Roc ; je veux l'affiche notée pour moi, filtrable par jour, heure et VF/VOSTFR (19/12/2026). Dans Suivi Médias, je ne veux pas de compteur à côté des onglets, et le menu ne doit pas bouger quand je change d'onglet.
 - **Films au ciné cochés** (19/12/2026) : *Karma* vu (15). *Jupiter* : 13 de mémoire (à vérifier sur Seriebox), bien mais un peu déçu, il n'y a pas de fin. *Dune : Troisième partie*, non : le premier était trop politique et trop long. *Avengers: Doomsday* : pas intéressé (raison à demander).
 - *Loups Garous* saison 3 (Canal+) : en cours, 1 épisode vu (remise « en cours » dans le Suivi Médias le 27/12/2026). J'ai « giga envie » de la binge-watcher (saisons 1 et 2 notées 18). 01/01/2027 : 3-4 épisodes vus, « trop bien, vraiment j'adore ». Encore un épisode vu l'après-midi du 01/01, « vraiment bien » : je suis à jour. Sortie d'un épisode par semaine, ce qui me frustre : j'ai envie de la dévorer.
-- *Spotless* : marquée « en cours » dans le Suivi Médias (27/12/2026). 1 épisode vu, « ça avait l'air cool » (01/01/2027).
+- *Spotless* : marquée « en cours » dans le Suivi Médias (27/12/2026). 1 épisode vu, « ça avait l'air cool » (01/01/2027). Pas envie de la payer en VOD : ne plus la pousser tant qu'elle n'est pas dans mes abonnements.
 - **Livres que je relirais demain** (01/01/2027) : *Hidden Pictures* (17), vu en promo Kindle en anglais, pour comprendre comment tout se mettait en place, et *Projet Dernière Chance* (19), même si je l'ai lu il n'y a pas longtemps. Pas de 3e en tête.
 - *Le Boyfriend* (McFadden) : pas en ce moment, à reproposer fin mars 2027 (27/12/2026).
 - *Dark* : revisionnage arrêté (31/12/2026), faute d'accès à Netflix. Ce n'est pas un rejet : la série reste à 19.

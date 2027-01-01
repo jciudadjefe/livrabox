@@ -75,6 +75,7 @@ Tirés de 701 films notés (22/12/2026), avec leur note IMDb et leur réalisateu
 - **La note IMDb compte plus que le genre.** Sous 6,5, presque jamais de coup de cœur ; à 8,5 et plus, 38 % de notes à 17 et plus.
 - **Genres** : policier et biographie un peu au-dessus ; comédies policières et horrifiques, animation et comédies dramatiques en dessous.
 - **Réalisateur** : on ajoute l'écart habituel entre mes notes pour ses films et la note attendue.
+- **Films d'avant 1960** : jamais proposés (dit le 01/01/2027).
 - **Non testé** : +0,5 pour les films à twist et +0,5 pour les polars, parce que je les aime.
 - **Test à l'aveugle** : 30 % de 17 et plus dans le quart le mieux classé, 2 % dans le dernier. Erreur moyenne de 1,3 point sur 20, contre 1,5 en donnant toujours ma moyenne.
 
