@@ -47,7 +47,7 @@ Avatar: The Last Airbender: anim fantasy
 Chernobyl: reel drame
 Chosen: thriller
 Complete Savages: com
-Dahmer - Monster: The Jeffrey Dahmer Story: reel crime
+Dahmer: Monster: The Jeffrey Dahmer Story: reel crime
 Dopesick: reel drame
 Forever (2014): enq proc
 Friday Night Lights: drame teen
@@ -295,3 +295,5 @@ What We Do in the Shadows: com horreur
 Loups Garous: jeu fr
 Mind Field: doc
 Fernando: doc sport
+Spotless: crime
+The Devil's Hour: myst enq uk

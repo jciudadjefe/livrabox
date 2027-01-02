@@ -67,6 +67,11 @@
   "title": "Jurassic Park",
   "status": "pas_pour_moi"
  },
+ "l-l-adversaire": {
+  "kind": "livre",
+  "title": "L'Adversaire",
+  "status": "envie"
+ },
  "l-la-nuit-des-temps": {
   "kind": "livre",
   "title": "La Nuit des temps",
@@ -76,6 +81,11 @@
   "kind": "livre",
   "title": "Le Boyfriend",
   "status": "plus_tard"
+ },
+ "l-les-apparences": {
+  "kind": "livre",
+  "title": "Les Apparences (Gone Girl)",
+  "status": "envie"
  },
  "l-manuscrit-inacheve": {
   "kind": "livre",
@@ -87,7 +97,7 @@
   "kind": "livre",
   "title": "On était des loups",
   "status": "fini",
-  "note": 16.5
+  "note": 16
  },
  "l-sang-des-innocents": {
   "kind": "livre",
@@ -186,7 +196,7 @@
   "kind": "film",
   "title": "Le Chant du loup",
   "status": "fini",
-  "note": 16.5
+  "note": 16
  },
  "web-film-sirat": {
   "kind": "film",

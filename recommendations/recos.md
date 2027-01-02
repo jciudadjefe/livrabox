@@ -64,7 +64,6 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - année : 2018
 - genre : Faune et flore, contemporain, drame
 - possédé : non
-- envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
 - ordre : 11
@@ -422,14 +421,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle (en anglais, la trilogie entière)
 - lot : 2026-11-28
-- ordre : 99
+- ordre : 107
 - livraddict : https://www.livraddict.com/biblio/livre/l-assassin-royal-tome-01-l-apprenti-assassin.html
 - moyenne : 17,2
 - stats : Livraddict
 - votes : 1905
 - lecteurs : 3561
 - pages : 412
-- pourquoi : Note de reco : 6,5/10. Une fantasy racontée par un seul narrateur, donc facile à suivre. Pour alterner après les thrillers. En fantasy, tu as mis 17 ou 18 aux Harry Potter, mais 15 au Puits des mémoires.
+- pourquoi : Note de reco : 6/10. Une fantasy racontée par un seul narrateur, donc facile à suivre. Pour alterner après les thrillers. En fantasy, tu as mis 17 ou 18 aux Harry Potter, mais 15 au Puits des mémoires.
 
 ### Ma vie sans gravité
 - id : l-ma-vie-sans-gravite
@@ -589,7 +588,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 26
+- ordre : 29
 - moyenne : 17,2
 - votes : 3838
 - lecteurs : 5758
@@ -599,7 +598,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 665
 - prix : 14,99
 - prix relevé le : 2027-01-01
-- pourquoi : Note de reco : 8/10. Moyenne de 17,2, pour un fan de Thilliez.
+- pourquoi : Note de reco : 7,5/10. Moyenne de 17,2, pour un fan de Thilliez.
 
 ### Juste une ombre
 - id : l-juste-une-ombre
@@ -610,7 +609,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 70
+- ordre : 68
 - kindle : https://www.amazon.fr/s?k=Juste+une+ombre+Karine+Giebel&i=digital-text
 - livraddict : https://www.livraddict.com/biblio/livre/juste-une-ombre.html
 - moyenne : 17,1
@@ -782,7 +781,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 67
+- ordre : 78
 - moyenne : 16,0
 - stats : Livraddict
 - votes : 202
@@ -790,7 +789,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 334
 - livraddict : https://www.livraddict.com/biblio/livre/et-toujours-les-forets.html
 - kindle : https://www.amazon.fr/s?k=Et+toujours+les+forêts+Sandrine+Collette&i=digital-text
-- pourquoi : Note de reco : 7/10. Book club faune et flore. Collette côté SF post-apocalyptique. Tu as mis 16,5 à On était des loups, de la même autrice.
+- pourquoi : Note de reco : 6,5/10. Book club faune et flore. Collette côté SF post-apocalyptique. Tu as mis 16 à On était des loups, de la même autrice.
 
 ### Le Meurtre de Roger Ackroyd (The Murder of Roger Ackroyd)
 - id : l-roger-ackroyd
@@ -837,7 +836,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 71
+- ordre : 69
 - moyenne : 16,0
 - votes : 646
 - lecteurs : 843
@@ -857,7 +856,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : non
 - source : Book club faune et flore
 - lot : 2026-12-12
-- ordre : 68
+- ordre : 79
 - moyenne : 15,3
 - stats : Livraddict
 - votes : 93
@@ -865,7 +864,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - pages : 288
 - livraddict : https://www.livraddict.com/biblio/livre/animal-1.html
 - kindle : https://www.amazon.fr/s?k=Animal+Sandrine+Collette&i=digital-text
-- pourquoi : Note de reco : 7/10. Book club faune et flore, version thriller. La moyenne la plus basse de la sélection.
+- pourquoi : Note de reco : 6,5/10. Book club faune et flore, version thriller. La moyenne la plus basse de la sélection.
 
 ### Replay
 - id : l-replay
@@ -876,7 +875,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 69
+- ordre : 67
 - moyenne : 15,9
 - votes : 256
 - lecteurs : 390
@@ -897,7 +896,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Ta liste d'envies
 - lot : 2026-11-28
-- ordre : 72
+- ordre : 70
 - moyenne : 16,0
 - stats : Livraddict (ta liste d'envies)
 - livraddict : https://www.livraddict.com/biblio/livre/celle-qui-sait.html
@@ -911,7 +910,6 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - année : 2011
 - genre : Thriller
 - possédé : oui
-- envie livraddict : oui
 - source : Ta bibliothèque Kindle
 - lot : 2026-11-28
 - ordre : 5
@@ -1312,7 +1310,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Déjà sur ton Kindle
 - lot : 2026-11-28
-- ordre : 73
+- ordre : 71
 - livraddict : https://www.livraddict.com/biblio/livre/le-guide-galactique-h2g2-tome-1-guide-du-routard-galactique-le-guide-galactique-le-routard-galactique-le-guide-du-voyageur-galactique.html
 - moyenne : 16,0
 - stats : Livraddict
@@ -1517,7 +1515,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Ta PAL Livraddict
 - lot : 2026-12-27
-- ordre : 74
+- ordre : 72
 - livraddict : https://www.livraddict.com/biblio/livre/seul-le-silence.html
 - moyenne : 16,0
 - stats : Livraddict
@@ -1818,7 +1816,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 101
+- ordre : 100
 - moyenne : 15,6
 - stats : Livraddict
 - votes : 105
@@ -1859,7 +1857,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - lecteurs : 107
 - pages : 640
 - livraddict : https://www.livraddict.com/biblio/livre/histoires-de-la-nuit.html
-- pourquoi : Note de reco : 5,5/10. Un roman noir au style très littéraire, avec de longues phrases. Tu as mis 16,5 à On était des loups, mais pour son style naturel.
+- pourquoi : Note de reco : 5,5/10. Un roman noir au style très littéraire, avec de longues phrases. Tu as mis 16 à On était des loups, mais pour son style naturel.
 
 ### Le Douzième Chapitre
 - id : l-douzieme-chapitre
@@ -1869,7 +1867,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 76
+- ordre : 73
 - moyenne : 15,7
 - stats : Livraddict
 - votes : 323
@@ -1886,7 +1884,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 104
+- ordre : 103
 - moyenne : 16,1
 - stats : Livraddict
 - votes : 277
@@ -1903,7 +1901,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 105
+- ordre : 104
 - moyenne : 15,8
 - stats : Livraddict
 - livraddict : https://www.livraddict.com/biblio/livre/les-promises.html
@@ -1933,7 +1931,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 78
+- ordre : 75
 - moyenne : 16,7
 - stats : Livraddict
 - votes : 644
@@ -1949,7 +1947,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 28
+- ordre : 27
 - moyenne : 17,6
 - stats : Livraddict
 - votes : 161
@@ -1967,7 +1965,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - envie livraddict : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 103
+- ordre : 102
 - moyenne : 17,3
 - stats : Livraddict
 - votes : 3374
@@ -1983,7 +1981,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 80
+- ordre : 77
 - moyenne : 16,6
 - stats : Livraddict
 - votes : 616
@@ -2000,14 +1998,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 102
+- ordre : 101
 - moyenne : 15,7
 - stats : Livraddict
 - votes : 107
 - lecteurs : 187
 - pages : 191
 - livraddict : https://www.livraddict.com/biblio/livre/la-trilogie-des-jumeaux-tome-1-le-grand-cahier.html
-- pourquoi : Note de reco : 6,5/10. Très court : 191 pages. Tu as les trois tomes : Le Grand Cahier, La Preuve, Le Troisième Mensonge. Tu as mis 16,5 à On était des loups, mais 13 à Petit pays.
+- pourquoi : Note de reco : 6,5/10. Très court : 191 pages. Tu as les trois tomes : Le Grand Cahier, La Preuve, Le Troisième Mensonge. Tu as mis 16 à On était des loups, mais 13 à Petit pays.
 
 ### Filles de la mer
 - id : l-filles-de-la-mer
@@ -2051,7 +2049,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 107
+- ordre : 106
 - moyenne : 17,4
 - stats : Livraddict
 - votes : 535
@@ -2067,7 +2065,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 77
+- ordre : 74
 - moyenne : 16,4
 - stats : Livraddict
 - votes : 516
@@ -2102,7 +2100,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 27
+- ordre : 26
 - moyenne : 18,0
 - stats : Livraddict
 - votes : 1326
@@ -2136,7 +2134,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 79
+- ordre : 76
 - moyenne : 17,1
 - stats : Livraddict
 - votes : 481
@@ -2205,7 +2203,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 100
+- ordre : 99
 - moyenne : 16,4
 - stats : Livraddict
 - votes : 226
@@ -2238,14 +2236,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 106
+- ordre : 105
 - moyenne : 16,5
 - stats : Livraddict
 - votes : 588
 - lecteurs : 837
 - pages : 334
 - livraddict : https://www.livraddict.com/biblio/livre/ne-d-aucune-femme.html
-- pourquoi : Note de reco : 6,5/10. Un roman noir court : 334 pages. Tu as mis 16,5 à On était des loups.
+- pourquoi : Note de reco : 6,5/10. Un roman noir court : 334 pages. Tu as mis 16 à On était des loups.
 
 ### Nous rêvions juste de liberté
 - id : l-nous-revions-juste
@@ -2262,7 +2260,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - lecteurs : 870
 - pages : 421
 - livraddict : https://www.livraddict.com/biblio/livre/nous-revions-juste-de-liberte.html
-- pourquoi : Note de reco : 7,5/10. Noté 17,8 sur 685 votes. Un autre Loevenbruck, J'irai tuer pour vous, est dans tes envies. Une histoire racontée à la première personne : tu as mis 16,5 à On était des loups.
+- pourquoi : Note de reco : 7,5/10. Noté 17,8 sur 685 votes. Un autre Loevenbruck, J'irai tuer pour vous, est dans tes envies. Une histoire racontée à la première personne : tu as mis 16 à On était des loups.
 
 ### Pachinko
 - id : l-pachinko
@@ -2289,14 +2287,14 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 75
+- ordre : 80
 - moyenne : 17,2
 - stats : Livraddict
 - votes : 510
 - lecteurs : 686
 - pages : 194
 - livraddict : https://www.livraddict.com/biblio/livre/arrete-avec-tes-mensonges-arrete-avec-tes-mensonges.html
-- pourquoi : Note de reco : 7/10. Très court : 194 pages. Il a donné un film. Attention : seulement 12 à Vous n'aurez pas ma haine, autre récit vrai.
+- pourquoi : Note de reco : 6,5/10. Très court : 194 pages. Il a donné un film. Attention : seulement 12 à Vous n'aurez pas ma haine, autre récit vrai.
 
 ### Prendre son souffle
 - id : l-prendre-son-souffle
@@ -2306,7 +2304,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - possédé : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
-- ordre : 29
+- ordre : 28
 - moyenne : 18,1
 - stats : Livraddict
 - votes : 31
@@ -2321,6 +2319,7 @@ Format : un titre `###` par reco, puis des lignes `- clé : valeur`. Zéro spoil
 - année : 2020
 - genre : Drame, contemporain
 - possédé : oui
+- envie livraddict : oui
 - source : Dans tes ebooks
 - lot : 2027-01-02b
 - ordre : 44

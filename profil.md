@@ -1,6 +1,6 @@
 # Mon profil de lecteur et de spectateur
 
-Profil déduit de mes notes Livraddict et Seriebox (exports du 28/11/2026). À mettre à jour à chaque nouvel export ou quand un goût change. Les sections « Ce que j'aime » et « Ce que je n'aime pas » sont des tendances tirées des notes, pas des règles absolues.
+Profil déduit de mes notes Livraddict et Seriebox (exports du 02/01/2027). À mettre à jour à chaque nouvel export ou quand un goût change. Les sections « Ce que j'aime » et « Ce que je n'aime pas » sont des tendances tirées des notes, pas des règles absolues.
 
 ## En chiffres
 
@@ -42,7 +42,7 @@ Rythme de lecture : environ 34 livres en 2025 et 25 en 2026 à fin novembre.
 - **Réalisateurs favoris** : **Christopher Nolan** (*Interstellar*, *Inception*, *Memento*, *Le Prestige*), **David Fincher** (*Seven*, *Fight Club*, *Gone Girl*, *The Game*), **Denis Villeneuve** (*Prisoners*, *Premier contact*), **Tarantino** (*Pulp Fiction*, *Reservoir Dogs*).
 - **Films d'émotion** : *La Vie est belle*, *Hatchi*, *Whiplash*, *La La Land*, *L'Odyssée de Pi*. *Patients* (Grand Corps Malade, vu avec ma chérie le 13/12/2026) : 16, très sympa et très touchant.
 - **Origines** : surtout des films américains, mais mes meilleures moyennes vont aux films allemands (15,9, avec *La Vague*, *Who Am I*, *La Vie des autres*). J'apprécie aussi le cinéma coréen (*Parasite*, *Okja*).
-- **Tendance de décembre 2026** (bilan du 01/01/2027) : l'émotion sobre me réussit (*Patients* 16, *Sur la route de Madison* 16, et en livre *On était des loups* 16,5). L'émotion surchargée de rebondissements, non (*Changer l'eau des fleurs* 13).
+- **Tendance de décembre 2026** (bilan du 01/01/2027) : l'émotion sobre me réussit (*Patients* 16, *Sur la route de Madison* 16, et en livre *On était des loups* 16). L'émotion surchargée de rebondissements, non (*Changer l'eau des fleurs* 13).
 - ***Everything Everywhere All at Once*** : abandonné (22/12/2026). J'adore ce thème (un peu voyage temporel), mais c'était trop « what the fuck ».
 
 ### YouTube
@@ -143,7 +143,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Lecture** : surtout en ebook et en français, avec des relectures en anglais (*Harry Potter*). Je suis ouvert à lire en anglais si le niveau n'est pas difficile (vocabulaire courant, style direct). Je lis les séries policières dans l'ordre.
 - **La lecture d'abord** (01/01/2027) : en ce moment, je pense lire plus que je ne regarde de séries ou de films. Lire le soir dans mon lit est un gros bonheur. Je ne me souviens pas toujours de ce que j'ai lu, et ça ne me dérange pas : ce qui compte, c'est de passer un bon moment.
 - **Alterner** : je change généralement de style d'un livre à l'autre (un thriller, puis une SF, puis une romance…).
-- **Notes qui divergent** (02/01/2027) : pour les films et séries, la note de Seriebox fait foi sur une note donnée de mémoire, sauf si je corrige explicitement.
+- **Notes qui divergent** (02/01/2027) : pour les films et séries, la note de Seriebox fait foi (et pour les livres, celle de Livraddict) sur une note donnée de mémoire, sauf si je corrige explicitement.
 - **Où je note** : je laisse un avis sur Livraddict pour chaque livre lu (les exports Livraddict contiennent donc mes avis). Films et séries : je note uniquement sur Seriebox, pas sur SensCritique ni Letterboxd. Je donne le thème du book club chaque mois.
 - **Formulations** (27/12/2026) : je n'aime pas « Pour qui a aimé X ». Me parler directement de mes notes : « Tu as mis 17 à X ». Un 15 n'est pas extra dans mes notations : ne pas s'en servir comme argument, et me dire aussi les notes basses sur des œuvres proches (01/01/2027).
 - **Notes de reco** : une note de recommandation sur 10 sur chaque reco me convient (12/12/2026).
@@ -153,6 +153,7 @@ Vidéos (carnet, 28/11/2026) : vu le point actu F1 de Depielo ; skippé l'épiso
 - **Liseuse seulement** (27/12/2026) : je n'aime pas lire en papier, je ne lis que sur ma Kindle. J'ai aussi des ebooks en fichiers EPUB sur mon ordinateur : 42 titres, liste dans `data/ebooks/2027-01-02_liste.md`, ajoutés au Suivi Médias le 02/01/2027. Ils sont à envoyer sur la Kindle avant lecture.
 - **Choisir un livre en promo** (01/01/2027) : je me fie à Livraddict (moyenne et nombre de votes), pas aux notes Amazon. Je me méfie de la romance très bien notée et de l'auto-édition.
 - **Kindle** : j'achète la plupart de mes ebooks sur Kindle et j'ai une bonne pile à lire (53 livres achetés et pas encore lus fin novembre 2026, voir `data/kindle/`). J'ai aussi eu l'abonnement Kindle Unlimited. Je préfère attendre les promos Kindle plutôt que payer un ebook autour de 10 € : je veux attraper régulièrement les bonnes promos et savoir si un livre est souvent en promo, et à quel prix (01/01/2027) : relevé chaque vendredi, message seulement s'il y a une vraie baisse, rien de quotidien. Je ne veux pas donner mon adresse mail à un nouveau site pour ça (pas de newsletter DealBooks). Un livre pas cher que je ne lis pas ne sert à rien : ne signaler que les promos qui méritent de passer devant ma pile à lire. En ce moment j'achète moins et je préfère vider ma pile : très peu de propositions d'achat (01/01/2027). *Hidden Pictures* en anglais acheté le 01/01/2027, pour le relire. Retours sur les promos proposées : « pas intéressé » par *Famous* (Blake Crouch, en anglais) et *L'ombre du doute* (Jeanne Yliss) le 30/11/2026. « Pas intéressé » par *À la croisée des mondes t.1* (Pullman) le 02/12/2026.
+- **Nouvelles envies Livraddict** (export du 02/01/2027, depuis le 28/11/2026) : *Mystic River* et *Le Silence* (Dennis Lehane), *La Colère* (S. A. Cosby), *Jamais plus* (Colleen Hoover), *Magellan* et *Le Joueur d'échecs* (Stefan Zweig), *Betty* (possédé).
 - **Pile à lire** (27/12/2026) : 33 livres sur Livraddict, liste dans `data/livraddict/2026-12-27_pal.md`. Après *On était des loups*, je lis ***La Nuit des temps*** (Barjavel), commencé le 29/12/2026. Pour changer de genre, Virginie Grimaldi ou Mélissa Da Costa m'intéressent aussi. De Da Costa, je veux lire *Tout le bleu du ciel* (possédé en ebook depuis le 02/01/2027) avant *Les Lendemains* (déjà dans ma pile).
 - **Revisionnages** : je revois souvent mes favoris. *Dark* 4 ou 5 fois, *Lastman* et *The Office* plusieurs fois.
 - **Visionnage** : je donne leur chance à beaucoup de séries mais j'abandonne vite (162 abandons). Un format court ou une fin écrite d'avance m'aide à aller au bout.
@@ -205,7 +206,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 
 - *Le Manuscrit inachevé* (Thilliez, tome 1 de Caleb Traskman) : fini, **17** (22/12/2026). Beaucoup aimé. Je m'attendais au style du film *Hostel*. Comme d'habitude, je n'ai pas vu venir la fin.
 - *Là où chantent les écrevisses* (Delia Owens) : abandonné (22/12/2026). Je n'arrivais pas à accrocher au drame familial du début.
-- *On était des loups* (Sandrine Collette) : fini le 28/12/2026, **16-17** (16,5 retenu). J'ai adoré le style : pas « hyper bien écrit » au sens littéraire, mais très naturel, on suit le personnage et ses pensées. Surpris par un événement que je n'attendais pas, et très touché par la relation père-fils.
+- *On était des loups* (Sandrine Collette) : fini le 28/12/2026, **16** (note Livraddict ; 16-17 à l'oral). J'ai adoré le style : pas « hyper bien écrit » au sens littéraire, mais très naturel, on suit le personnage et ses pensées. Surpris par un événement que je n'attendais pas, et très touché par la relation père-fils.
 - *La Nuit des temps* (Barjavel) : commencé le 29/12/2026, acheté récemment.
 - *Jurassic Park* (Crichton) : pas envie du livre, le film m'a beaucoup ennuyé (22/12/2026). Les dinosaures, ce n'est pas mon délire. Je préfère lire un livre qui a donné un film, plutôt qu'un livre tiré d'un film.
 - *Incendies* (Villeneuve) : envie de le voir (Suivi Médias, décembre 2026).
@@ -217,7 +218,7 @@ Mes retours au fil de l'eau (statut, note, commentaire, vidéos YouTube) sont da
 - *Fallout* (Prime Video) : je vais y jeter un œil (01/01/2027), même si le jeu de base ne me tentait pas spécialement.
 - *Les Revenants* : voulais la commencer le 12/12/2026, mais elle n'est pas dans ma formule Canal+.
 - *Outreau, un cauchemar français* (Netflix, true crime) : arrêtée à 2 épisodes sur 4 (31/12/2026), faute d'accès à Netflix. Ce n'est pas un rejet.
-- *Le Chant du loup* (2019, François Civil) : vu avec ma chérie le 24/12/2026, **16-17** (16,5 retenu). Adoré : très prenant, très angoissant. L'émission *Legend* avec une « oreille d'or » de la Marine m'avait donné envie.
+- *Le Chant du loup* (2019, François Civil) : vu avec ma chérie le 24/12/2026, **16** (note Seriebox ; 16-17 à l'oral). Adoré : très prenant, très angoissant. L'émission *Legend* avec une « oreille d'or » de la Marine m'avait donné envie.
 - *Sirât* (Oliver Laxe, 2025, Canal+) : vu le 19/12/2026, **13** (note Seriebox, qui fait foi, confirmé le 02/01/2027 ; le 14 du 01/01 était de mémoire). « Pas détestable, surprenant. » Je l'avais noté 3,5/10 en reco à cause de mes rejets du cinéma d'auteur provocant (Only God Forgives, The Substance) : c'était trop sévère, un film d'auteur sensoriel peut me surprendre.
 - *Changer l'eau des fleurs* (Jeunet, 2026) : vu au cinéma en décembre 2026, **13** (27/12/2026). Sympa, mais trop : rebondissement sur rebondissement, l'impression d'être dans un film américain. En livre, ça aurait peut-être mieux marché. Ma chérie emprunte aussi des livres et des DVD à la bibliothèque. Je cherche un lecteur DVD pour ma télé Samsung (27/12/2026).
 - **Au ciné** : je vais au CGR Niort et au Moulin du Roc ; je veux l'affiche notée pour moi, filtrable par jour, heure et VF/VOSTFR (19/12/2026). Dans Suivi Médias, je ne veux pas de compteur à côté des onglets, et le menu ne doit pas bouger quand je change d'onglet.
