@@ -2,7 +2,8 @@
  * Remplit la playlist YouTube privée « À voir (Claude) » à partir du Google Doc
  * « Vidéos à voir (Claude) » (une vidéo par ligne : « videoId | chaîne », la mieux notée en premier).
  * Script lié à ce document, exécuté par Google : le PC de Jérémy peut être éteint.
- * Installation : service avancé YouTube Data API v3, manifeste appsscript.json, puis lancer installer() une fois.
+ * Installation : voir INSTALLER.md.
+ * @OnlyCurrentDoc
  */
 const TITRE = 'À voir (Claude)';
 
