@@ -552,7 +552,7 @@ function siteLinks(r){
   if (r.kind === "livre"){
     const shop = safeHref(r.shop) || ("https://www.amazon.fr/s?k=" + encodeURIComponent(q) + "&i=digital-text");
     const owned = isOwned(r);
-    let txt = owned ? "Kindle (déjà acheté)" : "Kindle";
+    let txt = !owned ? "Kindle" : /ebooks/i.test(r.source || "") ? "Ebook à envoyer sur la Kindle · Amazon" : "Kindle (déjà acheté)";
     if (!owned && r.price != null) txt += " · " + String(r.price).replace(".",",") + " €" + (r.priceDate ? " le " + new Date(r.priceDate).toLocaleDateString("fr-FR",{day:"numeric",month:"short"}) : "");
     else if (!owned && !DONE_RECO.has(r.status)) txt += " · voir le prix";
     L.push(lnk(shop, txt));
@@ -1333,7 +1333,7 @@ function render(){
         kids.push(filterBar(act));
         const match = act.filter(r => (!filt.own || (filt.own === "oui") === isOwned(r)) && (!filt.genre || genresOf(r).includes(filt.genre)));
         // Les livres trouvés par la recherche ou marqués « envie » sont toujours affichés, même hors des 50 premiers.
-        const top = match.filter((r, i) => i < BOOKS_SHOWN || r.origin === "recherche" || r.status === "envie");
+        const top = match.filter((r, i) => i < BOOKS_SHOWN || filt.own === "oui" || r.origin === "recherche" || r.status === "envie");
         kids.push(el("div",{class:"scale"}, top.length + " livres, triés par note de recommandation" + (match.length > top.length ? " (" + (match.length - top.length) + " autres en réserve)" : "") + "."));
         kids.push(top.length ? el("div",{class:"list"}, top.map(recoCard)) : el("div",{class:"empty"}, act.length ? "Aucune reco active avec ces filtres." : "Pas de reco ici pour l'instant."));
         const snoozed = items.filter(isSnoozed);
